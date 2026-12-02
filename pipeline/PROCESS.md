@@ -629,3 +629,10 @@ YouTube said "captions unavailable", so there was no Doc. What worked:
    the other series Docs: **anyone with the link → Editor** (Manav set this for 131 on 6 Nov; manavk7 as editor also works) — the Apps Script runs as manavk7: without edit access reads work, an empty save
    "works", and every real save fails with "Failed to fetch". Brackets in a Doc now become commas automatically in backbone_m.py (7 Nov). Then post with the hash check (OLD = e3b0c44298fc1c14,
    the sha of an empty Doc).
+
+
+### ક્લાસ (class talks: Tathastu, Prasadam, Amog — no book)
+
+| key | YouTube | title | note |
+|---|---|---|---|
+| ક્લાસ - u1 | yL2G0zXI2hc | તથાસ્તુ ભાગ ૨ – ૧ | posted 2 Dec, 123 ✎; class talk, no book; recorded in 1 part; judge (2 parts) + CANDS + PUNCT (NOGEM); his spoken બી put back (Sarvam and captions); doers એણે; સ્થિરસુખમાસનમ્ (Yoga Sutra 2.46) and અર્ધોન્મીલિત; jay sachchidanand at the end; his remark to the video editor (આટલું ક્લિપિંગ કરી …) kept as he says it; 4 asks to listen |
