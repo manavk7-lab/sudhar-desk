@@ -36,9 +36,11 @@ if f"yt:'{yt}'" not in t:
 t=re.sub(r"const APP_VERSION='[^']*';",f"const APP_VERSION='{ver}';",t,count=1)
 open(h,'w',encoding='utf-8').write(t); open(f'{R}/version.txt','w').write(ver+'\n')
 pp=f'{R}/pipeline/PROCESS.md'; L=open(pp,encoding='utf-8').read().split('\n')
-if not any(l.startswith(f'| ઉપનિષદ - {n} |') for l in L):
-    i=max(k for k,l in enumerate(L) if l.startswith('| ઉપનિષદ - '))
-    L.insert(i+1,f'| ઉપનિષદ - {n} | {yt} | {title.split(" · ")[-1]} | {note} |')
+lab=os.environ.get('SD_ROW','ઉપનિષદ')   # SD_ROW=ક્લાસ for the class talks (Tathastu, Prasadam, Amog)
+if not any(l.startswith(f'| {lab} - {n} |') for l in L):
+    rows=[k for k,l in enumerate(L) if l.startswith(f'| {lab} - ')]
+    if rows: L.insert(rows[-1]+1,f'| {lab} - {n} | {yt} | {title.split(" · ")[-1]} | {note} |')
+    else: L+=['',f'### {lab} (class talks: Tathastu, Prasadam, Amog — no book)','',f'| key | YouTube | title | note |','|---|---|---|---|',f'| {lab} - {n} | {yt} | {title.split(" · ")[-1]} | {note} |']
     open(pp,'w',encoding='utf-8').write('\n'.join(L))
 files=['index.html','version.txt','pipeline/PROCESS.md',f'review/{yt}.json',f'sync/{yt}.tsv']
 run(['git','add']+[f for f in files if os.path.exists(f'{R}/{f}')],cwd=R)
