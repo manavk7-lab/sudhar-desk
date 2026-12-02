@@ -45,7 +45,7 @@ def silentfrac(p):
 def sar(p):
     o=p+'.sar.txt'
     sf=silentfrac(p)
-    if sf>0.2:   # long stretches of digital silence = a broken recording; Sarvam charges by duration, so never send it
+    if sf>float(os.environ.get("SILENT_MAX","0.2")):   # (classes have real pauses: SILENT_MAX=0.7) long stretches of digital silence = a broken recording; Sarvam charges by duration, so never send it
         print('SILENT piece, not sent',p,round(sf,2),flush=True); return 'silent'
     for a in range(3):
         if os.path.exists(o) and os.path.getsize(o)>300: return 'ok'
