@@ -678,7 +678,7 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 
 | key | YouTube | title | note |
 |---|---|---|---|
-| યોગ - C0063 | EdqW_TSSCNo | યોગ વશિષ્ઠ (વૈરાગ્ય પ્રકરણ) | captions only, 14 Dec, 146 ✎, 11,128 words |
-| યોગ - C0065 | 7JeJcqJB9Qk | યોગ વશિષ્ઠ | captions only, 14 Dec, 102 ✎, 8,650 words |
-| યોગ - C0066 | uyoBU14TMd0 | યોગ વશિષ્ઠ (ઉત્પત્તિ પ્રકરણ) | captions only (YouTube gave no punctuation at all), 14 Dec, 307 ✎, 9,589 words; mahavakyas in standard text |
+| યોગ વશિષ્ઠ - 2 | EdqW_TSSCNo | વૈરાગ્ય પ્રકરણ (camera file C0063) | captions only, 14 Dec, 146 ✎, 11,128 words |
+| યોગ વશિષ્ઠ - 3 | 7JeJcqJB9Qk | (camera file C0065) | captions only, 14 Dec, 102 ✎, 8,650 words |
+| યોગ વશિષ્ઠ - 4 | uyoBU14TMd0 | ઉત્પત્તિ પ્રકરણ (camera file C0066) | captions only (YouTube gave no punctuation at all), 14 Dec, 307 ✎, 9,589 words; mahavakyas in standard text |
 
