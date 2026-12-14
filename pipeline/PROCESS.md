@@ -666,3 +666,19 @@ YouTube said "captions unavailable", so there was no Doc. What worked:
 | ક્લાસ - a6 | 59Wq-yQTNBY | અમોઘ ક્લાસ ૬ – સત્યનારાયણ | posted 4 Dec, 646 ✎ (562 changes, 84 to listen); class talk (સત્યનારાયણ), no book; FULL word-for-word transcript replacing the summary that was in the Doc (Manav 4 Dec); recorded in 3 parts; Sarvam with word times, then 8 proofreading agents with YouTube captions as a second hearing; his English and Hindi in Gujarati script as he says them; filler હે ને removed (RULES 7); આગળે for the place sense; no quotation marks; the follow-along uses Sarvam word times |
 | ક્લાસ - a1 | _0z2S0ZfAWM | અમોઘ ક્લાસ – ૨૧.૦૭.૨૦૧૨ | posted 4 Dec into a NEW Doc (Class dated 21.07.2012, made in amogh class), 747 ✎ (671 changes, 76 to listen); class talk in Hindi, Gujarati and English, no book; the full word-for-word transcript from Sarvam (with word times), recorded in 3 parts; 10 proofreading agents with YouTube Hindi captions (letter by letter in Gujarati script) as a second hearing; his Hindi kept as Hindi and his English, in Gujarati script, as he says them; filler હે ને removed (RULES 7); આગળે for the place sense; no quotation marks |
 | ક્લાસ - qa | hOkXLEikImw | તથાસ્તુ ક્લાસ – પ્રશ્નોત્તરી (Q & A) | posted 5 Dec into a NEW Doc (TATHASTU Q & A SESSION (hOkXLEikImw), made in Tathastu_Class_corrected), 101 ✎ (88 changes, 13 to listen); question-and-answer session, no book; the full word-for-word transcript from Sarvam (with word times), recorded in 3 parts (the Mac slept at 1:29:56, the last 9 minutes re-recorded); 4 proofreading agents with YouTube captions as a second hearing; પ્રાણિક હીલિંગ, ઉન્મની, તુર્યાતીત, ઋતંભરા, નિદિધ્યાસન, સાલોકતા, લાહિરી મહાશય, મહાવતાર બાબાજી, અડગડાનંદજી; his English in Gujarati script; filler હે ને removed (RULES 7); આગળે for the place sense; no quotation marks; the follow-along uses Sarvam word times |
+
+### યોગ વશિષ્ઠ (Manav's own recordings, C00xx; captions only, no Sarvam — Manav, 14 Dec)
+New Docs in Drive folder vigyan_sankul_transcripts/Yog_Vashisth_corrected, made from YouTube's Gujarati auto-captions
+alone: captions read in Manav's Chrome (watch page, json3), paragraphs by pauses, then Claude agents
+(proofreading/YTPROOF.md, ~2,800 words each) punctuate by pause + meaning and apply the RULES fixes (fillers હેને/હને/હે ને,
+lone શું?, RULES 2 spellings, જોવે→જોઈએ, એણે/એમણે, આગળે, ય, stutters, clear mishearings, mantra/mahavakya standard text).
+Every word change is on the ✎ list (conf likely); punctuation is not. Scripts: pipeline/yt/ (prep.py, assemble.py, reg.py).
+Check of 14 Dec on ઉપનિષદ 35–69 (31 finished Docs): of the audio-based word fixes Manav kept 3,130 and undid 68; about 1,100
+of them only Sarvam heard (20 undone) — the captions-only route misses those (~35 per video).
+
+| key | YouTube | title | note |
+|---|---|---|---|
+| યોગ - C0063 | EdqW_TSSCNo | યોગ વશિષ્ઠ (વૈરાગ્ય પ્રકરણ) | captions only, 14 Dec, 146 ✎, 11,128 words |
+| યોગ - C0065 | 7JeJcqJB9Qk | યોગ વશિષ્ઠ | captions only, 14 Dec, 102 ✎, 8,650 words |
+| યોગ - C0066 | uyoBU14TMd0 | યોગ વશિષ્ઠ (ઉત્પત્તિ પ્રકરણ) | captions only (YouTube gave no punctuation at all), 14 Dec, 307 ✎, 9,589 words; mahavakyas in standard text |
+
