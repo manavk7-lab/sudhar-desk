@@ -681,4 +681,5 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 | યોગ વશિષ્ઠ - 2 | EdqW_TSSCNo | વૈરાગ્ય પ્રકરણ (camera file C0063) | captions only, 14 Dec, 146 ✎, 11,128 words | + 15 Dec: Sarvam pass (recorded silently in Manav's Chrome, 2 parts; judges + Claude's review; Doc posted with the hash check), 92 new ✎, 226 in all |
 | યોગ વશિષ્ઠ - 3 | 7JeJcqJB9Qk | (camera file C0065) | captions only, 14 Dec, 102 ✎, 8,650 words |
 | યોગ વશિષ્ઠ - 4 | uyoBU14TMd0 | ઉત્પત્તિ પ્રકરણ (camera file C0066) | captions only (YouTube gave no punctuation at all), 14 Dec, 307 ✎, 9,589 words; mahavakyas in standard text |
+| યોગ વશિષ્ઠ - 5 | ISoi0IVmI_A | camera file C0067, 1 h 57 m | captions first, 16 Dec, 386 ✎, 12,926 words; opens with the two Hanuman Chalisa dohas in standard text; Sarvam pass to follow |
 
