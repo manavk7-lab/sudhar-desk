@@ -268,14 +268,14 @@
 },
 {
 "id": "7bc4e969",
-"cur": "નહીં.\n\n\nઅમને દૈવત",
-"alt": "નહીં.\n\n\nઅમથે દૈવત",
+"cur": "નહીં.\n\nઅમને દૈવ જ ચલાવે છે એવો",
+"alt": "નહીં.\n\n\nઅમથે દૈવત ચલાવે છે એવો",
 "kind": "applied",
 "conf": "sure",
-"why": "અમથે nonsense; fate drives us",
+"why": "અમથે nonsense; fate drives us + book: અમને દૈવ જ ચલાવે છે (દૈવત = દૈવ જ run together)",
 "heard": "Sarvam: અમને",
 "t": 735399,
-"src": "asr"
+"src": "asr+book"
 },
 {
 "id": "4f0e9df0",
@@ -554,11 +554,11 @@
 },
 {
 "id": "24c558ae",
-"cur": "માંથી બ્રહ્મા પ્રગટ થયા.",
-"alt": "માંથી બ્રહ્મા થયા.",
+"cur": "હૃદયકમળમાંથી બ્રહ્મા પ્રગટ થયા.",
+"alt": "હૃદય કમળમાં માંથી બ્રહ્મા થયા.",
 "kind": "applied",
 "conf": "likely",
-"why": "S heard પ્રગટ થયા",
+"why": "S heard પ્રગટ થયા; book: હૃદયકમળમાંથી (stutter માં માંથી)",
 "heard": "Sarvam: બ્રહ્મા પ્રગટ",
 "t": 1713469,
 "src": "asr"
@@ -818,11 +818,11 @@
 },
 {
 "id": "4d8de5ef",
-"cur": "હે બ્રહ્મન. બ્રહ્માજીને",
+"cur": "હે બ્રહ્મન! બ્રહ્માજીને",
 "alt": "હે બ્રાહ્મણ બ્રહ્માજીને",
 "kind": "applied",
 "conf": "likely",
-"why": "mishearing; Rama says બ્રહ્મન",
+"why": "mishearing; Rama says બ્રહ્મન; book: રામ બોલ્યા: હે બ્રહ્મન્!",
 "heard": null,
 "t": 2815721,
 "src": "yt"
@@ -1016,11 +1016,11 @@
 },
 {
 "id": "47679a88",
-"cur": "નથી. આધિ વ્યાધિ",
-"alt": "નથી. આદિ વ્યાધિ",
+"cur": "નથી. આધિ, વ્યાધિ રૂપી",
+"alt": "નથી. આદિ વ્યાધિ રૂપી",
 "kind": "applied",
 "conf": "likely",
-"why": "clear mishearing, આધિ વ્યાધિ",
+"why": "clear mishearing, આધિ વ્યાધિ; book: આધિ, વ્યાધિ રૂપી (comma between list items)",
 "heard": null,
 "t": 3243407,
 "src": "yt"
@@ -1544,14 +1544,14 @@
 },
 {
 "id": "3601ba36",
-"cur": "છે.\n\n\nજગતમાં જેમ વિષ્ણુ શિવ",
-"alt": "છે.\n\n\nજગતમાં જેમ બ્રહ્મ વિષ્ણુ શિવ",
+"cur": "છે.\n\nજગતમાં જેમ વિષ્ણુ, શિવ, બ્રહ્મા રહ્યા છે,",
+"alt": "છે.\n\n\nજગતમાં જેમ બ્રહ્મ વિષ્ણુ શિવ બ્રહ્મા રહ્યા છે,",
 "kind": "applied",
 "conf": "likely",
-"why": "false start; S lacks, three gods",
+"why": "false start; S lacks, three gods + book: વિષ્ણુ, શિવ, બ્રહ્મા (Sarvam: same commas)",
 "heard": "Sarvam: ",
-"t": 4850925,
-"src": "asr"
+"t": 4849485,
+"src": "asr+book"
 },
 {
 "id": "090b2d75",
@@ -1772,7 +1772,194 @@
 "heard": "Sarvam: જાય છે",
 "t": 5487891,
 "src": "asr"
+},
+{
+"id": "74460f83",
+"cur": "પુરુષાર્થ કરવા મંડ્યા જ રહેવું. અને",
+"alt": "પુરુષાર્થ કરવા માંડ્યા જ રહેવું. અને",
+"kind": "applied",
+"conf": "likely",
+"why": "book: મંડ્યા રહેવું (keep at it; same para later મંડ્યા)",
+"heard": null,
+"t": 409415,
+"src": "book"
+},
+{
+"id": "22259275",
+"cur": "લાગેલા ચિત્તને પ્રયત્નપૂર્વક શુભ માર્ગોમાં ઉતારવું.",
+"alt": "લાગેલા ચિત્તને પ્રયત્ન પૂર્વક શુભ માર્ગોમાં ઉતારવું.",
+"kind": "applied",
+"conf": "likely",
+"why": "book: પ્રયત્નપૂર્વક (one word, as later in same para)",
+"heard": null,
+"t": 1163023,
+"src": "book"
+},
+{
+"id": "2a1aa29d",
+"cur": "એવી રીતે અનવસ્થાદોષ, કે",
+"alt": "એવી રીતે અનવસ્થા દોષ, કે",
+"kind": "applied",
+"conf": "likely",
+"why": "book: અનવસ્થાદોષ (term, one word); his કે before the gloss = no bracket",
+"heard": null,
+"t": 1453266,
+"src": "book"
+},
+{
+"id": "2ebad691",
+"cur": "જેવું છે. એને અશુભમાંથી અટકાવીએ એટલે એ",
+"alt": "જેવું છે. એને અશુભમાં અટકાવીએ એટલે એ",
+"kind": "applied",
+"conf": "likely",
+"why": "book: તેને અશુભમાંથી અટકાવીએ",
+"heard": null,
+"t": 1510827,
+"src": "book"
+},
+{
+"id": "7324bcbe",
+"cur": "બ્રહ્માના અંતઃકરણમાંના ઉત્તમ તત્વબોધને જાણીને, બ્રહ્માના",
+"alt": "બ્રહ્માના અંતઃકરણમાંના ઉત્તમ તત્વ બોધને જાણીને, બ્રહ્માના",
+"kind": "applied",
+"conf": "likely",
+"why": "book: ઉત્તમ તત્ત્વબોધને (one word; Doc તત્વ kept)",
+"heard": null,
+"t": 2418057,
+"src": "book"
+},
+{
+"id": "23340cbe",
+"cur": "\nહે રામ! આ મન છે ને",
+"alt": "\nહે રામ, આ મન છે ને",
+"kind": "applied",
+"conf": "likely",
+"why": "book: હે રામ! મન અનિર્વચનીય છે",
+"heard": null,
+"t": 1281725,
+"src": "book"
+},
+{
+"id": "cd54f98b",
+"cur": "\nહે પુત્ર! જ્ઞાનરૂપી સાર, જ્ઞાન",
+"alt": "\nહે પુત્ર, જ્ઞાનરૂપી સાર, જ્ઞાન",
+"kind": "applied",
+"conf": "likely",
+"why": "book: હે પુત્ર! જ્ઞાનરૂપી સાર",
+"heard": null,
+"t": 2554618,
+"src": "book"
+},
+{
+"id": "e4cbeae2",
+"cur": "\nહે રામ! આજે મોટા પુણ્યના ઉદયના",
+"alt": "\nહે રામ, આજે મોટા પુણ્યના ઉદયના",
+"kind": "applied",
+"conf": "likely",
+"why": "book: હે રામ! આજે મોટા પુણ્યના",
+"heard": null,
+"t": 2793801,
+"src": "book"
+},
+{
+"id": "8efee835",
+"cur": "અહીં ભરતખંડમાં જ્ઞાન આપીને આજ્ઞા કરી છે.",
+"alt": "અહીં ભરતખંડમાં જ્ઞાન આપી ને આજ્ઞા કરી છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "book: આપીને (one word; Sarvam: આપી... ને, a pause)",
+"heard": null,
+"t": 2943724,
+"src": "book"
+},
+{
+"id": "a8c16d9e",
+"cur": "કહે છે હે રાઘવ! તમારા સ્વચ્છ મનમાં.",
+"alt": "કહે છે હે રાઘવ, તમારા સ્વચ્છ મનમાં.",
+"kind": "applied",
+"conf": "sure",
+"why": "book: હે રાઘવ! (book punctuation)",
+"heard": null,
+"t": 3160305,
+"src": "book"
+},
+{
+"id": "2406ec42",
+"cur": "કરું તે યથાર્થ જ છે એવો નિશ્ચય રાખીને તે",
+"alt": "કરું તે યથાર્થ જ છે, એવો નિશ્ચય રાખીને તે",
+"kind": "applied",
+"conf": "likely",
+"why": "book has no comma here: યથાર્થ જ છે એવો નિશ્ચય",
+"heard": null,
+"t": 4366679,
+"src": "book"
+},
+{
+"id": "54ccc110",
+"cur": "અને સજ્જનનો સત્સંગ એ ચાર મોક્ષના ચાર",
+"alt": "અને સજ્જનનો સત્સંગ, એ ચાર મોક્ષના ચાર",
+"kind": "applied",
+"conf": "likely",
+"why": "book has no comma: સત્સંગ એ ચાર મોક્ષનાં દ્વારપાલો (Sarvam heard a pause)",
+"heard": null,
+"t": 4496620,
+"src": "book"
+},
+{
+"id": "38abb03b",
+"cur": "સાક્ષાત્કારથી તે અકર્તાભાવ અને અભોક્તાભાવ અનુભવવા માંડે",
+"alt": "સાક્ષાત્કારથી તે અકર્તા ભાવ અને અભોક્તા ભાવ અનુભવવા માંડે",
+"kind": "applied",
+"conf": "likely",
+"why": "book: અકર્તાભાવ અને અભોક્તાભાવ (technical term, one word)",
+"heard": null,
+"t": 5107407,
+"src": "book"
+},
+{
+"id": "4d6a9ff9",
+"cur": "પુરુષોની મૂર્ખતાને જેવી દૂર કરે છે તેવું બીજા કોઈ",
+"alt": "પુરુષોની મૂર્ખતાને જેવી દૂર કરે છે, તેવું બીજા કોઈ",
+"kind": "applied",
+"conf": "likely",
+"why": "book has no comma: જેવી દૂર કરે છે તેવી બીજા",
+"heard": null,
+"t": 5399211,
+"src": "book"
+},
+{
+"id": "48b2a18a",
+"cur": "જ લોકો પકડે ને? મોદી સાહેબે આજે",
+"alt": "જ લોકો પકડે ને. મોદી સાહેબે આજે",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને (rule 5)",
+"heard": null,
+"t": 3031524,
+"src": "book"
+},
+{
+"id": "91c0f5a1",
+"cur": "લાગુ પડે. વિજ્ઞાન છે ને? હં.\n",
+"alt": "લાગુ પડે. વિજ્ઞાન છે ને, હં.\n",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને (rule 5)",
+"heard": null,
+"t": 5291270,
+"src": "book"
+},
+{
+"id": "bf96fca3",
+"cur": "જાય નહીં, ત્યાં સુધી",
+"alt": "જાય નહીં ત્યાં સુધી",
+"kind": "applied",
+"conf": "likely",
+"why": "punctuation as in the book — book: , (Doc: no mark)",
+"heard": null,
+"t": 568877,
+"src": "book"
 }
 ],
-"made": "2026-12-16-claude-2026-12-16"
+"made": "2026-12-17-claude-bookcheck"
 }
