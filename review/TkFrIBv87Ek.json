@@ -619,26 +619,15 @@
 "src": "yt"
 },
 {
-"id": "0006a072",
-"cur": "રૂપી માયાજાળ",
-"alt": "રૂપી માયાજાલ",
-"kind": "applied",
-"conf": "likely",
-"why": "spelling as p0021",
-"heard": null,
-"t": 1147120,
-"src": "yt"
-},
-{
 "id": "4a8734e6",
-"cur": "કીધુંને, તાણાવાણામાં દરેક",
-"alt": "કીધુંને, તાનાવાણામાં દરેક",
+"cur": "હવે લૌકિક વાસનારૂપી માયાજાળ કીધુંને? તાણાવાણામાં દરેક",
+"alt": "હવે લૌકિક વાસના રૂપી માયાજાલ કીધુંને, તાનાવાણામાં દરેક",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling as તાણાવાણા",
+"why": "spelling as તાણાવાણા + question tag ને gets ? + spelling as p0021; book: વાસનારુપી માયાજાળ (one word); question tag ને gets ?",
 "heard": null,
 "t": 1149600,
-"src": "yt"
+"src": "yt+book"
 },
 {
 "id": "ab0f913d",
@@ -1225,11 +1214,11 @@
 },
 {
 "id": "155a66ac",
-"cur": "અંદર 32000 શ્લોક",
+"cur": "અંદર 32,000 શ્લોક",
 "alt": "અંદર 32હ000 શ્લોક",
 "kind": "applied",
 "conf": "likely",
-"why": "garbled number (32 thousand)",
+"why": "garbled number (32 thousand); book: 32,000 શ્લોક (Sarvam: 32,000)",
 "heard": null,
 "t": 1921760,
 "src": "yt"
@@ -1544,11 +1533,11 @@
 },
 {
 "id": "c7d6fdb5",
-"cur": "ત્યાગ કરવો.\n\nઅપ્રાપ્ત. જે",
-"alt": "ત્યાગ કરવો.\n\nઅપ્રાપ્તો. જે",
+"cur": "ત્યાગ કરવો.\n\nઅપ્રાપ્ય. જે પ્રાપ્ત",
+"alt": "ત્યાગ કરવો.\n\nઅપ્રાપ્તો. જે પ્રાપ્ત",
 "kind": "applied",
 "conf": "likely",
-"why": "non-word, S heard અપ્રાપ્ત",
+"why": "non-word, S heard અપ્રાપ્ત; repeated book term: અપ્રાપ્ય (Sarvam: અપ્રાપ્ત)",
 "heard": "Sarvam: અપ્રાપ્ત",
 "t": 2512640,
 "src": "asr"
@@ -2534,11 +2523,11 @@
 },
 {
 "id": "15bb846a",
-"cur": "કરીને સ્વસ્વરૂપમાં",
-"alt": "કરીને સ્વ સ્વસ્વરૂપમાં",
+"cur": "સંકલ્પમય જગતનો ત્યાગ કરીને સ્વ સ્વરૂપમાં વિચરો",
+"alt": "સંકલ્પમય જગતનો ત્યાગ કરીને સ્વ સ્વસ્વરૂપમાં વિચરો",
 "kind": "applied",
 "conf": "likely",
-"why": "stutter deleted",
+"why": "stutter deleted; book: સ્વ સ્વરૂપમાં (Sarvam: સ્વ સ્વરૂપમાં)",
 "heard": null,
 "t": 4031359,
 "src": "yt"
@@ -2765,11 +2754,11 @@
 },
 {
 "id": "d1fdfcd8",
-"cur": "અગ્રભાગના કલ્પિત સોમા ભાગ",
-"alt": "અગ્રભાગના કલ્પિતસોમાં ભાગ",
+"cur": "વાળના અગ્ર ભાગના કલ્પિત સોમા ભાગ",
+"alt": "વાળના અગ્રભાગના કલ્પિતસોમાં ભાગ",
 "kind": "applied",
 "conf": "likely",
-"why": "words run together, hundredth part",
+"why": "words run together, hundredth part; book: અગ્ર ભાગના (Sarvam: અગ્ર ભાગના)",
 "heard": null,
 "t": 4352400,
 "src": "yt"
@@ -2853,11 +2842,11 @@
 },
 {
 "id": "192ab1ee",
-"cur": "એટલે આપોઆપ તમે",
-"alt": "એટલે આપો આપ તમે",
+"cur": "એટલે આપોઆપ તમે તમારા પરમપદની અંદર",
+"alt": "એટલે આપો આપ તમે તમારા પરમ પદની અંદર",
 "kind": "applied",
 "conf": "likely",
-"why": "word split in two",
+"why": "word split in two; book term પરમપદ, one word (his paraphrase of પરમપદમાં સ્થિત થાઓ)",
 "heard": null,
 "t": 4450960,
 "src": "yt"
@@ -2985,11 +2974,11 @@
 },
 {
 "id": "45c693f6",
-"cur": "પદની પ્રાપ્તિ થાય છે. મન",
-"alt": "પદની પ્રાપ્તિ થાય. મન",
+"cur": "તો તેના દ્વારા પરમપદની પ્રાપ્તિ થાય છે. મન",
+"alt": "તો તેના દ્વારા પરમ પદની પ્રાપ્તિ થાય. મન",
 "kind": "applied",
 "conf": "likely",
-"why": "dropped છે; S heard it",
+"why": "dropped છે; S heard it; book term પરમપદ, one word (repeated in his explanation)",
 "heard": "Sarvam: થાય છે",
 "t": 4562320,
 "src": "asr"
@@ -3117,11 +3106,11 @@
 },
 {
 "id": "dcd510a2",
-"cur": "છે. જીવન્મુક્તિ પ્રાપ્ત",
-"alt": "છે. જીવન મુક્તિ પ્રાપ્ત",
+"cur": "એક છે સરૂપ છે અને બીજો અરૂપ છે. જીવન્મુક્તિ પ્રાપ્ત",
+"alt": "એક છે સ્વરૂપ છે અને બીજો અરૂપ છે. જીવન મુક્તિ પ્રાપ્ત",
 "kind": "applied",
 "conf": "likely",
-"why": "Sanskrit term spelling",
+"why": "Sanskrit term spelling; book: મનનો નાશ (1) સરૂપ (2) અરૂપ (Sarvam: સ્વરૂપ)",
 "heard": null,
 "t": 4747520,
 "src": "yt"
@@ -3172,11 +3161,11 @@
 },
 {
 "id": "bed4fd4c",
-"cur": "કે અહીંયા સ્વરૂપ",
-"alt": "કે અહિંયા સ્વરૂપ",
+"cur": "કીધું કે અહીંયા સરૂપ મનનો નાશ",
+"alt": "કીધું કે અહિંયા સ્વરૂપ મનનો નાશ",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule",
+"why": "spelling rule; book term સરૂપ, repeated in his explanation (Sarvam: સ્વરૂપ)",
 "heard": null,
 "t": 4794480,
 "src": "yt"
@@ -3194,11 +3183,11 @@
 },
 {
 "id": "32faf2d1",
-"cur": "છે, બેલેન્સ",
-"alt": "છે, હેને બેલેન્સ",
+"cur": "છે, બેલેન્સ થઈ ગયું ને?",
+"alt": "છે, હેને બેલેન્સ થઈ ગયું ને.",
 "kind": "applied",
 "conf": "likely",
-"why": "filler deleted (RULES 7)",
+"why": "filler deleted (RULES 7); question tag ને (Sarvam: ને?)",
 "heard": null,
 "t": 4835360,
 "src": "yt"
@@ -3568,11 +3557,11 @@
 },
 {
 "id": "6f4b3d6b",
-"cur": "એટલે આધિ વ્યાધિ",
-"alt": "એટલે આદિ વ્યાધિ",
+"cur": "એટલે આધિ, વ્યાધિ અને વિષયો એને",
+"alt": "એટલે આદિ વ્યાધિ અને વિષયો એને",
 "kind": "applied",
 "conf": "likely",
-"why": "mishearing, આધિ વ્યાધિ",
+"why": "mishearing, આધિ વ્યાધિ; book list comma: આધિ, વ્યાધિ અને વિષયો",
 "heard": null,
 "t": 5249360,
 "src": "yt"
@@ -4503,11 +4492,11 @@
 },
 {
 "id": "c0bf3f31",
-"cur": "થઈ ગયું ને. પણ",
-"alt": "થઈ ગયુંને પણ",
+"cur": "તો પૂરું થઈ ગયું ને? પણ",
+"alt": "તો પૂરું થઈ ગયુંને પણ",
 "kind": "applied",
 "conf": "likely",
-"why": "run-together words split",
+"why": "run-together words split; question tag ને",
 "heard": null,
 "t": 6347840,
 "src": "yt"
@@ -4764,7 +4753,381 @@
 "heard": null,
 "t": 6733760,
 "src": "yt"
+},
+{
+"id": "9e98d88e",
+"cur": "પ્રાપ્ત થતા દિશાઓના મલિનપણા જે છે",
+"alt": "પ્રાપ્ત થતા દિશાઓના મલીનપણા જે છે",
+"kind": "applied",
+"conf": "sure",
+"why": "book: મલિનપણા (Sarvam: મલીનપણા, spelling only)",
+"heard": null,
+"t": 483039,
+"src": "book"
+},
+{
+"id": "b6c3f6ad",
+"cur": "કે જેમ શરદઋતુ, અત્યારનો જે સમય",
+"alt": "કે જેમ શરદ ઋતુ, અત્યારનો જે સમય",
+"kind": "applied",
+"conf": "likely",
+"why": "book: શરદઋતુ (one word)",
+"heard": null,
+"t": 478560,
+"src": "book"
+},
+{
+"id": "35a1d1ee",
+"cur": "નથી, અને ઉલટો અનેકવિધ દુઃખોની પરંપરામાં અટવાયા",
+"alt": "નથી, અને ઉલટો અનેક વિધ દુઃખોની પરંપરામાં અટવાયા",
+"kind": "applied",
+"conf": "sure",
+"why": "book: અનેકવિધ (Sarvam: અનેકવિધ)",
+"heard": null,
+"t": 777760,
+"src": "book"
+},
+{
+"id": "ff295c1f",
+"cur": "એટલે સત સદૃશ મનાવીને મનુષ્યને અનેકવિધ અસત",
+"alt": "એટલે સત સદ્રશ્ય મનાવીને મનુષ્યને અનેક વિધ અસત",
+"kind": "applied",
+"conf": "likely",
+"why": "book: સત્ સદૃશ મનાવીને (Sarvam: સદૃશ્ય); book: અનેકવિધ અસત્ પદાર્થોમાં (Sarvam: અનેકવિધ)",
+"heard": null,
+"t": 1041839,
+"src": "book"
+},
+{
+"id": "b4ddf1eb",
+"cur": "એમ કહે છે ને? આપણે એને અનેક",
+"alt": "એમ કહે છે ને. આપણે એને અનેક",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને gets ?",
+"heard": null,
+"t": 1225840,
+"src": "book"
+},
+{
+"id": "fc8b1a73",
+"cur": "ગુમાવી, આત્મચિંતનમાં જરા પણ લક્ષ્ય આપતા નથી. એવી",
+"alt": "ગુમાવી, આત્મચિંતનમાં જરા પણ લક્ષ આપતા નથી. એવી",
+"kind": "applied",
+"conf": "sure",
+"why": "book: લક્ષ્ય આપતા નથી (Sarvam: લક્ષ્ય)",
+"heard": null,
+"t": 1383760,
+"src": "book"
+},
+{
+"id": "ea0989e1",
+"cur": "કે જેથી એમનો અજ્ઞાનરૂપી અંધકાર દૂર થાય.",
+"alt": "કે જેથી એમનો અજ્ઞાન રૂપી અંધકાર દૂર થાય.",
+"kind": "applied",
+"conf": "likely",
+"why": "book: અજ્ઞાનરૂપી અંધકાર (one word, as in the next sentence)",
+"heard": null,
+"t": 1709120,
+"src": "book"
+},
+{
+"id": "7900b54e",
+"cur": "એવા ચિત્તરૂપી વનમાં વાસનારૂપી પ્રબળ નદી પ્રબળ વેગથી",
+"alt": "એવા ચિત્તરૂપી વનમાં વાસના રૂપી પ્રબળ નદી પ્રબળ વેગથી",
+"kind": "applied",
+"conf": "likely",
+"why": "book: વાસનારૂપી નદી (one word)",
+"heard": null,
+"t": 1984000,
+"src": "book"
+},
+{
+"id": "c7188e25",
+"cur": "જ થયું. શુભાશુભ પદાર્થોના શ્રવણ, સ્પર્શ,",
+"alt": "જ થયું. શુભ અશુભ પદાર્થોના શ્રવણ, સ્પર્શ,",
+"kind": "applied",
+"conf": "likely",
+"why": "book: શુભાશુભ પદાર્થોના (Sarvam: શુભ અશુભ)",
+"heard": null,
+"t": 2324880,
+"src": "book"
+},
+{
+"id": "89b7d793",
+"cur": "તીવ્ર થાય અને પરમપદની પ્રાપ્તિ થાય છે. પણ",
+"alt": "તીવ્ર થાય અને પરમ પદની પ્રાપ્તિ થાય છે. પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "book: પરમપદની (Sarvam: પરમપદની)",
+"heard": null,
+"t": 2432160,
+"src": "book"
+},
+{
+"id": "1a537621",
+"cur": "શું છે. અપ્રાપ્ય વસ્તુની ઈચ્છાનો",
+"alt": "શું છે. અપ્રાપ્ત વસ્તુની ઈચ્છાનો",
+"kind": "applied",
+"conf": "likely",
+"why": "book: અપ્રાપ્ય વસ્તુઓની ઇચ્છાનો; his gloss: જે પ્રાપ્ત થઈ શકે એવી જ નથી (Sarvam: અપ્રાપ્ત)",
+"heard": null,
+"t": 2503760,
+"src": "book"
+},
+{
+"id": "0f4203ce",
+"cur": "તમારી પાસે એડ્રેસ તો હોવું જ હોયને? હવે એડ્રેસ",
+"alt": "તમારી પાસે એડ્રેસ તો હોવું જ હોયને. હવે એડ્રેસ",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને gets ?",
+"heard": null,
+"t": 2850960,
+"src": "book"
+},
+{
+"id": "b52db13e",
+"cur": "સંસાર છે. સર્વત્ર માત્ર અનાદિ, અનંત બ્રહ્મતત્વ જ છે, જે",
+"alt": "સંસાર છે. સર્વત્ર માત્ર અનાદિ, અનંત બ્રહ્મ તત્વ જ છે, જે",
+"kind": "applied",
+"conf": "likely",
+"why": "book: બ્રહ્મતત્ત્વ, one word (Doc convention તત્વ kept)",
+"heard": null,
+"t": 3731040,
+"src": "book"
+},
+{
+"id": "1ece51b7",
+"cur": "ચૂક્યો હશે. અને એટલે પછી શું થશે કે (પોતાના) બ્રહ્મસ્વરૂપનો સાક્ષાત્કાર થઈ જાય",
+"alt": "ચૂક્યો હશે. અને એટલે પછી શું થશે કે પોતાના બ્રહ્મ સ્વરૂપનો સાક્ષાત્કાર થઈ જાય",
+"kind": "applied",
+"conf": "likely",
+"why": "book bracket as printed: (પોતાના) બ્રહ્મસ્વરૂપનો સાક્ષાત્કાર",
+"heard": null,
+"t": 4718800,
+"src": "book"
+},
+{
+"id": "f7d08dd2",
+"cur": "વાળી મૈત્રી ગુણ પ્રગટે છે ત્યારે સરૂપ મનનો નાશ થાય છે.",
+"alt": "વાળી મૈત્રી ગુણ પ્રગટે છે ત્યારે સ્વરૂપ મનનો નાશ થાય છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "book: ત્યારે સરૂપ મનનો નાશ થાય છે (Sarvam: સ્વરૂપ)",
+"heard": null,
+"t": 4773199,
+"src": "book"
+},
+{
+"id": "e3932cce",
+"cur": "છે કે જ્યાં ગુણ, અગુણ, તેજ, તમ, દિન, રાત્રી, ઉદય અસ્ત, હર્ષ અને શોક",
+"alt": "છે કે જ્યાં ગુણ અગુણ, તેજ તમ, દિન રાત્રી, ઉદય અસ્ત, હર્ષ અને શોક",
+"kind": "applied",
+"conf": "likely",
+"why": "book list commas: ગુણ, અગુણ, તેજ, તમ, દિન, રાત્રી, ઉદય-અસ્ત (Sarvam: ગુણ, અગુણ, તેજ, તમ... દિન, રાત્રિ)",
+"heard": null,
+"t": 4803920,
+"src": "book"
+},
+{
+"id": "459344c8",
+"cur": "ક્ષય, અને તત્વ સાક્ષાત્કારથી જ પરમપદની પ્રાપ્તિ થાય. વાસના",
+"alt": "ક્ષય અને તત્વ સાક્ષાત્કારથી જ પરમ પદની પ્રાપ્તિ થાય. વાસના",
+"kind": "applied",
+"conf": "sure",
+"why": "book: પરમપદની પ્રાપ્તિ (Sarvam: પરમપદની); punctuation as in the book",
+"heard": null,
+"t": 4938239,
+"src": "book"
+},
+{
+"id": "e3a75711",
+"cur": "મનનો નાશ, વાસના ક્ષય અને તત્વ સાક્ષાત્કાર, બધા",
+"alt": "મનનો નાશ, વાસનાક્ષય અને તત્વ સાક્ષાત્કાર, બધા",
+"kind": "applied",
+"conf": "likely",
+"why": "book: વાસના ક્ષય (Sarvam: વાસના ક્ષય)",
+"heard": null,
+"t": 5004159,
+"src": "book"
+},
+{
+"id": "aae31cc7",
+"cur": "કહેવા માંગે. તેને આધિ, વ્યાધિ અને ઉપાધિ દુઃખદાયક થતા નથી.",
+"alt": "કહેવા માંગે. તેને આધિ વ્યાધિ અને ઉપાધિ દુઃખદાયક થતા નથી.",
+"kind": "applied",
+"conf": "likely",
+"why": "book list comma: આધિ, વ્યાધિ અને (he says ઉપાધિ for the book's વિષયો; kept)",
+"heard": null,
+"t": 5162800,
+"src": "book"
+},
+{
+"id": "aeaf0e44",
+"cur": "સંગ (આસક્તિ) જ અનર્થોનું કારણ છે.",
+"alt": "સંગ આસક્તિ જ અનર્થોનું કારણ છે.",
+"kind": "applied",
+"conf": "sure",
+"why": "book bracket as printed: સંગ (આશક્તિ) જ અનર્થોનું કારણ છે (spelled આસક્તિ as in the book's next bracket)",
+"heard": null,
+"t": 5295679,
+"src": "book"
+},
+{
+"id": "02d0e45a",
+"cur": "સર્વ વાસનાઓનો ક્ષય કરીને આત્મપરાયણ થાય. પારાયણ",
+"alt": "સર્વ વાસનાઓનો ક્ષય કરીને આત્મ પરાયણ થાય. પારાયણ",
+"kind": "applied",
+"conf": "sure",
+"why": "book: આત્મપરાયણ (Sarvam: આત્મપરાયણ)",
+"heard": null,
+"t": 5844320,
+"src": "book"
+},
+{
+"id": "7a087619",
+"cur": "હોય તેનું, તો તમે આત્મપરાયણ થશો. યોગ",
+"alt": "હોય તેનું, તો તમે આત્મા પરાયણ થશો. યોગ",
+"kind": "applied",
+"conf": "likely",
+"why": "book term આત્મપરાયણ, repeated in his explanation (Sarvam: આત્મપરાયણ)",
+"heard": null,
+"t": 5855920,
+"src": "book"
+},
+{
+"id": "b6bd1ff4",
+"cur": "શ્રવણ કરવાથી તમે આત્મપરાયણ આપો આપ થઈ જશો.",
+"alt": "શ્રવણ કરવાથી તમે આત્મા પરાયણ આપો આપ થઈ જશો.",
+"kind": "applied",
+"conf": "likely",
+"why": "book term આત્મપરાયણ, repeated in his explanation (Sarvam: આત્મા પરાયણ)",
+"heard": null,
+"t": 5861119,
+"src": "book"
+},
+{
+"id": "71bc2140",
+"cur": "ભિન્ન નથી. હું ચિન્મય અર્થાત ચિત્સ્વરૂપ છું. હું",
+"alt": "ભિન્ન નથી. હું ચિન્મય અર્થાત ચિત્ત સ્વરૂપ છું. હું",
+"kind": "applied",
+"conf": "sure",
+"why": "book: ચિત્સ્વરૂપ (consciousness, not ચિત્ત = mind) (Sarvam: ચિત્ત સ્વરૂપ)",
+"heard": null,
+"t": 5908080,
+"src": "book"
+},
+{
+"id": "e3be652e",
+"cur": "જ રહેશો. ચૈતન્ય મહાપ્રભુ બસ કેવા હોય પોતાના પરમપદની અંદર. આમ",
+"alt": "જ રહેશો. ચૈતન્ય મહાપ્રભુ બસ કેવા હોય પોતાના પરમ પદની અંદર. આમ",
+"kind": "applied",
+"conf": "likely",
+"why": "book term પરમપદ, one word (repeated in his explanation)",
+"heard": null,
+"t": 6224960,
+"src": "book"
+},
+{
+"id": "74c97d30",
+"cur": "કેવું હોય. તો ત્યાં જવું તો પડશે ને? અનુભવ તો",
+"alt": "કેવું હોય. તો ત્યાં જવું તો પડશે ને. અનુભવ તો",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને (Sarvam: ને?)",
+"heard": null,
+"t": 3761200,
+"src": "book"
+},
+{
+"id": "bfff1ff7",
+"cur": "હોય તેને અધિષ્ઠાતા કહીએ છે ને? અને જે સ્થાન",
+"alt": "હોય તેને અધિષ્ઠાતા કહીએ છે ને, અને જે સ્થાન",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને (Sarvam: ને?)",
+"heard": null,
+"t": 3851839,
+"src": "book"
+},
+{
+"id": "805a820b",
+"cur": "થઈ જાય તો એનો તો આકાર જતો રહ્યો ને? તો હિંસા",
+"alt": "થઈ જાય તો એનો તો આકાર જતો રહ્યો ને. તો હિંસા",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને (Sarvam: ને?)",
+"heard": null,
+"t": 4497679,
+"src": "book"
+},
+{
+"id": "2f510cbc",
+"cur": "છે પણ કાલ તો અત્યારે બી છે ને?",
+"alt": "છે પણ કાલ તો અત્યારે બી છે ને.",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને",
+"heard": null,
+"t": 5325199,
+"src": "book"
+},
+{
+"id": "340db38b",
+"cur": "અને કશાકનો તો એ જનેતા થઈ જ ગયો ને? જનક એટલે",
+"alt": "અને કશાકનો તો એ જનેતા થઈ જ ગયો ને. જનક એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "question tag ને",
+"heard": null,
+"t": 6697840,
+"src": "book"
+},
+{
+"id": "5525859a",
+"cur": "ચાલો. માટે સંગ (આસક્તિ)નો ત્યાગ એ જ",
+"alt": "ચાલો. માટે સંગ આસક્તિનો ત્યાગ એ જ",
+"kind": "applied",
+"conf": "sure",
+"why": "[ctx 72] book bracket as printed: સંગ (આસક્તિ)નો ત્યાગ એ જ મોક્ષ છ",
+"heard": null,
+"t": 5520080,
+"src": "book"
+},
+{
+"id": "d9b3de59",
+"cur": "આ જગત, ચેતનથી એટલે",
+"alt": "આ જગત ચેતનથી એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "punctuation as in the book — book: , (Doc: no mark)",
+"heard": null,
+"t": 5904719,
+"src": "book"
+},
+{
+"id": "f2f1e978",
+"cur": "સ્થાને છે, તે સર્વ",
+"alt": "સ્થાને છે તે સર્વ",
+"kind": "applied",
+"conf": "likely",
+"why": "punctuation as in the book — book: , (Doc: no mark)",
+"heard": null,
+"t": 3420400,
+"src": "book"
+},
+{
+"id": "d9c9f3bd",
+"cur": "છીએ કે, આ જગત",
+"alt": "છીએ કે આ જગત",
+"kind": "applied",
+"conf": "likely",
+"why": "punctuation as in the book — book: , (Doc: no mark)",
+"heard": null,
+"t": 1230960,
+"src": "book"
 }
 ],
-"made": "2026-12-18-asr"
+"made": "2026-12-18-claude-bookcheck"
 }
