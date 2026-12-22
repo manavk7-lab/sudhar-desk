@@ -3,15 +3,15 @@
 "yt": "kfyfJC_u6DM",
 "items": [
 {
-"id": "d881b162",
-"cur": "એટલું જાણે છે.",
-"alt": "એટલું જાણવે છે.",
+"id": "98fe8b2e",
+"cur": "એટલું જાણવા લાગે છે.",
+"alt": "એટલું જાણે છે.",
 "kind": "applied",
 "conf": "likely",
-"why": "garbled verb, knows (હું છું)",
-"heard": null,
+"why": "reading book; S and Y heard જાણવે",
+"heard": "Sarvam: જાણવે",
 "t": 32160,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "e3d3b4b1",
@@ -37,14 +37,14 @@
 },
 {
 "id": "30844753",
-"cur": "દેખાતા છતાંય આ",
-"alt": "દેખાતા છતાય આ",
+"cur": "દેખાતા છતાંય આ સઘળું બહાર",
+"alt": "દેખાતા છતાંય આ સઘળો બહાર",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule છતાં",
+"why": "spelling rule છતાં + S agrees with book",
 "heard": null,
 "t": 144800,
-"src": "yt"
+"src": "asr+yt"
 },
 {
 "id": "b81939b1",
@@ -157,6 +157,17 @@
 "src": "yt"
 },
 {
+"id": "e9229f89",
+"cur": "પણ મનને લીધે જ ચેતના પામે.",
+"alt": "પણ મનને લીધે ચેતના પામે.",
+"kind": "applied",
+"conf": "sure",
+"why": "S and book have જ",
+"heard": "Sarvam: લીધે જ",
+"t": 360240,
+"src": "asr"
+},
+{
 "id": "e4b27ccf",
 "cur": "અને ભ્રમ વગરનું",
 "alt": "અને બ્રહ્મ વગરનું",
@@ -166,6 +177,17 @@
 "heard": null,
 "t": 387039,
 "src": "yt"
+},
+{
+"id": "3c607414",
+"cur": "નિયમ નથી. એટલા માટે",
+"alt": "નિયમ નથી. એટલે એટલા માટે",
+"kind": "applied",
+"conf": "likely",
+"why": "restart before એટલા માટે; S lacks",
+"heard": "Sarvam: ",
+"t": 412160,
+"src": "asr"
 },
 {
 "id": "1424d02d",
@@ -179,15 +201,15 @@
 "src": "yt"
 },
 {
-"id": "fc53aaf9",
-"cur": "ઠીક ચોંટી. તમારી",
-"alt": "ઠીક ચોટી તમારી",
+"id": "b72b1e45",
+"cur": "ઠીક ચોંટી છે.",
+"alt": "ઠીક ચોંટી.",
 "kind": "applied",
-"conf": "likely",
-"why": "spelling: stuck (ચોંટી)",
-"heard": null,
+"conf": "sure",
+"why": "dropped છે; S and book",
+"heard": "Sarvam: ચોંટી છે",
 "t": 476560,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "abb99f53",
@@ -199,6 +221,17 @@
 "heard": null,
 "t": 482639,
 "src": "yt"
+},
+{
+"id": "6e3c4507",
+"cur": "શું છે એ,",
+"alt": "શું છે,",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped એ; S heard it",
+"heard": "Sarvam: છે એ",
+"t": 492240,
+"src": "asr"
 },
 {
 "id": "2a7ec58b",
@@ -256,15 +289,15 @@
 "src": "yt"
 },
 {
-"id": "93b8a049",
-"cur": "શુદ્ધપણું કેમ",
-"alt": "શુદ્ધપણું ઘટ કેમ",
+"id": "d6fa4041",
+"cur": "આત્મામાં શુદ્ધપણું જ કેમ",
+"alt": "આત્મામાં શુદ્ધપણું કેમ",
 "kind": "applied",
-"conf": "likely",
-"why": "stutter, half word",
-"heard": null,
-"t": 619600,
-"src": "yt"
+"conf": "sure",
+"why": "dropped જ; S and book",
+"heard": "Sarvam: શુદ્ધપણું જ ઘટ",
+"t": 618240,
+"src": "asr"
 },
 {
 "id": "e188c355",
@@ -355,6 +388,17 @@
 "src": "yt"
 },
 {
+"id": "b7ee263c",
+"cur": "ઇન્દ્રિયો છે, પાંચ જોડે",
+"alt": "ઇન્દ્રિયો જાય, પાંચ જોડે",
+"kind": "applied",
+"conf": "likely",
+"why": "જાય makes no sense; S છે",
+"heard": "Sarvam: છે 5",
+"t": 747920,
+"src": "asr"
+},
+{
 "id": "90930c5a",
 "cur": "વાણી આદિ કર્મેન્દ્રિયો",
 "alt": "વાણી આદે કર્મેન્દ્રિયો",
@@ -377,15 +421,15 @@
 "src": "yt"
 },
 {
-"id": "6e8d10b1",
-"cur": "તેમાં તેને સ્વાદ આવવા માંડે છે.",
-"alt": "તેમાં તેને સ્વાદ આપવા માંડે છે.",
+"id": "9c155e31",
+"cur": "છે. મને જે વિષય પકડ્યો હોય તેમાં જ તેને સ્વાદ આવવા માંડે છે.\n\nઅને તે",
+"alt": "છે. મને જે વિષય પકડ્યો હોય તેમાં તેને સ્વાદ આવવા માંડે છે.\n\nઅને તે",
 "kind": "applied",
-"conf": "likely",
-"why": "mishearing, as read again next",
-"heard": null,
-"t": 808399,
-"src": "yt"
+"conf": "sure",
+"why": "dropped જ; S and book",
+"heard": "Sarvam: તેમાં જ",
+"t": 806959,
+"src": "asr"
 },
 {
 "id": "1de0df75",
@@ -421,6 +465,39 @@
 "src": "yt"
 },
 {
+"id": "67f4a1ef",
+"cur": "આ કોફી ના",
+"alt": "આ કોફીના ના",
+"kind": "applied",
+"conf": "likely",
+"why": "S: આ કોફી ના ભાવે",
+"heard": "Sarvam: કોફી",
+"t": 824800,
+"src": "asr"
+},
+{
+"id": "28a2be6b",
+"cur": "બ્રાઝીલની કે છે શું.",
+"alt": "બ્રાઝીલની કેશું શું.",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard કહે છે; speaker's કે છે",
+"heard": "Sarvam: કહે છે",
+"t": 826480,
+"src": "asr"
+},
+{
+"id": "0d08f1ea",
+"cur": "તમે તમારે સાદી,",
+"alt": "તમે તમાર સાદી,",
+"kind": "applied",
+"conf": "likely",
+"why": "cut-off word; S heard તમારે",
+"heard": "Sarvam: તમારે",
+"t": 828079,
+"src": "asr"
+},
+{
 "id": "3f985eb1",
 "cur": "છે ને અને અશુભ",
 "alt": "છે ને હેને અને અશુભ",
@@ -452,6 +529,17 @@
 "heard": null,
 "t": 937120,
 "src": "yt"
+},
+{
+"id": "72c18034",
+"cur": "નથી કે પણ,",
+"alt": "નથી કેવા,",
+"kind": "applied",
+"conf": "likely",
+"why": "કેવા makes no sense; S કે પણ",
+"heard": "Sarvam: કે પણ",
+"t": 946240,
+"src": "asr"
 },
 {
 "id": "b3a3c098",
@@ -531,6 +619,17 @@
 "src": "yt"
 },
 {
+"id": "794673e0",
+"cur": "થઈ જાય છે.\n\nજેમ",
+"alt": "થઈ જાય.\n\nજેમ",
+"kind": "applied",
+"conf": "sure",
+"why": "dropped છે; S and book",
+"heard": "Sarvam: જાય છે",
+"t": 1031120,
+"src": "asr"
+},
+{
 "id": "f945c58f",
 "cur": "પણ પોતપોતાની ક્રિયાઓમાં",
 "alt": "પણ પોતપોતા તાની ક્રિયાઓમાં",
@@ -540,6 +639,17 @@
 "heard": null,
 "t": 1060559,
 "src": "yt"
+},
+{
+"id": "cfd24f70",
+"cur": "એનું મગજ જ એનામય",
+"alt": "એનું મગજ એનામય",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped જ; S heard it",
+"heard": "Sarvam: મગજ જ",
+"t": 1086720,
+"src": "asr"
 },
 {
 "id": "95bd34ac",
@@ -575,6 +685,28 @@
 "src": "yt"
 },
 {
+"id": "46c71214",
+"cur": "ઉત્પન્ન કર્યા કરે છે. આ",
+"alt": "ઉત્પન્ન કર્યા કરે. આ",
+"kind": "applied",
+"conf": "sure",
+"why": "dropped છે; S, book ends છે",
+"heard": "Sarvam: કરે છે",
+"t": 1118880,
+"src": "asr"
+},
+{
+"id": "68bed694",
+"cur": "જે ભાવનાનું ગ્રહણ",
+"alt": "જે ભાવનાને ગ્રહણ",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: ભાવનાનું",
+"t": 1138720,
+"src": "asr"
+},
+{
 "id": "7a5fc0d4",
 "cur": "આમ કંઈક આવી",
 "alt": "આમ કઈક આવી",
@@ -584,6 +716,17 @@
 "heard": null,
 "t": 1149200,
 "src": "yt"
+},
+{
+"id": "8762b937",
+"cur": "છે. અધરવે રાઉન્ડ",
+"alt": "છે. અધર રાઉન્ડ",
+"kind": "applied",
+"conf": "sure",
+"why": "other way round; Doc writes અધરવે earlier",
+"heard": "Sarvam: અધરવે",
+"t": 1184720,
+"src": "asr"
 },
 {
 "id": "30613638",
@@ -630,6 +773,17 @@
 "src": "yt"
 },
 {
+"id": "680320cf",
+"cur": "શું? આ જ",
+"alt": "શું? વાત જ",
+"kind": "applied",
+"conf": "likely",
+"why": "S: આ જ છે ને",
+"heard": "Sarvam: આ",
+"t": 1303919,
+"src": "asr"
+},
+{
 "id": "7e9ccecd",
 "cur": "બ્રહ્મને જ્ઞેય રૂપે",
 "alt": "બ્રહ્મને જ્ઞય રૂપે",
@@ -650,6 +804,17 @@
 "heard": null,
 "t": 1346320,
 "src": "yt"
+},
+{
+"id": "243179d2",
+"cur": "કર્યા જ કરે છે. તેમાં",
+"alt": "કર્યા જ કરે. તેમાં",
+"kind": "applied",
+"conf": "sure",
+"why": "dropped છે; S and book",
+"heard": "Sarvam: કરે છે",
+"t": 1351440,
+"src": "asr"
 },
 {
 "id": "df32809e",
@@ -707,6 +872,17 @@
 "src": "yt"
 },
 {
+"id": "dbc84a51",
+"cur": "એ વાત સમજો",
+"alt": "એવા સંજોગ",
+"kind": "applied",
+"conf": "likely",
+"why": "fragment; S heard એ વાત સમજો",
+"heard": "Sarvam: એ વાત સમજો",
+"t": 1416320,
+"src": "asr"
+},
+{
 "id": "3146289a",
 "cur": "કે બધું જે",
 "alt": "કે બંધ જે",
@@ -751,6 +927,17 @@
 "src": "yt"
 },
 {
+"id": "ff24dc26",
+"cur": "બધાયને આપી જ દીધું",
+"alt": "બધાયને આપી દીધું",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped જ; S heard it",
+"heard": "Sarvam: આપી જ",
+"t": 1451840,
+"src": "asr"
+},
+{
 "id": "f046280e",
 "cur": "બહાર નહીં નીકળવું.",
 "alt": "બહાર નહી નીકળવું.",
@@ -784,15 +971,15 @@
 "src": "yt"
 },
 {
-"id": "4bc404be",
-"cur": "નથી. બ્રહ્મમાં તો",
-"alt": "નથી. ભ્ર્મ માં તો",
+"id": "b4a71205",
+"cur": "નથી. બ્રહ્મ તો",
+"alt": "નથી. બ્રહ્મમાં તો",
 "kind": "applied",
 "conf": "likely",
-"why": "garbled spelling of બ્રહ્મ",
-"heard": null,
+"why": "Brahman enters like wind; S",
+"heard": "Sarvam: બ્રહ્મ",
 "t": 1471919,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "a2749b9c",
@@ -804,6 +991,28 @@
 "heard": null,
 "t": 1475840,
 "src": "yt"
+},
+{
+"id": "fbca1e42",
+"cur": "જેવું તમારે આમ",
+"alt": "જેવું તમાર આમ",
+"kind": "applied",
+"conf": "likely",
+"why": "cut-off word; S heard તમારે",
+"heard": "Sarvam: તમારે",
+"t": 1491919,
+"src": "asr"
+},
+{
+"id": "a3115adb",
+"cur": "ને, તમારી મનની",
+"alt": "ને, તમાર મનની",
+"kind": "applied",
+"conf": "likely",
+"why": "cut-off word; S heard તમારી",
+"heard": "Sarvam: તમારી",
+"t": 1494080,
+"src": "asr"
 },
 {
 "id": "d12e9bf6",
@@ -837,6 +1046,17 @@
 "heard": null,
 "t": 1522799,
 "src": "yt"
+},
+{
+"id": "539a4de8",
+"cur": "પહેલા પડગા નિશાન પેલા ડંકા",
+"alt": "પહેલા પડગા નિશાન પલા ડંકા",
+"kind": "check",
+"conf": "unsure",
+"why": "non-word; S પડઘા, maybe પડઘમ + non-word; S heard પેલા",
+"heard": "Sarvam: પડઘા",
+"t": 1528480,
+"src": "asr"
 },
 {
 "id": "56044d7c",
@@ -894,6 +1114,17 @@
 "src": "yt"
 },
 {
+"id": "85241621",
+"cur": "છે તે જ તમને",
+"alt": "છે તે તમને",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped જ; S heard it",
+"heard": "Sarvam: તે જ",
+"t": 1617279,
+"src": "asr"
+},
+{
 "id": "e10e899c",
 "cur": "એટલે જેવો દસ નાદ",
 "alt": "એટલે જેવોદ નાદ",
@@ -914,6 +1145,17 @@
 "heard": null,
 "t": 1623840,
 "src": "yt"
+},
+{
+"id": "d2f461d2",
+"cur": "વાગે છે એમ.\n\nકોઈકની",
+"alt": "વાગે જમ.\n\nકોઈકની",
+"kind": "applied",
+"conf": "likely",
+"why": "non-word જમ; S heard છે એમ",
+"heard": "Sarvam: છે એમ",
+"t": 1626720,
+"src": "asr"
 },
 {
 "id": "039dcda2",
@@ -947,6 +1189,17 @@
 "heard": null,
 "t": 1635679,
 "src": "yt"
+},
+{
+"id": "b3760689",
+"cur": "આવી એક પદ્ધતિ છે.",
+"alt": "આવી એ પદ્ધતિ.",
+"kind": "applied",
+"conf": "likely",
+"why": "S hears આવી એક પદ્ધતિ + sentence needs છે; S heard it",
+"heard": "Sarvam: એક",
+"t": 1647200,
+"src": "asr"
 },
 {
 "id": "7d68b2ee",
@@ -1037,6 +1290,17 @@
 "src": "yt"
 },
 {
+"id": "6b720399",
+"cur": "નાદ સંભળાય છે.\n\nતો",
+"alt": "નાદ સંભળાય.\n\nતો",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped છે; S heard it",
+"heard": "Sarvam: સંભળાય છે",
+"t": 1760240,
+"src": "asr"
+},
+{
 "id": "65656074",
 "cur": "વાગે નહીં, એ તો ગાજે. આકાશમાં",
 "alt": "વાગે નહી એ તો ગા આજે આકાશમાં",
@@ -1048,26 +1312,37 @@
 "src": "yt"
 },
 {
-"id": "f4d93d78",
-"cur": "જાય. કે",
-"alt": "જાય. હે કે",
-"kind": "applied",
-"conf": "likely",
-"why": "filler હે deleted",
-"heard": null,
-"t": 1790480,
-"src": "yt"
+"id": "3610bfd3",
+"cur": "પહેલા ઘટું બધું",
+"alt": "પહેલા ગડગડ બધું",
+"kind": "check",
+"conf": "unsure",
+"why": "non-word ઘટું; S heard ગડગડ ગટ્ટુ",
+"heard": "Sarvam: ગડગડ ગટ્ટુ",
+"t": 1776480,
+"src": "asr"
 },
 {
-"id": "84d54011",
-"cur": "કડાકો થયું એકદમ ઓલ ઓફ અ સડન.",
-"alt": "કડાકો થય એકદમ ઓલોફા સડન.",
+"id": "5bff9662",
+"cur": "માણસો હઉ ડરી",
+"alt": "માણસો હવ ડરી",
+"kind": "applied",
+"conf": "sure",
+"why": "non-word હવ; S હઉ (also)",
+"heard": "Sarvam: હઉ",
+"t": 1788480,
+"src": "asr"
+},
+{
+"id": "7375f30d",
+"cur": "કે આટલો મોટો કડાકો થયો એકદમ",
+"alt": "કે આટલું મોટું કડાકો થયું એકદમ",
 "kind": "applied",
 "conf": "likely",
-"why": "cut-off word completed; all of a sudden, run together",
-"heard": null,
-"t": 1792559,
-"src": "yt"
+"why": "કડાકો masculine; S heard આટલો મોટો + કડાકો masculine; S heard થયો",
+"heard": "Sarvam: આટલો મોટો",
+"t": 1790799,
+"src": "asr"
 },
 {
 "id": "37458b0b",
@@ -1112,6 +1387,17 @@
 "heard": null,
 "t": 1838960,
 "src": "yt"
+},
+{
+"id": "3621f7ab",
+"cur": "ધેટ રિમાઇન્ડ્સ મી",
+"alt": "ધેટ રમાઈન્સ મી",
+"kind": "applied",
+"conf": "sure",
+"why": "English reminds; Doc garbled",
+"heard": "Sarvam: રિમાઇન્ડ્સ",
+"t": 1876000,
+"src": "asr"
 },
 {
 "id": "ead6dd50",
@@ -1169,6 +1455,17 @@
 "src": "yt"
 },
 {
+"id": "17221718",
+"cur": "તમને લાગે છે.",
+"alt": "તમને લાગે.",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped છે; S heard it",
+"heard": "Sarvam: લાગે છે",
+"t": 1908159,
+"src": "asr"
+},
+{
 "id": "7cfcffd1",
 "cur": "એ ચંદ્રાગ્નિ છે.",
 "alt": "એ ચંદ્રાગ્ની છે.",
@@ -1213,15 +1510,15 @@
 "src": "yt"
 },
 {
-"id": "f849b025",
-"cur": "પછી હંમેશા. એટલે નૂતન",
-"alt": "પછી હંમેશા. હા હ એટલે નૂતન",
+"id": "e0a1004a",
+"cur": "હંમેશા નવું નૂતન દિવ્ય દેહ કાર્ય કરે",
+"alt": "હંમેશા",
 "kind": "applied",
 "conf": "likely",
-"why": "filler deleted",
-"heard": null,
-"t": 1966559,
-"src": "yt"
+"why": "sentence incomplete; S heard more words",
+"heard": "Sarvam: હંમેશા નવું નૂતન દિવ્ય દેહ હા કાર્ય કરે હં",
+"t": 1964480,
+"src": "asr"
 },
 {
 "id": "40429596",
@@ -1246,15 +1543,26 @@
 "src": "yt"
 },
 {
-"id": "9bf9baf1",
-"cur": "લાગે? જરા મને કેજે. કારણ",
-"alt": "લાગે? જર્મન કેજ છે કારણ",
+"id": "01abeb20",
+"cur": "કેવી લાગે છે?",
+"alt": "કેવી લાગે?",
 "kind": "applied",
 "conf": "likely",
-"why": "just tell me, mishearing",
-"heard": null,
-"t": 2007679,
-"src": "yt"
+"why": "dropped છે; S heard it",
+"heard": "Sarvam: લાગે છે",
+"t": 2007360,
+"src": "asr"
+},
+{
+"id": "9727b4ba",
+"cur": "ના કો ને પૂછો",
+"alt": "ના કોને પૂછો",
+"kind": "applied",
+"conf": "likely",
+"why": "કોને = whom; S કહો ને",
+"heard": "Sarvam: કહો ને",
+"t": 2027679,
+"src": "asr"
 },
 {
 "id": "a9cb8bb8",
@@ -1268,15 +1576,26 @@
 "src": "yt"
 },
 {
-"id": "527d42fa",
-"cur": "પ્રમાણે ઊભા કરે",
-"alt": "પ્રમાણે ઉભા કરે",
+"id": "fb376836",
+"cur": "જો એણે શેરડી",
+"alt": "જો એને શેરડી",
 "kind": "applied",
-"conf": "likely",
-"why": "spelling rule ઉભો→ઊભો",
-"heard": null,
+"conf": "sure",
+"why": "he is doer of ખાધેલી હોય",
+"heard": "Sarvam: એને",
+"t": 2041120,
+"src": "asr"
+},
+{
+"id": "e83152e2",
+"cur": "પ્રમાણે વર્ક કરે",
+"alt": "પ્રમાણે ઊભા કરે",
+"kind": "applied",
+"conf": "sure",
+"why": "hypnotism suggestion; S heard વર્ક",
+"heard": "Sarvam: વર્ક",
 "t": 2108160,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "937d37bb",
@@ -1288,6 +1607,17 @@
 "heard": null,
 "t": 2151119,
 "src": "yt"
+},
+{
+"id": "b334ea27",
+"cur": "એટલા માટે એ બ્રહ્મની",
+"alt": "એટલા માટે બ્રહ્મની",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped એ; S heard it",
+"heard": "Sarvam: માટે એ",
+"t": 2159200,
+"src": "asr"
 },
 {
 "id": "ee2ed13e",
@@ -1356,15 +1686,15 @@
 "src": "yt"
 },
 {
-"id": "31ce5475",
-"cur": "આત્મા હાથવગું હોય",
-"alt": "આત્મા હાથ વગવું હોય",
+"id": "1fb5fcdf",
+"cur": "હાથમાં ને હાથમાં, હાથવગું",
+"alt": "આત્માને, આત્મા હાથવગું",
 "kind": "applied",
-"conf": "likely",
-"why": "handy, mishearing",
-"heard": null,
-"t": 2315040,
-"src": "yt"
+"conf": "sure",
+"why": "S fits; Doc words make no sense",
+"heard": "Sarvam: હાથમાં ને હાથમાં હાથ વગવું",
+"t": 2314160,
+"src": "asr"
 },
 {
 "id": "480d8854",
@@ -1398,6 +1728,17 @@
 "heard": null,
 "t": 2335839,
 "src": "yt"
+},
+{
+"id": "9f68b2f7",
+"cur": "માટે એણે અકૃત્રિમ",
+"alt": "માટે એને અકૃત્રિમ",
+"kind": "applied",
+"conf": "likely",
+"why": "likely doer of શબ્દ વાપર્યો",
+"heard": "Sarvam: એને",
+"t": 2350640,
+"src": "asr"
 },
 {
 "id": "a08a9937",
@@ -1444,15 +1785,15 @@
 "src": "yt"
 },
 {
-"id": "e4b9aaab",
-"cur": "કરશો નહીં. દ્રશ્યની",
-"alt": "કરશો નહી દ્રશ્યની",
+"id": "b4b8a86a",
+"cur": "કરશો નહીં કે.",
+"alt": "કરશો નહીં.",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule નહી→નહીં",
-"heard": null,
+"why": "S heard speaker's closing કે",
+"heard": "Sarvam: નહીં કે",
 "t": 2460640,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "80630ea1",
@@ -1475,6 +1816,28 @@
 "heard": null,
 "t": 2490560,
 "src": "yt"
+},
+{
+"id": "d69bf4d9",
+"cur": "બીજી વાસના થઈ.",
+"alt": "બીજી વાત નથી.",
+"kind": "applied",
+"conf": "likely",
+"why": "S fits topic: another vasana",
+"heard": "Sarvam: વાસના થઈ",
+"t": 2504800,
+"src": "asr"
+},
+{
+"id": "619ac918",
+"cur": "ને આણે બધા",
+"alt": "ને આને બધા",
+"kind": "applied",
+"conf": "sure",
+"why": "doer of ઉચકી લીધા; S agrees",
+"heard": "Sarvam: આણે",
+"t": 2514160,
+"src": "asr"
 },
 {
 "id": "cecbfc0c",
@@ -1510,15 +1873,48 @@
 "src": "yt"
 },
 {
-"id": "7d8f15df",
-"cur": "જુવે નહીં. બ્રહ્મ",
-"alt": "જુવે નહી બ્રહ્મ",
+"id": "2c3eca14",
+"cur": "એમ પૂછવું કે",
+"alt": "એમ",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule નહી→નહીં",
-"heard": null,
-"t": 2605119,
-"src": "yt"
+"why": "S heard dropped verb phrase",
+"heard": "Sarvam: એમ પૂછવું કે",
+"t": 2595200,
+"src": "asr"
+},
+{
+"id": "99c164b3",
+"cur": "કશું જુએ નહીં.",
+"alt": "કશું જુવે નહીં.",
+"kind": "applied",
+"conf": "sure",
+"why": "Doc spells sees as જુએ",
+"heard": "Sarvam: જુએ",
+"t": 2604640,
+"src": "asr"
+},
+{
+"id": "7cb10a16",
+"cur": "કે આવવા જુએ છે.\n\nજુદો",
+"alt": "કે આવું આ જુવે છે.\n\nજુદો",
+"kind": "applied",
+"conf": "likely",
+"why": "S hears આવવા, as at 1:06:15",
+"heard": "Sarvam: આવવા જુએ",
+"t": 2609520,
+"src": "asr"
+},
+{
+"id": "18bbbbe1",
+"cur": "જે જુએ છે,",
+"alt": "જે જુવે છે,",
+"kind": "applied",
+"conf": "sure",
+"why": "Doc spells sees as જુએ",
+"heard": "Sarvam: જુએ",
+"t": 2619599,
+"src": "asr"
 },
 {
 "id": "4bbe0e1b",
@@ -1576,15 +1972,15 @@
 "src": "yt"
 },
 {
-"id": "80c521a1",
-"cur": "સદાય સુખિયો. અને",
-"alt": "સદાય સુખીઓ અને",
+"id": "d9717354",
+"cur": "સદાય સુખી હોય.",
+"alt": "સદાય સુખિયો.",
 "kind": "applied",
 "conf": "likely",
-"why": "singular: સદાય સુખિયો",
-"heard": null,
+"why": "S; parallels સાતાસીલિયા હોય",
+"heard": "Sarvam: સુખી હોય",
 "t": 2764800,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "d0e442e9",
@@ -1631,15 +2027,15 @@
 "src": "yt"
 },
 {
-"id": "690ea5f7",
-"cur": "જસ્ટ આમ ઉકળવાની તૈયારી,",
-"alt": "જસ્ટ આ મોકળવાની તૈયારી,",
+"id": "3e951631",
+"cur": "ઉકળવાની તૈયારી છે,",
+"alt": "ઉકળવાની તૈયારી,",
 "kind": "applied",
 "conf": "likely",
-"why": "about to boil, mis-split",
-"heard": null,
-"t": 2797680,
-"src": "yt"
+"why": "S heard dropped છે",
+"heard": "Sarvam: તૈયારી છે",
+"t": 2798720,
+"src": "asr"
 },
 {
 "id": "7aabfc57",
@@ -1662,6 +2058,50 @@
 "heard": null,
 "t": 2814240,
 "src": "yt"
+},
+{
+"id": "7bb3040e",
+"cur": "નથી એવું દેખાતું, બધા તપેલા જ",
+"alt": "નથી એવું દેખા, બધા તો પહેલા જ",
+"kind": "applied",
+"conf": "sure",
+"why": "cut-off word; S full form + S: તપેલા pun; Doc garbled",
+"heard": "Sarvam: દેખાતું",
+"t": 2828640,
+"src": "asr"
+},
+{
+"id": "f91a0f9b",
+"cur": "છે ફરે છે.",
+"alt": "છે પરે છે.",
+"kind": "applied",
+"conf": "sure",
+"why": "S: તપેલા ફરે; Doc nonsense",
+"heard": "Sarvam: ફરે",
+"t": 2830480,
+"src": "asr"
+},
+{
+"id": "a06947ca",
+"cur": "કે ના પૂછવાની. અને",
+"alt": "કે ના પૂજવા. અને",
+"kind": "applied",
+"conf": "likely",
+"why": "પૂજવા wrong; ના પૂછવાની idiom",
+"heard": "Sarvam: પૂછવાની",
+"t": 2834400,
+"src": "asr"
+},
+{
+"id": "a49935f7",
+"cur": "આઈ ને તઈ",
+"alt": "આઈને તઈ",
+"kind": "applied",
+"conf": "sure",
+"why": "split ને: here and there",
+"heard": "Sarvam: અહીં ને ત્યાં",
+"t": 2836319,
+"src": "asr"
 },
 {
 "id": "d78b3af6",
@@ -1719,6 +2159,17 @@
 "src": "yt"
 },
 {
+"id": "36edbdfb",
+"cur": "વૈજ્ઞાનિકો બૂમ નથી",
+"alt": "વૈજ્ઞાનિકો બુમણ નથી",
+"kind": "applied",
+"conf": "likely",
+"why": "બુમણ not a word; S બૂમ",
+"heard": "Sarvam: બૂમ",
+"t": 2889680,
+"src": "asr"
+},
+{
 "id": "c02af245",
 "cur": "કરો, કંઈક કરો.",
 "alt": "કરો, કઈક કરો.",
@@ -1728,6 +2179,17 @@
 "heard": null,
 "t": 2893760,
 "src": "yt"
+},
+{
+"id": "af377491",
+"cur": "બધા તપેલા ફરે છે.",
+"alt": "બધા તો પેલા ફરજ છે.",
+"kind": "applied",
+"conf": "sure",
+"why": "S fits; Doc garbled",
+"heard": "Sarvam: તપેલા ફરે",
+"t": 2895440,
+"src": "asr"
 },
 {
 "id": "4fc12287",
@@ -1761,6 +2223,50 @@
 "heard": null,
 "t": 2917440,
 "src": "yt"
+},
+{
+"id": "8bbd3f95",
+"cur": "દેખાય ને કે.",
+"alt": "દેખાય ને.",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard speaker's કે",
+"heard": "Sarvam: ને કે",
+"t": 2929839,
+"src": "asr"
+},
+{
+"id": "1d91d439",
+"cur": "હો રહા હે.\n\nએને",
+"alt": "હો રહા.\n\nએને",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard હૈ, as before",
+"heard": "Sarvam: રહા હૈ",
+"t": 2933680,
+"src": "asr"
+},
+{
+"id": "efbf0054",
+"cur": "ત્યાગ થાય તો",
+"alt": "ત્યાગ થવાય તો",
+"kind": "applied",
+"conf": "likely",
+"why": "S; થવાય odd grammar",
+"heard": "Sarvam: થાય",
+"t": 2964000,
+"src": "asr"
+},
+{
+"id": "7b375b99",
+"cur": "બાળવાની શક્તિ છે.\n\nએટલે",
+"alt": "બાળવાની શક્તિ.\n\nએટલે",
+"kind": "applied",
+"conf": "sure",
+"why": "sentence needs છે; S heard",
+"heard": "Sarvam: શક્તિ છે",
+"t": 3006160,
+"src": "asr"
 },
 {
 "id": "d076dbd4",
@@ -1840,15 +2346,26 @@
 "src": "yt"
 },
 {
-"id": "ba412f33",
-"cur": "સુધી દેખાય, પછી",
-"alt": "સુધી દેખાદાય પછી",
-"kind": "applied",
-"conf": "likely",
-"why": "garbled દેખાય",
-"heard": null,
+"id": "2925b22d",
+"cur": "ટાઈમ સુધી દેખાય, પછી",
+"alt": "ટાઈમ સુધી દેખા દે, પછી",
+"kind": "check",
+"conf": "unsure",
+"why": "S and Y both heard દેખાદાય",
+"heard": "Sarvam: દેખાદાય",
 "t": 3079280,
-"src": "yt"
+"src": "asr"
+},
+{
+"id": "065cc744",
+"cur": "છે. આત્મા પોતાનામાંથી થતી",
+"alt": "છે. આત્મા મા પોતાનામાંથી થતી",
+"kind": "applied",
+"conf": "sure",
+"why": "broken fragment; book and S lack",
+"heard": "Sarvam: ",
+"t": 3123599,
+"src": "asr"
 },
 {
 "id": "0e443055",
@@ -1928,6 +2445,17 @@
 "src": "yt"
 },
 {
+"id": "a05ba5bc",
+"cur": "કલ્પનાથી જ જરાવારમાં પાછા",
+"alt": "કલ્પનાથી જરાવારમાં પાછા",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: જ જરા વારમાં",
+"t": 3270800,
+"src": "asr"
+},
+{
 "id": "02caec7f",
 "cur": "એટલે સઘળા પદાર્થો",
 "alt": "એટલે સગળા પદાર્થો",
@@ -1961,6 +2489,17 @@
 "src": "yt"
 },
 {
+"id": "87d9ebd3",
+"cur": "જ ઉડાવી દીધો.",
+"alt": "જ ઉદાહરણ દીધું.",
+"kind": "applied",
+"conf": "sure",
+"why": "idiom છેદ ઉડાવી દીધો; S",
+"heard": "Sarvam: ઉડાવી દીધો",
+"t": 3376400,
+"src": "asr"
+},
+{
 "id": "aae5d2a0",
 "cur": "બાકી કંઈ છે જ નહીં કે.",
 "alt": "બાકી કઈ છે જ નહી કે.",
@@ -1992,6 +2531,39 @@
 "heard": null,
 "t": 3427040,
 "src": "yt"
+},
+{
+"id": "f5d16546",
+"cur": "બ્રહ્મથી અભિન્ન જ છે",
+"alt": "બ્રહ્મથી અભિન્ન છે",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: અભિન્ન જ",
+"t": 3453040,
+"src": "asr"
+},
+{
+"id": "91d7d973",
+"cur": "આગળ. તે તે પદાર્થો",
+"alt": "આગળ. તે એ તે પદાર્થો",
+"kind": "applied",
+"conf": "sure",
+"why": "hesitation; book and S lack",
+"heard": "Sarvam: ",
+"t": 3475599,
+"src": "asr"
+},
+{
+"id": "5a851536",
+"cur": "તમે નહીં રંગાઓ. તમારામાં",
+"alt": "તમે નહીં રંગાવો. તમારામાં",
+"kind": "applied",
+"conf": "likely",
+"why": "read sentence; S agrees with book",
+"heard": "Sarvam: રંગાઓ",
+"t": 3496480,
+"src": "asr"
 },
 {
 "id": "3017be43",
@@ -2060,6 +2632,17 @@
 "src": "yt"
 },
 {
+"id": "1bb56245",
+"cur": "પેલું પૂરું થયું.",
+"alt": "પેલું પૂરું.",
+"kind": "applied",
+"conf": "likely",
+"why": "S; parallels આ પૂરું થયું",
+"heard": "Sarvam: પૂરું થયું",
+"t": 3602160,
+"src": "asr"
+},
+{
 "id": "3845679e",
 "cur": "બીજું કંઈ કરવાનું",
 "alt": "બીજું કઈ કરવાનું",
@@ -2071,15 +2654,37 @@
 "src": "yt"
 },
 {
-"id": "f0dbf3c1",
-"cur": "એ ફાઈલનો નિકાલ",
-"alt": "એ ફાઈલો નિકાલ",
+"id": "78386f30",
+"cur": "મનવાળા હોય છે,",
+"alt": "મનવાળા હોય,",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: હોય છે",
+"t": 3638319,
+"src": "asr"
+},
+{
+"id": "1cb08271",
+"cur": "છોડતા જતા હોય છે. એટલે",
+"alt": "છોડતા જતા હોય. એટલે",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: હોય છે",
+"t": 3646960,
+"src": "asr"
+},
+{
+"id": "072fb1d8",
+"cur": "એ ફાઈલોનો નિકાલ",
+"alt": "એ ફાઈલનો નિકાલ",
 "kind": "applied",
 "conf": "likely",
-"why": "misheard, ફાઈલનો નિકાલ",
-"heard": null,
+"why": "S and Y heard ફાઈલો",
+"heard": "Sarvam: ફાઈલોનો",
 "t": 3655599,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "7dac125c",
@@ -2093,15 +2698,15 @@
 "src": "yt"
 },
 {
-"id": "d1d5ae07",
-"cur": "પડશે. ત્યાં જઈને",
-"alt": "પડશે. ત જઈને",
+"id": "0fff9447",
+"cur": "પડશે. તઈ જઈને",
+"alt": "પડશે. ત્યાં જઈને",
 "kind": "applied",
-"conf": "likely",
-"why": "cut-off word, full form",
-"heard": null,
+"conf": "sure",
+"why": "spoken તઈ; S heard it",
+"heard": "Sarvam: તઈ",
 "t": 3669839,
-"src": "yt"
+"src": "asr"
 },
 {
 "id": "5f785b8a",
@@ -2127,14 +2732,14 @@
 },
 {
 "id": "e591bc76",
-"cur": "હા, ચિન્માત્ર જોયા",
-"alt": "હા, ચિન્ન માત્ર જોયા",
+"cur": "હા, ચિન્માત્ર જોયા કરતા હોય,",
+"alt": "હા, ચિન્માત્ર જોયા કરતા,",
 "kind": "applied",
 "conf": "likely",
-"why": "Sanskrit term ચિન્માત્ર",
+"why": "Sanskrit term ચિન્માત્ર + S agrees with book",
 "heard": null,
 "t": 3696960,
-"src": "yt"
+"src": "asr+yt"
 },
 {
 "id": "16813a11",
@@ -2335,6 +2940,17 @@
 "src": "yt"
 },
 {
+"id": "e284547e",
+"cur": "અઘરી લાગે છે.",
+"alt": "અઘરી લાગે.",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard છે, as just before",
+"heard": "Sarvam: લાગે છે",
+"t": 3941680,
+"src": "asr"
+},
+{
 "id": "dc8bbf57",
 "cur": "હવે કંઈ કરવાનું",
 "alt": "હવે કઈ કરવાનું",
@@ -2366,6 +2982,28 @@
 "heard": null,
 "t": 3966960,
 "src": "yt"
+},
+{
+"id": "1d6ce540",
+"cur": "તેને જાણે છે કે",
+"alt": "તેને જાણે કે",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard છે; not as-if",
+"heard": "Sarvam: જાણે છે",
+"t": 3975839,
+"src": "asr"
+},
+{
+"id": "38fb7eb2",
+"cur": "ખવડાઈ રહ્યું છે.",
+"alt": "ખવડાઈ રહ્યું.",
+"kind": "applied",
+"conf": "likely",
+"why": "S; parallels ખઈ રહ્યો છે",
+"heard": "Sarvam: રહ્યું છે",
+"t": 3979359,
+"src": "asr"
 },
 {
 "id": "0ae44b77",
@@ -2412,6 +3050,17 @@
 "src": "yt"
 },
 {
+"id": "4f678df4",
+"cur": "નાખે છે ભઈ",
+"alt": "નાખે",
+"kind": "applied",
+"conf": "likely",
+"why": "S heard છે ભાઈ",
+"heard": "Sarvam: નાખે છે ભાઈ",
+"t": 4003359,
+"src": "asr"
+},
+{
 "id": "d04e578a",
 "cur": "ઉલટી કરતો",
 "alt": "ઉલટી ઉલટી કરતો",
@@ -2432,6 +3081,17 @@
 "heard": null,
 "t": 4007280,
 "src": "yt"
+},
+{
+"id": "278220f6",
+"cur": "અભ્યાસો રૂપી પલ્લવોવાળી, પલ્લવો",
+"alt": "અભ્યાસો રૂપી પલ્લવો, પલ્લવો",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book, joined",
+"heard": "Sarvam: પલ્લવો વાળી",
+"t": 4037920,
+"src": "asr"
 },
 {
 "id": "43b5edad",
@@ -2478,6 +3138,17 @@
 "src": "yt"
 },
 {
+"id": "ef0b9abe",
+"cur": "પાત્ર જણાય છે.",
+"alt": "પાત્ર જણાય.",
+"kind": "applied",
+"conf": "sure",
+"why": "S agrees with book",
+"heard": "Sarvam: જણાય છે",
+"t": 4097279,
+"src": "asr"
+},
+{
 "id": "497c2317",
 "cur": "દેહધારી છતાં પણ નિરહંકારી ચિત્તવાળા",
 "alt": "દેહધારી છતા પણ નિરઅહંકારી ચિત્તવાળા",
@@ -2487,6 +3158,17 @@
 "heard": null,
 "t": 4123040,
 "src": "yt"
+},
+{
+"id": "cc1b7ff9",
+"cur": "નથી. મળ હોતો નથી",
+"alt": "નથી. મળતો નથી",
+"kind": "applied",
+"conf": "sure",
+"why": "S: મળ, વિક્ષેપ, then નિર્મળ",
+"heard": "Sarvam: મળ હોતો",
+"t": 4131839,
+"src": "asr"
 },
 {
 "id": "a111945a",
@@ -2511,6 +3193,17 @@
 "src": "yt"
 },
 {
+"id": "adbb688d",
+"cur": "એટલા બધા સો વાર",
+"alt": "એટલા બધાસ વાર",
+"kind": "applied",
+"conf": "sure",
+"why": "બધાસ garbled; S સો (100)",
+"heard": "Sarvam: બધા 100",
+"t": 4160159,
+"src": "asr"
+},
+{
 "id": "84c48f0d",
 "cur": "ત્યાં આગળે, તમને",
 "alt": "ત્યાં આગળ તમને",
@@ -2522,6 +3215,50 @@
 "src": "yt"
 },
 {
+"id": "94dfecb8",
+"cur": "જ જાય કે.",
+"alt": "જ જાય.",
+"kind": "applied",
+"conf": "likely",
+"why": "quote-introducing કે dropped; S heard",
+"heard": "Sarvam: જાય કે",
+"t": 4180719,
+"src": "asr"
+},
+{
+"id": "5a175ef5",
+"cur": "જ છે ને, બધે",
+"alt": "જ છેને, બતે",
+"kind": "applied",
+"conf": "sure",
+"why": "બતે nonsense; S બધે; split ને",
+"heard": "Sarvam: છે ને બધે",
+"t": 4184080,
+"src": "asr"
+},
+{
+"id": "9d3d7e50",
+"cur": "આવું કર્યું ને,",
+"alt": "આવું કર્યું,",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped ને; S આવું કર્યું ને",
+"heard": "Sarvam: કર્યું ને",
+"t": 4185120,
+"src": "asr"
+},
+{
+"id": "357a5073",
+"cur": "ભાવે એને જોઈ જ",
+"alt": "ભાવે ને જોઈ જ",
+"kind": "applied",
+"conf": "likely",
+"why": "watched him; S એને",
+"heard": "Sarvam: એને જોએ",
+"t": 4189920,
+"src": "asr"
+},
+{
 "id": "4e2b3404",
 "cur": "કરવા નહીં, હમજી",
 "alt": "કરવા નહી હમજી",
@@ -2531,6 +3268,39 @@
 "heard": null,
 "t": 4200320,
 "src": "yt"
+},
+{
+"id": "f67f2b6c",
+"cur": "તો 99એ અટકી",
+"alt": "તો 99 અટકી",
+"kind": "applied",
+"conf": "likely",
+"why": "stop at 99; S 99એ",
+"heard": "Sarvam: 99એ",
+"t": 4206159,
+"src": "asr"
+},
+{
+"id": "8aba269a",
+"cur": "એના પર શું",
+"alt": "એના પણ શું",
+"kind": "applied",
+"conf": "likely",
+"why": "faith on it; S એના પર",
+"heard": "Sarvam: પર",
+"t": 4230480,
+"src": "asr"
+},
+{
+"id": "9e8c653b",
+"cur": "સમજવું પડશે તમારે. ધીરે",
+"alt": "સમજવું પડશે છે તમારે. ધીરે",
+"kind": "applied",
+"conf": "likely",
+"why": "પડશે છે broken; S lacks છે",
+"heard": "Sarvam: ",
+"t": 4271120,
+"src": "asr"
 },
 {
 "id": "51a612dc",
@@ -2555,6 +3325,17 @@
 "src": "yt"
 },
 {
+"id": "5540e86f",
+"cur": "મળો.\n\nદ્વેષવાળી વાસનાવાળા હશો",
+"alt": "મળો.\n\nદ્વેષવાળી વાસના ના વાળા હશો",
+"kind": "applied",
+"conf": "sure",
+"why": "split ના garbles; S, as before",
+"heard": "Sarvam: વાસનાવાળા",
+"t": 4300400,
+"src": "asr"
+},
+{
 "id": "6a15c100",
 "cur": "ને નહીં તો",
 "alt": "ને નહી તો",
@@ -2577,15 +3358,15 @@
 "src": "yt"
 },
 {
-"id": "87257434",
-"cur": "કે મુઆ છોડને",
-"alt": "કે મુ આ છોડને",
+"id": "9669886a",
+"cur": "એટલે બોલે ને કે મુઆ છોડને",
+"alt": "એટલે બોલેને કે મુઆ છોડને",
 "kind": "applied",
-"conf": "likely",
-"why": "word cut in two, as later",
-"heard": null,
-"t": 4322000,
-"src": "yt"
+"conf": "sure",
+"why": "split particle ને (rule 8) + word cut in two, as later",
+"heard": "Sarvam: બોલે",
+"t": 4321360,
+"src": "asr+yt"
 },
 {
 "id": "216c254b",
@@ -2597,6 +3378,17 @@
 "heard": null,
 "t": 4358880,
 "src": "yt"
+},
+{
+"id": "7063363a",
+"cur": "વાસનાઓને મારો, ભગાડો, અને",
+"alt": "વાસનાઓને મારો, બગાડો, અને",
+"kind": "applied",
+"conf": "likely",
+"why": "kill, chase away; S ભગાડો",
+"heard": "Sarvam: ભગાડો",
+"t": 4365280,
+"src": "asr"
 },
 {
 "id": "29795f79",
@@ -2654,6 +3446,17 @@
 "src": "yt"
 },
 {
+"id": "8e3cbf13",
+"cur": "કે ત્યાં આગળ.",
+"alt": "કે ત્યાગા.",
+"kind": "applied",
+"conf": "sure",
+"why": "ત્યાગા nonsense; S ત્યાં આગળ",
+"heard": "Sarvam: ત્યાં આગળ",
+"t": 4432480,
+"src": "asr"
+},
+{
 "id": "e97d92f8",
 "cur": "રહેલો આત્મવેત્તા જન્મતો",
 "alt": "રહેલો આત્મવેતા જન્મતો",
@@ -2665,6 +3468,17 @@
 "src": "yt"
 },
 {
+"id": "8ee4c913",
+"cur": "અને મરતો પણ નથી.",
+"alt": "અને મરતો તો પણ નથી.",
+"kind": "applied",
+"conf": "sure",
+"why": "reading book: મરતો પણ નથી; S",
+"heard": "Sarvam: ",
+"t": 4448159,
+"src": "asr"
+},
+{
 "id": "1cc1f514",
 "cur": "પણ આત્મવેત્તાને કોઈ",
 "alt": "પણ આત્મવેતતાને કોઈ",
@@ -2674,6 +3488,28 @@
 "heard": null,
 "t": 4457360,
 "src": "yt"
+},
+{
+"id": "2753966e",
+"cur": "છે. એની જોડે",
+"alt": "છે. તે જોડે",
+"kind": "applied",
+"conf": "likely",
+"why": "તે જોડે odd; S એની જોડે",
+"heard": "Sarvam: એની",
+"t": 4483440,
+"src": "asr"
+},
+{
+"id": "965a145c",
+"cur": "તમે છોડતા જ નથી",
+"alt": "તમે છોડતા નથી",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped જ; S heard it",
+"heard": "Sarvam: છોડતા જ",
+"t": 4486239,
+"src": "asr"
 },
 {
 "id": "21e5acca",
@@ -2707,6 +3543,17 @@
 "heard": null,
 "t": 4516560,
 "src": "yt"
+},
+{
+"id": "2400369f",
+"cur": "છે કે જે, સમુચ્ચય",
+"alt": "છે કે છે, સમુચ્ચય",
+"kind": "applied",
+"conf": "likely",
+"why": "relative જે...એટલે; S જે",
+"heard": "Sarvam: જે",
+"t": 4521679,
+"src": "asr"
 },
 {
 "id": "c093b42e",
@@ -2775,6 +3622,17 @@
 "src": "yt"
 },
 {
+"id": "82aeddba",
+"cur": "કે આવા યાર,",
+"alt": "કે આ વાર યાર,",
+"kind": "check",
+"conf": "unsure",
+"why": "આવા odd; S આ વાર; listen",
+"heard": "Sarvam: આ વાર",
+"t": 4575440,
+"src": "asr"
+},
+{
 "id": "d2c2267d",
 "cur": "ફરી નહીં આવતા.",
 "alt": "ફરી નહી આવતા.",
@@ -2819,6 +3677,17 @@
 "src": "yt"
 },
 {
+"id": "fd61cc59",
+"cur": "બસ.\n\nઈટ ઇઝ ઇનફ.",
+"alt": "બસ.\n\nઈટ ઇસ ઇનફ.",
+"kind": "applied",
+"conf": "likely",
+"why": "English is; S ઇઝ",
+"heard": "Sarvam: ઇઝ",
+"t": 4628960,
+"src": "asr"
+},
+{
 "id": "2a4b8fa3",
 "cur": "છે. શમદમ સાધન",
 "alt": "છે. સમદમ સાધન",
@@ -2841,15 +3710,15 @@
 "src": "yt"
 },
 {
-"id": "049322f3",
-"cur": "પણ સંસાર નહીં રચું. કોઈ",
-"alt": "પણ સંસાર નહી રચું. કોઈ",
+"id": "299ffcff",
+"cur": "હું ક્યારેય પણ સંસાર નહીં રચું. કોઈ",
+"alt": "હું ક્યારે પણ સંસાર નહીં રચું. કોઈ",
 "kind": "applied",
 "conf": "likely",
-"why": "RULES 2 spelling",
-"heard": null,
-"t": 4653679,
-"src": "yt"
+"why": "dropped ય; S ક્યારેય પણ + RULES 2 spelling",
+"heard": "Sarvam: ક્યારેય",
+"t": 4652400,
+"src": "asr+yt"
 },
 {
 "id": "4de1052f",
@@ -2863,26 +3732,26 @@
 "src": "yt"
 },
 {
-"id": "bd35d830",
-"cur": "આ નહીં. હવે",
-"alt": "આ નહી હવે",
+"id": "2dabc11e",
+"cur": "આ નહીં એમ.",
+"alt": "આ નહીં.",
 "kind": "applied",
 "conf": "likely",
-"why": "RULES 2 spelling",
-"heard": null,
+"why": "closing એમ dropped; S heard",
+"heard": "Sarvam: નહીં એમ",
 "t": 4660800,
-"src": "yt"
+"src": "asr"
 },
 {
-"id": "51387457",
-"cur": "બધા નહીં પાડું",
-"alt": "બધા નહી પાડું",
+"id": "123fffcd",
+"cur": "આ બધામાં નહીં પડું કે,",
+"alt": "આ બધા નહીં પાડું કે,",
 "kind": "applied",
 "conf": "likely",
-"why": "RULES 2 spelling",
-"heard": null,
-"t": 4662480,
-"src": "yt"
+"why": "won't get into all this; S + નહીં પડું = not fall in; S",
+"heard": "Sarvam: બધામાં",
+"t": 4662080,
+"src": "asr"
 },
 {
 "id": "54fcbc36",
@@ -2918,6 +3787,17 @@
 "src": "yt"
 },
 {
+"id": "3271d0ff",
+"cur": "છે, તેને જ દેખતો",
+"alt": "છે, તેને દેખતો",
+"kind": "applied",
+"conf": "sure",
+"why": "book and S: તેને જ",
+"heard": "Sarvam: તેને જ",
+"t": 4709120,
+"src": "asr"
+},
+{
 "id": "c0233eed",
 "cur": "બીજું કંઈ જોતા",
 "alt": "બીજું કઈ જોતા",
@@ -2927,6 +3807,28 @@
 "heard": null,
 "t": 4718880,
 "src": "yt"
+},
+{
+"id": "9d7b7994",
+"cur": "અમુક પેલા હોય",
+"alt": "અમુક પહેલા હોય",
+"kind": "applied",
+"conf": "sure",
+"why": "some of those; પહેલા misfit; S",
+"heard": "Sarvam: પેલા",
+"t": 4721679,
+"src": "asr"
+},
+{
+"id": "4a40cf4a",
+"cur": "છે? રતાંધળા કે છે.",
+"alt": "છે? રતાઆંધળા કે છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "word રતાંધળા; S; keep કે",
+"heard": "Sarvam: રતાંધળા કહે",
+"t": 4724480,
+"src": "asr"
 },
 {
 "id": "da077266",
@@ -2962,6 +3864,17 @@
 "src": "yt"
 },
 {
+"id": "446474b9",
+"cur": "ત્યાંથી હું છોડું તોય",
+"alt": "ત્યાંથી હું તોય",
+"kind": "applied",
+"conf": "sure",
+"why": "verb missing; parallel; S છોડું",
+"heard": "Sarvam: હું છોડું",
+"t": 4806640,
+"src": "asr"
+},
+{
 "id": "3284bf10",
 "cur": "અહીંથી છોડે છે",
 "alt": "અહીંથી છોટે છે",
@@ -2982,6 +3895,17 @@
 "heard": null,
 "t": 4838480,
 "src": "yt"
+},
+{
+"id": "4b41c1c3",
+"cur": "ત્યાંથી તો કે",
+"alt": "ત્યાંથી તું કે",
+"kind": "applied",
+"conf": "likely",
+"why": "his તો કે habit; S તો",
+"heard": "Sarvam: તો",
+"t": 4854400,
+"src": "asr"
 },
 {
 "id": "53fcef02",
@@ -3050,6 +3974,17 @@
 "src": "yt"
 },
 {
+"id": "6437e1c6",
+"cur": "વાળનો અગ્ર ભાગ",
+"alt": "વાળનો અગ્રણ ભાગ",
+"kind": "applied",
+"conf": "sure",
+"why": "અગ્રણ nonsense; tip of hair; S",
+"heard": "Sarvam: અગ્ર",
+"t": 5003199,
+"src": "asr"
+},
+{
 "id": "3cbbf4cd",
 "cur": "અમારો પેલો",
 "alt": "અમાર પેલો",
@@ -3070,6 +4005,17 @@
 "heard": null,
 "t": 5036560,
 "src": "yt"
+},
+{
+"id": "0a54b639",
+"cur": "નથી કે જ આગળ.",
+"alt": "નથી આગળ.",
+"kind": "check",
+"conf": "unsure",
+"why": "કે જ odd; S lacks; listen",
+"heard": "Sarvam: ",
+"t": 5084159,
+"src": "asr"
 },
 {
 "id": "6bb4a398",
@@ -3138,15 +4084,15 @@
 "src": "yt"
 },
 {
-"id": "7dca20cb",
-"cur": "બોલો. આધિઓના અને વ્યાધિઓના, આધિઓના અને",
-"alt": "બોલો. આદિઓના અને વ્યાધિઓના, આદિઓના અને",
+"id": "85835442",
+"cur": "મરણવાળો આ દેહ હું નથી. બોલો. આધિઓના અને વ્યાધિઓના, આધિઓના અને",
+"alt": "મરણવાળો આ દેહ એ હું નથી. બોલો. આધિઓના અને વ્યાધિઓના, આધિઓના અને",
 "kind": "applied",
-"conf": "likely",
-"why": "આધિ વ્યાધિ pair",
-"heard": null,
-"t": 5243120,
-"src": "yt"
+"conf": "sure",
+"why": "read line; S and book lack એ + આધિ વ્યાધિ pair",
+"heard": "Sarvam: ",
+"t": 5238239,
+"src": "asr+yt"
 },
 {
 "id": "e91753b1",
@@ -3182,6 +4128,17 @@
 "src": "yt"
 },
 {
+"id": "6b196c5f",
+"cur": "એમ જે જુએ છે તેને",
+"alt": "એમ જે જુવે છે તેને",
+"kind": "applied",
+"conf": "sure",
+"why": "book and S જુએ (RULES 1)",
+"heard": "Sarvam: જુએ",
+"t": 5430560,
+"src": "asr"
+},
+{
 "id": "cb3081df",
 "cur": "દોરામાં મણીઓનો સમૂહ",
 "alt": "દોરામાં મણીઓ નો સમૂહ",
@@ -3193,15 +4150,70 @@
 "src": "yt"
 },
 {
-"id": "7f0f6cb0",
-"cur": "છે. જેમ તરંગ એ સમુદ્રનો",
-"alt": "છે. તેમ તરંગે સમુદ્રનો",
+"id": "ae225a6f",
+"cur": "જ વિચક્ષણ સમજવો. હું",
+"alt": "જ વિચક્ષણ સમજવું. હું",
 "kind": "applied",
-"conf": "likely",
-"why": "જેમ...તેમ correlative needed",
-"heard": null,
+"conf": "sure",
+"why": "book and S સમજવો",
+"heard": "Sarvam: સમજવો",
+"t": 5455199,
+"src": "asr"
+},
+{
+"id": "1522149b",
+"cur": "જીવ કહેવાઉં છું",
+"alt": "જીવ કહેવાવ છું",
+"kind": "applied",
+"conf": "sure",
+"why": "reading book; S agrees",
+"heard": "Sarvam: કહેવાઉં",
+"t": 5458480,
+"src": "asr"
+},
+{
+"id": "647d3549",
+"cur": "કેવળ ચૈતન્યૈક રસ જ છે,",
+"alt": "કેવળ ચૈતન્યક રસ છે,",
+"kind": "applied",
+"conf": "sure",
+"why": "book ચૈતન્યૈકરસ; S ચૈતન્ય એક + book and S: રસ જ છે",
+"heard": "Sarvam: ચૈતન્ય એક",
+"t": 5474719,
+"src": "asr"
+},
+{
+"id": "2ef8b85a",
+"cur": "તેમ તરંગ એ",
+"alt": "જેમ તરંગ એ",
+"kind": "applied",
+"conf": "sure",
+"why": "book, S and Y: તેમ",
+"heard": "Sarvam: તેમ તરંગે",
 "t": 5481840,
-"src": "yt"
+"src": "asr"
+},
+{
+"id": "71d11892",
+"cur": "તેમ ત્રિલોક એ મારો",
+"alt": "તેમ ત્રિલોક મારો",
+"kind": "applied",
+"conf": "sure",
+"why": "book and S: ત્રિલોક એ",
+"heard": "Sarvam: ત્રિલોક એ",
+"t": 5486400,
+"src": "asr"
+},
+{
+"id": "31693c30",
+"cur": "આત્મવિચારો એ સઘળું",
+"alt": "આત્મવિચારો એસ સઘળું",
+"kind": "applied",
+"conf": "sure",
+"why": "એસ garbled; book and S એ",
+"heard": "Sarvam: એ",
+"t": 5551840,
+"src": "asr"
 },
 {
 "id": "fb50c58f",
@@ -3248,6 +4260,28 @@
 "src": "yt"
 },
 {
+"id": "9f56f962",
+"cur": "પણ કોઈપણ પ્રવૃત્તિથી રંગાતો",
+"alt": "પણ કોઈપણ પ્રવૃત્તિ રંગાતો",
+"kind": "applied",
+"conf": "sure",
+"why": "book and S: પ્રવૃત્તિથી",
+"heard": "Sarvam: કોઈ પણ પ્રવૃત્તિથી",
+"t": 5690639,
+"src": "asr"
+},
+{
+"id": "5b6df14b",
+"cur": "સાક્ષાત મહેશ્વર છે.\n\nજે",
+"alt": "સાક્ષાત મહેશ્વર.\n\nજે",
+"kind": "applied",
+"conf": "sure",
+"why": "dropped છે; book and S",
+"heard": "Sarvam: મહેશ્વર છે",
+"t": 5698960,
+"src": "asr"
+},
+{
 "id": "75034ab3",
 "cur": "અને સુષુપ્તિથી છૂટી",
 "alt": "અને સુશોપ્તિથી છૂટી",
@@ -3259,15 +4293,15 @@
 "src": "yt"
 },
 {
-"id": "81c088ad",
-"cur": "નમસ્કાર કરું છું, નમસ્કાર કરું છું, નમસ્કાર કરું.",
-"alt": "નમસ્કાર કરું છું, નમસ્કાર સ્કાર કરું છું, નમસ્કાર કરું.",
+"id": "caf3043a",
+"cur": "છું, નમસ્કાર કરું છું. સકળ",
+"alt": "છું, નમસ્કાર કરું. સકળ",
 "kind": "applied",
 "conf": "likely",
-"why": "stutter fragment removed",
-"heard": null,
-"t": 5729679,
-"src": "yt"
+"why": "dropped છું; parallel; S",
+"heard": "Sarvam: કરું છું",
+"t": 5731360,
+"src": "asr"
 },
 {
 "id": "8b07beb2",
@@ -3325,6 +4359,17 @@
 "src": "yt"
 },
 {
+"id": "9edc2aad",
+"cur": "ગયો છે કે છે. પણ",
+"alt": "ગયો છે કે. પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "closing કે છે; S heard",
+"heard": "Sarvam: કે છે",
+"t": 5804960,
+"src": "asr"
+},
+{
 "id": "9f5d64c1",
 "cur": "એ જીવન્મુક્ત છે. એ જીવન્મુક્તનો દેહ",
 "alt": "એ જીવન મુક્ત છે. એ જીવન મુક્તનો દેહ",
@@ -3334,6 +4379,17 @@
 "heard": null,
 "t": 5815119,
 "src": "yt"
+},
+{
+"id": "b5570769",
+"cur": "કરતો દેખાય છે.",
+"alt": "કરતો દેખાય.",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped છે; S heard it",
+"heard": "Sarvam: દેખાય છે",
+"t": 5826000,
+"src": "asr"
 },
 {
 "id": "a9b02439",
@@ -3347,15 +4403,37 @@
 "src": "yt"
 },
 {
-"id": "ac0b0f21",
-"cur": "બોલે નહીં, પણ એને",
-"alt": "બોલે નહી પ એને",
+"id": "4cc5db69",
+"cur": "કારણ કે એ જાણે",
+"alt": "કારણ કે જાણે",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule",
-"heard": null,
-"t": 5849920,
-"src": "yt"
+"why": "dropped એ; S heard it",
+"heard": "Sarvam: કે એ",
+"t": 5845360,
+"src": "asr"
+},
+{
+"id": "aad867ff",
+"cur": "આ ભ્રાંતિ છે.\n\nબહાર",
+"alt": "આ ભ્રાંતિ.\n\nબહાર",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped છે; S heard it",
+"heard": "Sarvam: ભ્રાંતિ છે",
+"t": 5846320,
+"src": "asr"
+},
+{
+"id": "b3b255ec",
+"cur": "પણ એણે અંદરથી",
+"alt": "પણ એને અંદરથી",
+"kind": "applied",
+"conf": "sure",
+"why": "he is doer of જાણી લીધું",
+"heard": "Sarvam: એને",
+"t": 5850800,
+"src": "asr"
 },
 {
 "id": "14f2c8d5",
@@ -3367,6 +4445,28 @@
 "heard": null,
 "t": 5865679,
 "src": "yt"
+},
+{
+"id": "0a3a9ec3",
+"cur": "પણ એ એવા મુક્ત",
+"alt": "પણ એવું મુક્ત",
+"kind": "applied",
+"conf": "likely",
+"why": "એવું odd; S એ એવા મુક્ત",
+"heard": "Sarvam: એ એવા",
+"t": 5873040,
+"src": "asr"
+},
+{
+"id": "b5ebe3e7",
+"cur": "જાય છે એમ.",
+"alt": "જાય છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "closing એમ dropped; S heard",
+"heard": "Sarvam: છે એમ",
+"t": 5889199,
+"src": "asr"
 },
 {
 "id": "0c1cf2b1",
@@ -3389,6 +4489,17 @@
 "heard": null,
 "t": 5909119,
 "src": "yt"
+},
+{
+"id": "3902f8e2",
+"cur": "કારણ કે એ છે",
+"alt": "કારણ કે છે",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped એ; S કે એ છે",
+"heard": "Sarvam: કે એ",
+"t": 5915199,
+"src": "asr"
 },
 {
 "id": "52dbc179",
@@ -3491,14 +4602,14 @@
 },
 {
 "id": "c99ab796",
-"cur": "થાય નહીં. તોય",
-"alt": "થાય નહી તોય",
+"cur": "થાય નહીં. તોય પેલા કે પણ",
+"alt": "થાય નહીં. તોય પહેલા પણ",
 "kind": "applied",
 "conf": "likely",
-"why": "spelling rule",
+"why": "spelling rule + those ones say; S પેલા કે",
 "heard": null,
 "t": 6105199,
-"src": "yt"
+"src": "asr+yt"
 },
 {
 "id": "f1082172",
@@ -3521,6 +4632,17 @@
 "heard": null,
 "t": 6139040,
 "src": "yt"
+},
+{
+"id": "cc4146f4",
+"cur": "લઈ હવું લીધો",
+"alt": "લઈ હઉ લીધો",
+"kind": "check",
+"conf": "unsure",
+"why": "હવું odd; S હઉ (also?); listen",
+"heard": "Sarvam: હઉ",
+"t": 6144000,
+"src": "asr"
 },
 {
 "id": "b2ff2cf9",
@@ -3567,6 +4689,17 @@
 "src": "yt"
 },
 {
+"id": "e20f6e14",
+"cur": "એટલા પૂરતા તમને એ",
+"alt": "એટલા પૂરતા તમર એ",
+"kind": "applied",
+"conf": "sure",
+"why": "તમર nonsense; S તમને",
+"heard": "Sarvam: પૂરતું તમને",
+"t": 6199840,
+"src": "asr"
+},
+{
 "id": "2740bc9e",
 "cur": "તો? કંઈક કોકની",
 "alt": "તો? કઈક કોકની",
@@ -3578,15 +4711,15 @@
 "src": "yt"
 },
 {
-"id": "817c35a8",
-"cur": "હાજરીમાં સમર્પણ",
-"alt": "હાજરીમાં માં સમર્પણ",
+"id": "a6df09e5",
+"cur": "સમર્પણ થવું જોઈએ અહંકારની.",
+"alt": "સમર્પણ થવું અહંકારની.",
 "kind": "applied",
-"conf": "likely",
-"why": "repeated suffix removed",
-"heard": null,
-"t": 6259119,
-"src": "yt"
+"conf": "sure",
+"why": "helper dropped; S થવું જોઈએ",
+"heard": "Sarvam: થવું જોઈએ",
+"t": 6259840,
+"src": "asr"
 },
 {
 "id": "86dc5319",
@@ -3600,6 +4733,17 @@
 "src": "yt"
 },
 {
+"id": "db28a12a",
+"cur": "ફરી રહે છે.",
+"alt": "ફરી રહે.",
+"kind": "applied",
+"conf": "likely",
+"why": "dropped છે; S ફરી રહે છે",
+"heard": "Sarvam: રહે છે",
+"t": 6288480,
+"src": "asr"
+},
+{
 "id": "d9246967",
 "cur": "પછી કંઈ ની",
 "alt": "પછી કઈ ની",
@@ -3609,7 +4753,18 @@
 "heard": null,
 "t": 6292400,
 "src": "yt"
+},
+{
+"id": "cadfe9b7",
+"cur": "કરુણા વંધુ કૃપાળુ જ્ઞાની. જય",
+"alt": "કરુણા વંધુ કૃપાળુ જ્ઞાની. જય",
+"kind": "check",
+"conf": "unsure",
+"why": "વંધુ nonsense; S વંદો/વંદું?; listen + S જ્ઞાનીની, goes with c561; listen",
+"heard": "Sarvam: વંદો",
+"t": 6304239,
+"src": "asr"
 }
 ],
-"made": "2026-12-22-claude-2026-12-14"
+"made": "2026-12-22-asr"
 }
