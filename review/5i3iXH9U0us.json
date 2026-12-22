@@ -433,14 +433,14 @@
 },
 {
 "id": "0184b71d",
-"cur": "હોય નામ લોકો હસે, બસ",
-"alt": "હોય નામ લોકો હસે, બસ",
+"cur": "હોય નામ લોકો",
+"alt": "હોય ને આમ લોકો",
 "kind": "check",
 "conf": "unsure",
-"why": "Doc નામ makes no sense + joke: people laugh",
+"why": "Doc નામ makes no sense",
 "heard": "Sarvam: એના આમ",
 "t": 785120,
-"src": "asr+yt"
+"src": "asr"
 },
 {
 "id": "b8f2d757",

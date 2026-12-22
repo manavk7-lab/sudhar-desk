@@ -2611,14 +2611,14 @@
 },
 {
 "id": "35e1f4e9",
-"cur": "જોતો કરો જરાક. તો",
-"alt": "જોતો કરો જરાક. તો",
+"cur": "જોતો કરો જરાક.",
+"alt": "જોતો કર લો જરાક.",
 "kind": "check",
 "conf": "unsure",
-"why": "તું…કરો mismatch; S કર લો + filler deleted (RULES 7)",
+"why": "તું…કરો mismatch; S કર લો",
 "heard": "Sarvam: કર લો",
 "t": 3197440,
-"src": "asr+yt"
+"src": "asr"
 },
 {
 "id": "8ca331cd",

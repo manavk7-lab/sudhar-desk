@@ -2599,17 +2599,6 @@
 "src": "yt"
 },
 {
-"id": "1fb0840c",
-"cur": "તો પણ સ્ફૂટ એટલે કે",
-"alt": "તો પણ સ્ફૂટ એટલે કે",
-"kind": "applied",
-"conf": "likely",
-"why": "Sanskrit term spelling; book: તો પણ સ્ફૂટ દેખાય છે (the book's spelling)",
-"heard": null,
-"t": 3624400,
-"src": "yt"
-},
-{
 "id": "e7c5542f",
 "cur": "બીજો પેટા પ્રશ્ન",
 "alt": "બીજો પેટાપ પ્રશ્ન",
@@ -5372,14 +5361,14 @@
 },
 {
 "id": "02510e5b",
-"cur": "પાણી ત્યાગ એટલે ઝાંઝવાનું જળ",
-"alt": "પાણી ત્યાગ એટલે ઝાંઝવાનું જળ",
+"cur": "પાણી ત્યાગ એટલે",
+"alt": "પાણી ત્યાં એટલે",
 "kind": "check",
 "conf": "unsure",
-"why": "ત્યાગ makes no sense; S ત્યાં + spelling, mirage ઝાંઝવાં",
+"why": "ત્યાગ makes no sense; S ત્યાં",
 "heard": "Sarvam: ત્યાં",
 "t": 7195679,
-"src": "asr+yt"
+"src": "asr"
 },
 {
 "id": "161bb15e",
@@ -6042,15 +6031,15 @@
 "src": "yt"
 },
 {
-"id": "ae19f875",
-"cur": "હોવા છતાં પણ આત્માને જાણી શકતો નથી. પ્રેત",
-"alt": "હોવા છતાં પણ આત્માને જાણી શકતો નથી. પ્રેત",
-"kind": "applied",
-"conf": "likely",
-"why": "spelling rule છતા→છતાં; stutter fragment removed + S hears question એ કેવી રીતે; listen",
-"heard": null,
-"t": 7984960,
-"src": "asr+yt"
+"id": "f0572f37",
+"cur": "જાણી શકતો નથી. પ્રેત",
+"alt": "જાણી શકતો નથી. એ કેવી રીતે. પ્રેત",
+"kind": "check",
+"conf": "unsure",
+"why": "S hears question એ કેવી રીતે; listen",
+"heard": "Sarvam: નથી એ કેવી રીતે",
+"t": 7987440,
+"src": "asr"
 },
 {
 "id": "43fc6c55",

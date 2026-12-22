@@ -245,15 +245,15 @@
 "src": "yt"
 },
 {
-"id": "0b72dd86",
-"cur": "બધું સુષુપ્તિની અંદર એવા જ જતો",
-"alt": "બધું સુષુપ્તિની અંદર એવા જ જતો",
-"kind": "applied",
-"conf": "likely",
-"why": "Sanskrit term spelling + એવા જ odd; S: એ અવાજ",
-"heard": null,
-"t": 451759,
-"src": "asr+yt"
+"id": "8b3e2488",
+"cur": "અંદર એવા જ જતો",
+"alt": "અંદર એ એવો જ જતો",
+"kind": "check",
+"conf": "unsure",
+"why": "એવા જ odd; S: એ અવાજ",
+"heard": "Sarvam: એ અવાજ",
+"t": 452960,
+"src": "asr"
 },
 {
 "id": "8c2912c9",
@@ -763,14 +763,14 @@
 },
 {
 "id": "dbf1c77c",
-"cur": "છે, સત્યસ 49. એટલે",
-"alt": "છે, સત્યસ 49. એટલે",
+"cur": "છે, સત્યસ 49.",
+"alt": "છે, સાત સાતા 49.",
 "kind": "check",
 "conf": "unsure",
-"why": "garbled; 7x7=49 table phrase? + filler deleted (RULES 7)",
+"why": "garbled; 7x7=49 table phrase?",
 "heard": "Sarvam: સત્યુ સત્યુ",
 "t": 963199,
-"src": "asr+yt"
+"src": "asr"
 },
 {
 "id": "cd5f17a2",

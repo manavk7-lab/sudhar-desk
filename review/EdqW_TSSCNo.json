@@ -652,17 +652,6 @@
 "src": "asr"
 },
 {
-"id": "a1888618",
-"cur": "છે. જેથી જન્મ થાય છે તે વાસનાને",
-"alt": "છે. જેથી જન્મ થાય છે તે વાસનાને",
-"kind": "applied",
-"conf": "likely",
-"why": "Sarvam and YouTube both heard તેથી; book: જેથી જન્મ આપે છે તે વાસનાને મલિન જાણવી (જેથી…તે; Sarvam: તેથી); listen: book has આપે છે, Sarvam થાય છે",
-"heard": "Sarvam: તેથી",
-"t": 1754550,
-"src": "asr"
-},
-{
 "id": "111e8a15",
 "cur": "બોડી ય ખતમ",
 "alt": "બોડી એ ખતમ",
@@ -1903,17 +1892,6 @@
 "why": "doer of past action",
 "heard": null,
 "t": 4864545,
-"src": "yt"
-},
-{
-"id": "979bbe92",
-"cur": "હવે આગળ કહે છે, આ અતિવાહિક નામનું.",
-"alt": "હવે આગળ કહે છે, આ અતિવાહિક નામનું.",
-"kind": "applied",
-"conf": "likely",
-"why": "Sanskrit term spelling, twice; book: અતિવાહિક (Sarvam: અતિવાહિક)",
-"heard": null,
-"t": 4871864,
 "src": "yt"
 },
 {

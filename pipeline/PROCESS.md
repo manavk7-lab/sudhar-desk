@@ -259,6 +259,8 @@ If Gemini refuses a piece (block_reason OTHER), `python3 t/gemsplit.py audio/m39
    After the punctuation pass use `--overlaps-only` (LOST items were folded already), and when foldfix still says "could
    not fold", `python3 t/mergeover.py VM/final.txt VM/items_all_final.json` merges each overlapping pair (cur = union,
    alt = both undone); what it cannot merge: `python3 t/mergealign.py VM/final.txt VM/items_all_final.json VM/doc_orig.txt` (15 Nov) merges each overlapping group with alt taken from the Doc itself through a word alignment (no undo order needed); revertcheck after.
+   Always finish with `python3 t/restorechecks.py REVIEW.json TEXT.txt VM/items_all_final.json` (22 Dec): overlap merging can turn a listen
+   question into an item with cur == alt; this puts the question back and drops items that only cancelled out.
    (add the punctuation items from rev_punct.json). Check: every item's `cur` occurs exactly once in final.txt.
 5. Last checks on final.txt: no quotation marks or brackets; every paragraph ends in a stop (except the closing
    "જય સચ્ચિદાનંદ" and the line just before a mantra); mantras laid out as in C5.4; sha256 of the text = **NEW**.
@@ -700,5 +702,5 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 | યોગ વશિષ્ઠ - 20 | z_EFtR-QkhU | camera file C0090, 1 h 21 m; book paras ~765–803 | captions first, 21 Dec, 212 ✎, 8,016 words; same day: Sarvam pass (4 silent recordings, desktop Chrome; a broken middle recording re-done as yv90x/yv90y), judges (55 fix, 55 maybe, 6 ask left for Manav), Doc written and checked equal, 301 ✎; same day: checked against the speaker's book (BOOKCHECK agent 132 rows + 11 listen-only, + book punctuation), Doc written and checked equal, 415 ✎ |
 | યોગ વશિષ્ઠ - 21 | KJl7Jp-G8qo | camera file C0091, 1 h 30 m; book paras ~799–828 | captions first, 21 Dec, 308 ✎, 10,301 words; opens with the two Hanuman Chalisa dohas in standard text; same day: Sarvam pass (2 silent halves, desktop Chrome), judges (50 fix, 77 maybe, 12 ask left for Manav), Doc written and checked equal, 413 ✎; same day: checked against the speaker's book (BOOKCHECK agent 66 rows + 8 listen-only, + book punctuation), Doc written and checked equal, 458 ✎ |
 | યોગ વશિષ્ઠ - 22 | kfyfJC_u6DM | camera file C0092, 1 h 45 m; book paras ~816–863 | captions first, 22 Dec, 328 ✎, 11,010 words; same day: Sarvam pass (2 silent halves, desktop Chrome), judges (62 fix, 72 maybe, 9 ask left for Manav), Doc written and checked equal, 433 ✎; same day: checked against the speaker's book (BOOKCHECK agent 91 rows + 10 listen-only, + book punctuation), Doc written and checked equal, 511 ✎ |
-| યોગ વશિષ્ઠ - 23 | 35gi8FTP_oU | camera file C0093, 1 h 15 m; book paras ~861–894 | captions first, 22 Dec, 249 ✎, 7,911 words; Sarvam pass + book check to follow |
+| યોગ વશિષ્ઠ - 23 | 35gi8FTP_oU | camera file C0093, 1 h 15 m; book paras ~861–894 | captions first, 22 Dec, 249 ✎, 7,911 words; same day: Sarvam pass (2 silent halves, desktop Chrome), judges (86 fix, 70 maybe, 10 ask left for Manav), Doc written and checked equal, 371 ✎; book check to follow |
 
