@@ -356,6 +356,8 @@ and visarga changed, post with OLD = his text's hash, merge_review into the exis
    create_file → read_doc + doctext.py → `t/addone.py` + `pushnew.sh` → recording → `sarpass.sh` → judges → `judged.sh` →
    BOOKCHECK → `booked.sh` (read its dry list) → `wrapbook.sh` (book punctuation, `realign.py`, `mergeitems.py`, checks) →
    whole-Doc write (64 KB per call, so one call per piece) → `t/finishall.py` → `pushpart.sh`.
+   (23 Dec: `wrapbook.sh` used to pipe bookpunct.py into `head`, which could stop it before it saved; it now writes
+   `bcNN/bookpunct.log` and stops on an error. The text's sha must differ between `booked.sh` and `wrapbook.sh`.)
    After any change in the Infinite repo's talks: `node scripts/build-talks.mjs; node scripts/build-catalog.mjs; node scripts/stamp.mjs`.
 3. Any posted version can be undone from the Doc's version history (File › Version history).
 4. **Without the cache key in the browser (6 Nov, from ઉપનિષદ - 12 on).** Claude must never read the cache key into its
