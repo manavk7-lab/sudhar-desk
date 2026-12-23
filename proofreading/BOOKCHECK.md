@@ -57,6 +57,9 @@ Your job: find every place where he is READING and the transcript does not spell
 - Doc conventions that stay: તત્વ (not તત્ત્વ), સન્યાસ / સન્યાસી, મહીં for મય, જોઈએ, આગળે; no brackets for his own spoken asides (the book's brackets stay, rule 3), no quotes, no apostrophes.
 - Mantras already in standard Sanskrit layout (lines ending । / ॥) — leave them.
 
+- But a word that makes no sense where a close-sounding word clearly fits (RULES 8, Manav 23 Dec): write the fitting word, conf
+  "likely", even if the book prints the odd word too (book "સહકાર-તૃષ્ણાને ત્યજી દો", meaning અહંકાર).
+
 ## How to work
 Go through final.txt paragraph by paragraph. For each paragraph, find the book passage it reads (search book_gu.txt for
 2–3 distinctive words). Compare word by word. Use sar.txt for doubtful places.

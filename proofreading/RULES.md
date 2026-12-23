@@ -130,6 +130,13 @@ Some examples Manav fixed:
 
 The topic (Vedanta, Sadguru teaching), the grammar and the sentence tell you the right word.
 
+**The word that fits beats Sarvam** (Manav, 23 Dec: "u can changes words what fits rather than sarvam"). When the word that
+Sarvam or the captions heard does not fit the sentence and a word that SOUNDS CLOSE clearly does, write the word that fits, even
+if no engine heard it (all three had "તમે સહકાર અને તૃષ્ણા … ત્યજી દો"; the next sentence says અહંકારને ત્યજી દઉં → અહંકાર).
+It goes on the ✎ list, so he can undo it; do not leave it as a question. A question stays only where no word clearly fits.
+This is for mishearings. It is no reason to replace a word that already makes sense, or to make his spoken Gujarati "better".
+
+
 ## 9. Punctuation — full stops by pause AND meaning
 Manav: "when it is pause then it should be dot … but not always — apply your mind".
 Measured in his finished video 9 (0–1:34), with the pauses taken from the audio:

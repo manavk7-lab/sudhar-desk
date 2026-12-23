@@ -81,3 +81,7 @@ Reply with only the counts of fix / maybe / ask.
    near-sound of the book's word). When the Doc already has a normal word that fits and S heard the same (રહેલા for રહેલ,
    બંને for બંનેય, પર for ઉપર, કહેવામાં આવે છે for કહે છે), he said it that way: keep it — Manav kept 40 such spots in
    ઉપનિષદ - 39. Never change only spelling/anusvara/halant/digits for the book's sake.
+16. **The word that fits beats Sarvam** (Manav, 23 Dec: "u can changes words what fits rather than sarvam"; RULES 8). If neither the
+   Doc's word nor S/Y fits the sentence but a close-sounding word clearly does, decide "maybe" (or "fix" when the next sentence or
+   the book proves it) and write that word in "text". Use "ask" only when no word clearly fits. Never for a word that already makes
+   sense, and never to "improve" his spoken forms (rules 3, 5, 11, 12 stay).
