@@ -1,8 +1,9 @@
-// relay_page.js — run in the manavk7-lab.github.io tab that relay_yt.js opened. Fill __CK__ (python3 t/mkjs.py).
+// relay_page.js — run in the manavk7-lab.github.io tab that relay_yt.js opened. Nothing to fill in:
+// the cache key is read from this browser's own storage ('desk-ck', saved there by Manav), so no key is typed or shown.
 // Reads the Apps Script URL from Sudhar Desk's own saved settings (localStorage 'desk-gas'), so nobody types it.
 (()=>{
  if(window.__relay)return 'already';
- const CK='__CK__'; const G=JSON.parse(localStorage.getItem('desk-gas')||'{}');
+ const CK=localStorage.getItem('desk-ck')||''; if(!CK)return 'no desk-ck saved in this browser'; const G=JSON.parse(localStorage.getItem('desk-gas')||'{}');
  window.__relay={n:0,fail:0,last:null,hasUrl:!!G.url}; document.title='relay';
  window.addEventListener('message',async ev=>{
   if(ev.origin!=='https://www.youtube.com')return; const m=ev.data; if(!m||typeof m!=='object'||m.__sd!==1||m.ack)return;

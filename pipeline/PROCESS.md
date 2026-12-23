@@ -124,7 +124,7 @@ Names used below: `VM` = a working folder for this video inside `$SD_WORK` (e.g.
    inject `pipeline/browser/relay_yt.js` into the YouTube tab, then make a real click (computer tool) on the yellow
    "open relay" button it adds — a window can only be opened by a click. A new tab on manavk7-lab.github.io opens
    (sometimes the full Sudhar Desk app instead of version.txt; that works too). Inject `browser/relay_page.js` there
-   with `__CK__` filled. Test from the YouTube tab: `await window.__sdput('test',0,'hi')` → `true`.
+   (it reads the cache key from that site's own storage, `desk-ck`; no key is filled in or printed). Test from the YouTube tab: `await window.__sdput('test',0,'hi')` → `true`.
    (Opening YouTube *from* Sudhar Desk does not work: YouTube's opener policy cuts the link in that direction.)
 1. In the YouTube tab run `pipeline/browser/captions.js` (`__KEY__` = e.g. `cap39`). It takes the player's own
    caption request (or turns CC on for a moment), fetches it as json3, makes word lines `ms<TAB>word` and sends them
