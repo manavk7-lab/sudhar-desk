@@ -347,6 +347,12 @@ and visarga changed, post with OLD = his text's hash, merge_review into the exis
    longer OLD** (Manav has edited it — then rebuild from his version, never overwrite), writes the full text, reads
    it back and checks it is NEW. Poll `window.__jobPost` until `st:'done'` (`changed` / `verify-mismatch` / `err` =
    stop and look). A javascript_tool call times out after 45 s, so never wait longer than ~30 s in one call.
+   **Whole Doc in one write (23 Dec, for Docs Manav has not started on):** `python3 t/docwrite.py FINAL.txt OUT/w READ.json`
+   splits the text into file pieces and prints the revision and the range to clear; one Google Docs update_doc call
+   (requiredRevisionId = that revision) with deleteContentRange + insertText (index 1) + insertText (endOfSegmentLocation)
+   per piece, each text given as `sha256:<hash>:<path>`. Then read_doc + doctext.py must say True. First compare the read
+   with the expected old text: if it differs, Manav has edited it: stop. A Doc he has worked in gets small replacements only.
+   After any change in the Infinite repo's talks: `node scripts/build-talks.mjs; node scripts/build-catalog.mjs; node scripts/stamp.mjs`.
 3. Any posted version can be undone from the Doc's version history (File › Version history).
 4. **Without the cache key in the browser (6 Nov, from ઉપનિષદ - 12 on).** Claude must never read the cache key into its
    own context, so a post no longer goes through getcap. Instead inject `browser/posttext.js` into the Sudhar Desk tab (it
