@@ -1,7 +1,7 @@
 # merge ✎ items whose spans overlap: usage mergeitems.py new.txt items.json
 import json,sys
 import re,difflib
-def near(x,y): b=lambda z: re.sub(r'[^\w\u0a80-\u0aff]','',' '.join(z)); return difflib.SequenceMatcher(None,b(x),b(y)).ratio()>=0.6
+def ratio(x,y): b=lambda z: re.sub(r'[^\w\u0a80-\u0aff]','',' '.join(z)); return difflib.SequenceMatcher(None,b(x),b(y)).ratio()
 t=open(sys.argv[1]).read(); it=json.load(open(sys.argv[2])); n=0
 while True:
     S=sorted((t.find(x['cur']),i) for i,x in enumerate(it) if t.count(x['cur'])==1)
@@ -13,9 +13,11 @@ while True:
             elif f>e and b['alt'].startswith(o): alt=a['alt']+b['alt'][len(o):]
             elif f<=e and a['alt'].count(b['cur'])==1: alt=a['alt'].replace(b['cur'],b['alt'])
             else:   # the shared words differ in punctuation or spelling: cut them off one side by word count
-                k=len(o.split()); A=a['alt'].split(); Bw=b['alt'].split()
-                if f>e and k<len(Bw): alt=' '.join(A+Bw[k:]) if near(A[-k:],o.split()) else ' '.join(A[:-k]+Bw) if k<len(A) and near(Bw[:k],o.split()) else None
-                else: alt=None
+                A=a['alt'].split(); Bw=b['alt'].split(); alt=None; O=o.split(); m=len(O)+3
+                if f>e:   # the words of A's end and of B's start that stand for the shared words (B's version is kept)
+                    c=[(ratio(A[-ii:],O)+ratio(Bw[:jj],O),-abs(ii-jj),ii,jj) for ii in range(1,min(m,len(A))+1) for jj in range(1,min(m,len(Bw))+1)]
+                    r,_,ii,jj=max(c)
+                    if r>=1.2: alt=" ".join(A[:-ii]+Bw)
                 if alt is None: sys.exit('cannot merge %s %s'%(a,b))
                 print('CHECK merge:',end=' ')
             a['cur']=t[p:max(e,f)]; a['alt']=alt; a['why']+='; '+b['why']; assert t.count(a['cur'])==1

@@ -18,7 +18,14 @@ for x in it:   # no line break at the ends of an item
 for x in it:
     if t.count(x['cur'])==1: continue
     c=[bare(w) for w in x['cur'].split()]; p=place(x); H=[i for i in range(len(B)-len(c)+1) if B[i:i+len(c)]==c]
-    if not H: print('NOT FOUND',x); continue
+    if not H:   # words joined or split since (જગત રહિતપણું → જગતરહિતપણું): compare without spaces
+        z=''.join(c); H=[]
+        for i in range(len(B)):
+            u='';k=i
+            while k<len(B) and len(u)<len(z): u+=B[k]; k+=1
+            if u==z and B[i]: H.append((i,k))
+        if not H: print('NOT FOUND',x); continue
+        i,k=min(H,key=lambda h:abs(T[h[0]][1]-(p or 0))); c=['']*(k-i); H=[i]
     if p is None and len(H)>1: print('WHERE?',len(H),x); continue
     p=T[H[0]][1] if p is None else p
     i=min(H,key=lambda i:abs(T[i][1]-p)); a,b=i,i+len(c)-1
