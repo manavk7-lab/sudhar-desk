@@ -18,6 +18,10 @@ while True:
                     c=[(ratio(A[-ii:],O)+ratio(Bw[:jj],O),-abs(ii-jj),ii,jj) for ii in range(1,min(m,len(A))+1) for jj in range(1,min(m,len(Bw))+1)]
                     r,_,ii,jj=max(c)
                     if r>=1.2: alt=" ".join(A[:-ii]+Bw)
+                else:   # b lies inside a: its words in a's old text (spelt or punctuated differently) become b's old text
+                    C=b['cur'].split(); c=[(ratio(A[u:u+z],C),-abs(z-len(C)),u,z) for u in range(len(A)) for z in range(max(1,len(C)-2),len(C)+4) if u+z<=len(A)]
+                    r,_,u,z=max(c)
+                    if r>=0.85: alt=" ".join(A[:u]+Bw+A[u+z:])
                 if alt is None: sys.exit('cannot merge %s %s'%(a,b))
                 print('CHECK merge:',end=' ')
             a['cur']=t[p:max(e,f)]; a['alt']=alt; a['why']+='; '+b['why']; assert t.count(a['cur'])==1

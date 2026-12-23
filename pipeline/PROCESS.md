@@ -443,6 +443,10 @@ and PUNCT.md (the old "never add a comma" rule was wrong).
   Parts overlap 20 s (v122a 0–1260, b 1240–2500, c 2480–3740, d 3720–end); one collect.py and one stream2.py per key
   (one background command each, `&` + `wait`); fusem/pauses take all keys as for 116 (a/b). Not 10 parts at once: ten
   streams from one browser invite YouTube's bot check (never work around it) and every part adds a seam.
+- **Extra tabs, new way (23 Dec, part 32):** YouTube refuses eval now, so do not copy the recorder into the extra tabs: run
+  `browser/recorder_win.js` once in the main tab and drive all tabs from there (`__silent(w)`, `__loadIn(w,ID)`, screenshot each
+  extra tab once so its video loads, then `__recIn(w,KEY,START,END)`). A new upload can lack captions for an hour or more:
+  record first, ask `__hascap(ID)` now and then, and load the video again before `__cap`.
 - If Manav's computer sleeps, Chrome stops answering and the recordings stall: tell him, carry on with work that needs no
   browser (book pages, judging), and check the recorders (`window.__R`) when Chrome is back.
 
@@ -719,6 +723,6 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 | યોગ વશિષ્ઠ - 28 | Oar9nH1RjsU | camera file C0099, 1 h 15 m; book paras ~962–1004 | captions first, 23 Dec, 302 ✎, 7,881 words; 23 Dec: Sarvam pass (3 silent parts, desktop Chrome), judges (33 fix, 24 maybe, 8 ask left for Manav) and the speaker's book (BOOKCHECK agent 119 rows + 8 listen-only, + book punctuation) in one Doc write from files, checked equal, 418 ✎ |
 | યોગ વશિષ્ઠ - 30 | 1oKhKQBQ_r8 | camera file C0102, 1 h 19 m; book paras ~1048–1078 | captions first, 23 Dec, 213 ✎, 6,745 words; 23 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (23 fix, 21 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 95 rows + 11 listen-only, + book punctuation) in one Doc write from files, checked equal, 306 ✎ |
 | યોગ વશિષ્ઠ - 31 | VEYfA-z9WDo | camera file C0103, 1 h 29 m; book paras ~1078–1193 | captions first, 23 Dec, 241 ✎, 7,978 words; 23 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (32 fix, 5 maybe, 4 ask left for Manav) and the speaker's book (BOOKCHECK agent 228 rows + 20 listen-only, + book punctuation) in one Doc write from files, checked equal, 423 ✎ |
-| યોગ વશિષ્ઠ - 32 | fgsH2-JKQXo | camera file C0104, 1 h 58 m; book paras ~1193–1245 | captions first, 23 Dec, 442 ✎, 12,570 words; Sarvam pass + book check to follow |
+| યોગ વશિષ્ઠ - 32 | fgsH2-JKQXo | camera file C0104, 1 h 58 m; book paras ~1193–1245 | captions first, 23 Dec, 442 ✎, 12,570 words; 23 Dec: Sarvam pass (4 silent parts, desktop Chrome), judges (62 fix, 53 maybe, 5 ask left for Manav) and the speaker's book (BOOKCHECK agent 177 rows + 23 listen-only, + book punctuation) in one Doc write from files, checked equal, 631 ✎ |
 | યોગ વશિષ્ઠ - 34 | JlbyQftUUQo | camera file C0106, 1 h 17 m; book paras ~1308–1330 | captions first, 23 Dec, 256 ✎, 8,015 words; 23 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (27 fix, 46 maybe, 8 ask left for Manav) and the speaker's book (BOOKCHECK agent 65 rows + 11 listen-only, + book punctuation) in one Doc write from files, checked equal, 344 ✎ |
 | યોગ વશિષ્ઠ - 35 | q65kI8YypUU | camera file C0107, 1 h 8 m; book paras ~1326–1352 | captions first, 23 Dec, 272 ✎, 6,774 words; 23 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (37 fix, 32 maybe, 4 ask left for Manav) and the speaker's book (BOOKCHECK agent 122 rows + 9 listen-only, + book punctuation) in one Doc write from files, checked equal, 393 ✎ |
