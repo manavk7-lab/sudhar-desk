@@ -5620,7 +5620,8 @@
 "conf": "likely",
 "why": "punctuation as in the book — book: , (Doc: no mark)",
 "heard": null,
-"src": "book"
+"src": "book",
+"t": 39600
 }
 ],
 "made": "2026-12-22-claude-bookcheck"

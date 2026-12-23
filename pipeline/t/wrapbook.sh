@@ -2,8 +2,7 @@
 # wrapbook.sh NN VID [extra bookpunct args] — book punctuation for real, checks, file pieces for the Doc write
 cd $(dirname $0); export SD_REPO=/home/claude/sudhar-desk; N=$1 V=$2; shift 2
 cp bc$N/items.json bc$N/items_bak.json; python3 t/bookpunct.py bc$N/new.txt bc$N/book_gu.txt bc$N/items.json $SD_REPO/sync/$V.tsv "$@" 2>&1 | head -2
-timeout 60 python3 t/mergeitems.py bc$N/new.txt bc$N/items.json | tail -3
-python3 t/restorechecks.py bc$N/items.json.r bc$N/new.txt vy$N/items_all_final.json 2>/dev/null
+python3 t/addtimes.py bc$N/new.txt $SD_REPO/sync/$V.tsv bc$N/items.json | tail -1; python3 t/realign.py bc$N/new.txt bc$N/items.json bc$N/final.txt; python3 t/addtimes.py bc$N/new.txt $SD_REPO/sync/$V.tsv bc$N/items.json | tail -1; timeout 60 python3 t/mergeitems.py bc$N/new.txt bc$N/items.json | tail -3
 python3 t/overlapcheck.py bc$N/new.txt bc$N/items.json | tail -3; python3 t/lastcheck.py bc$N/new.txt bc$N/items.json | tail -4
 python3 - <<P
 import json

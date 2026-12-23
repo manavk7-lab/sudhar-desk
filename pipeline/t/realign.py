@@ -2,16 +2,25 @@
 only punctuation inside them, or the phrase now occurs twice). The place is found from the item's time (between its
 neighbours), the words are matched without punctuation, and the span is widened by whole words until it is unique."""
 import json,sys,re
-tp,ip=sys.argv[1:3]; t=open(tp,encoding='utf-8-sig').read(); it=json.load(open(ip))
+tp,ip=sys.argv[1:3]; old_t=open(sys.argv[3],encoding="utf-8-sig").read() if len(sys.argv)>3 else ''; t=open(tp,encoding='utf-8-sig').read(); it=json.load(open(ip))
 T=[(m.group(),m.start(),m.end()) for m in re.finditer(r'\S+',t)]; bare=lambda w: re.sub(r'[^\w઀-૿]','',w); B=[bare(w) for w,_,_ in T]
 good=sorted((x['t'],t.find(x['cur'])) for x in it if t.count(x['cur'])==1 and x.get('t') is not None)
 def pos(ms):
     lo=[g for g in good if g[0]<=ms][-3:]; hi=[g for g in good if g[0]>ms][:3]; z=[g[1] for g in lo+hi]; z.sort(); return z[len(z)//2]
+def place(x):
+    if x.get('t') is not None: return pos(x['t'])
+    a=x['alt'].strip()
+    return old_t.find(a)*len(t)//max(1,len(old_t)) if old_t.count(a)==1 else None
 n=0
+for x in it:   # no line break at the ends of an item
+    x['alt']=x['alt'].strip('\n') if not x['cur'].startswith('\n\n') else x['alt']
+    if x['cur']!=x['cur'].strip('\n') and t.count(x['cur'].strip('\n'))==1: x['cur']=x['cur'].strip('\n')
 for x in it:
     if t.count(x['cur'])==1: continue
-    c=[bare(w) for w in x['cur'].split()]; p=pos(x['t']); H=[i for i in range(len(B)-len(c)+1) if B[i:i+len(c)]==c]
+    c=[bare(w) for w in x['cur'].split()]; p=place(x); H=[i for i in range(len(B)-len(c)+1) if B[i:i+len(c)]==c]
     if not H: print('NOT FOUND',x); continue
+    if p is None and len(H)>1: print('WHERE?',len(H),x); continue
+    p=T[H[0]][1] if p is None else p
     i=min(H,key=lambda i:abs(T[i][1]-p)); a,b=i,i+len(c)-1
     if abs(T[a][1]-p)>4000: print('FAR',x['cur'],T[a][1],p)
     alt=x['alt']; L=True
