@@ -1291,11 +1291,11 @@
 },
 {
 "id": "8bfd7a46",
-"cur": "છું. છે તે હું છું.",
-"alt": "છું. જે બ્રહ્મ છે તે હું છું.",
-"kind": "check",
-"conf": "unsure",
-"why": "broken fragment of repeated line; S lacks it",
+"cur": "છું. જે બ્રહ્મ છે તે હું જ છું. જે બ્રહ્મ છે તે હું જ છું. જે બ્રહ્મ છે તે હું જ છું.",
+"alt": "છું. જે બ્રહ્મ છે તે હું જ છું. છે તે હું છું. જે બ્રહ્મ છે તે હું જ છું.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: the repeated line (list no. 277)",
 "heard": "Sarvam: ",
 "t": 1773360,
 "src": "asr"
@@ -2391,11 +2391,11 @@
 },
 {
 "id": "8d75ddf7",
-"cur": "પોતે મેજ લીડર",
-"alt": "પોતે મેજર લીડર",
-"kind": "check",
-"conf": "unsure",
-"why": "મેજ makes no sense; S blank; listen",
+"cur": "પોતે લીડર",
+"alt": "પોતે મેજ લીડર",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 279)",
 "heard": "Sarvam: ",
 "t": 3021119,
 "src": "asr"
@@ -2633,11 +2633,11 @@
 },
 {
 "id": "78f9e2b7",
-"cur": "દેહે. દેહને એ",
-"alt": "દેહે. દેહનું એ",
-"kind": "check",
-"conf": "unsure",
-"why": "દેહને odd; S દેહની; listen",
+"cur": "દેહે. દેહનું એ",
+"alt": "દેહે. દેહને એ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 280)",
 "heard": "Sarvam: દેહની",
 "t": 3250559,
 "src": "asr"
@@ -2721,11 +2721,11 @@
 },
 {
 "id": "25cbe8e6",
-"cur": "નથી.\n\nછતાં એ અજ્ઞાની",
-"alt": "નથી.\n\nછતાં ય અજ્ઞાની",
-"kind": "check",
-"conf": "unsure",
-"why": "book has only છતાં; likely છતાં ય",
+"cur": "નથી.\n\nછતાં ય અજ્ઞાની",
+"alt": "નથી.\n\nછતાં એ અજ્ઞાની",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 281)",
 "heard": "Sarvam: એ",
 "t": 3364799,
 "src": "asr"
@@ -2820,11 +2820,11 @@
 },
 {
 "id": "5567f2ba",
-"cur": "આનંદથી બ્રહ્મ થાતી જીવવા. ગાડીમાં",
-"alt": "આનંદથી બ્રહ્મમય થાતી જીવન. ગાડીમાં",
-"kind": "check",
+"cur": "આનંદથી બ્રહ્મમય થઈ જીવવાનું. ગાડીમાં",
+"alt": "આનંદથી બ્રહ્મ થાતી જીવવા. ગાડીમાં",
+"kind": "applied",
 "conf": "unsure",
-"why": "garbled phrase, S બ્રહ્મય; maybe બ્રાહ્મી સ્થિતિ; garbled phrase; S heard જીવન તો",
+"why": "my best guess (list no. 282)",
 "heard": "Sarvam: બ્રહ્મય",
 "t": 3475040,
 "src": "asr"
@@ -2919,11 +2919,11 @@
 },
 {
 "id": "5fd12253",
-"cur": "કે એને ત્રણ",
-"alt": "કે એના ત્રણ",
-"kind": "check",
-"conf": "unsure",
-"why": "એને ungrammatical; genitive fits 'three kinds'",
+"cur": "કે એના ત્રણ",
+"alt": "કે એને ત્રણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 283)",
 "heard": "Sarvam: એને",
 "t": 3613040,
 "src": "asr"
@@ -4601,5 +4601,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

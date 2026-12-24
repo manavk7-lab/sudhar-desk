@@ -1225,11 +1225,11 @@
 },
 {
 "id": "9b821ed8",
-"cur": "કે. કેને પછી",
-"alt": "કે. એવું કે ને પછી",
-"kind": "check",
-"conf": "unsure",
-"why": "કેને garbled; S કે છે. એવું કહે ને",
+"cur": "કે છે. એવું કે ને પછી",
+"alt": "કે. કેને પછી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 192)",
 "heard": "Sarvam: છે એવું કહે ને",
 "t": 1688640,
 "src": "asr"
@@ -1632,11 +1632,11 @@
 },
 {
 "id": "b377b7d0",
-"cur": "સંસાર તમને જણાયાગ. એટલા",
-"alt": "સંસાર તમને જણાય નહીં. એટલા",
-"kind": "check",
-"conf": "unsure",
-"why": "જણાયાગ garbled; S જણાય નહીં",
+"cur": "સંસાર તમને જણાયા કરે. એટલા",
+"alt": "સંસાર તમને જણાયાગ. એટલા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: until knowledge burns it, it goes on appearing (list no. 193)",
 "heard": "Sarvam: જણાય નહીં",
 "t": 2143200,
 "src": "asr"
@@ -2171,11 +2171,11 @@
 },
 {
 "id": "07ba252b",
-"cur": "નિર્મળ થઈ ગઈ",
-"alt": "",
-"kind": "check",
-"conf": "unsure",
-"why": "S hears nothing; phrase off-topic",
+"cur": "હંમેશા. બસ.",
+"alt": "હંમેશા. નિર્મળ થઈ ગઈ બસ.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: does not belong; Sarvam heard nothing (list no. 194)",
 "heard": "Sarvam: ",
 "t": 2821599,
 "src": "asr"
@@ -2611,11 +2611,11 @@
 },
 {
 "id": "35e1f4e9",
-"cur": "જોતો કરો જરાક.",
-"alt": "જોતો કર લો જરાક.",
-"kind": "check",
-"conf": "unsure",
-"why": "તું…કરો mismatch; S કર લો",
+"cur": "જોતો કર તો જરાક.",
+"alt": "જોતો કરો જરાક.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 195)",
 "heard": "Sarvam: કર લો",
 "t": 3197440,
 "src": "asr"
@@ -3293,11 +3293,11 @@
 },
 {
 "id": "9cbe614c",
-"cur": "છે.\n\nજ એવું",
-"alt": "છે.\n\nજો એવું",
-"kind": "check",
-"conf": "unsure",
-"why": "sentence-initial જ odd; S જય",
+"cur": "છે.\n\nજો એવું",
+"alt": "છે.\n\nજ એવું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 197)",
 "heard": "Sarvam: જય",
 "t": 4092720,
 "src": "asr"
@@ -3634,11 +3634,11 @@
 },
 {
 "id": "89aa280b",
-"cur": "ખોટી. જે છેવટે",
-"alt": "ખોટી. છે છેવટે",
-"kind": "check",
-"conf": "unsure",
-"why": "likely ખોટી છે. છેવટે; dot misplaced",
+"cur": "ખોટી છે. છેવટે",
+"alt": "ખોટી. જે છેવટે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 198)",
 "heard": "Sarvam: છે",
 "t": 4540640,
 "src": "asr"
@@ -5866,5 +5866,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

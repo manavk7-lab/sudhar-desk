@@ -994,11 +994,11 @@
 },
 {
 "id": "3ca0d2cc",
-"cur": "આઉટ, ખેંચોચ કાઢે,",
-"alt": "આઉટ, ખેંચી જ કાઢે,",
-"kind": "check",
-"conf": "unsure",
-"why": "ખેંચોચ not a word",
+"cur": "આઉટ, ખેંચી જ કાઢે,",
+"alt": "આઉટ, ખેંચોચ કાઢે,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 216)",
 "heard": "Sarvam: ખેંચુંચ",
 "t": 1751840,
 "src": "asr"
@@ -1929,11 +1929,11 @@
 },
 {
 "id": "731ec540",
-"cur": "બીજો કોઈ ન. એટલે",
-"alt": "બીજો કોઈ નહીં. એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "sentence-final ન odd; S નહીં",
+"cur": "બીજો કોઈ નહીં. એટલે",
+"alt": "બીજો કોઈ ન. એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 217)",
 "heard": "Sarvam: નહીં",
 "t": 3144160,
 "src": "asr"
@@ -2556,11 +2556,11 @@
 },
 {
 "id": "502adbc8",
-"cur": "પાકી ગયું એલું, કે",
-"alt": "પાકી ગયું પેલું, કે",
-"kind": "check",
-"conf": "unsure",
-"why": "એલું unclear; S પેલું",
+"cur": "પાકી ગયું. પેલું કે",
+"alt": "પાકી ગયું એલું, કે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 218)",
 "heard": "Sarvam: પેલું",
 "t": 4054000,
 "src": "asr"
@@ -2996,11 +2996,11 @@
 },
 {
 "id": "4c5d1554",
-"cur": "બધા આવે તો",
-"alt": "બધા હવે તો",
-"kind": "check",
-"conf": "unsure",
-"why": "આવે odd; S હવે, maybe આવા",
+"cur": "બધા આવા તો",
+"alt": "બધા આવે તો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 219)",
 "heard": "Sarvam: હવે",
 "t": 4487199,
 "src": "asr"
@@ -4568,5 +4568,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

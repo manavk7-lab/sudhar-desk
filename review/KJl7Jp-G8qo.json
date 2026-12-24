@@ -103,11 +103,11 @@
 },
 {
 "id": "a753daff",
-"cur": "શું કરવું પડે? 40",
-"alt": "શું કરવું પડે? ડબલ્યુડી? 40",
-"kind": "check",
-"conf": "unsure",
-"why": "add ડબલ્યુડી after ?, before 40",
+"cur": "શું કરવું પડે? ડબલ્યુડી 40",
+"alt": "શું કરવું પડે? 40",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: WD-40 spray (list no. 220)",
 "heard": "Sarvam: પડે ડબલ્યુ ડી",
 "t": 216159,
 "src": "asr"
@@ -730,11 +730,11 @@
 },
 {
 "id": "209ebe41",
-"cur": "આપણે ભાંજગડ છ બીજું.",
-"alt": "આપણે ભાંજગડ શી બીજું.",
-"kind": "check",
-"conf": "unsure",
-"why": "ભાંજગડ છ cut off; listen",
+"cur": "આપણે ભાંજગડ શી બીજી.",
+"alt": "આપણે ભાંજગડ છ બીજું.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 222)",
 "heard": "Sarvam: ભાજગઢ છીએ",
 "t": 1121360,
 "src": "asr"
@@ -906,11 +906,11 @@
 },
 {
 "id": "3ea0a486",
-"cur": "ને તોયમ પાણી",
-"alt": "ને તો એમ પાણી",
-"kind": "check",
-"conf": "unsure",
-"why": "તોયમ unclear; listen",
+"cur": "ને તો એમ પાણી",
+"alt": "ને તોયમ પાણી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 223)",
 "heard": "Sarvam: તોય",
 "t": 1288720,
 "src": "asr"
@@ -2182,11 +2182,11 @@
 },
 {
 "id": "23e47c68",
-"cur": "નથી, તેવો એ",
-"alt": "નથી, તેઓ એ",
-"kind": "check",
-"conf": "unsure",
-"why": "તેવો wrong; S તેઓ એ, book તેણે",
+"cur": "નથી, તેઓએ",
+"alt": "નથી, તેવો એ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 224)",
 "heard": "Sarvam: તેઓ",
 "t": 2740079,
 "src": "asr"
@@ -2457,11 +2457,11 @@
 },
 {
 "id": "1660c0ab",
-"cur": "ઉપર ના કરતું. એટલે",
-"alt": "ઉપર ના કરતો. એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "કરતું wrong; S કરતો, or કર તું",
+"cur": "ઉપર ના કરતો. એટલે",
+"alt": "ઉપર ના કરતું. એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 225)",
 "heard": "Sarvam: કરતો",
 "t": 3108800,
 "src": "asr"
@@ -3612,11 +3612,11 @@
 },
 {
 "id": "6efea519",
-"cur": "કન્ડિશન. આમ ઉડા. પેલો",
-"alt": "કન્ડિશન. આમ ઉડાઉ. પેલો",
-"kind": "check",
+"cur": "કન્ડિશન. આમ ઉદાસ. પેલો",
+"alt": "કન્ડિશન. આમ ઉડા. પેલો",
+"kind": "applied",
 "conf": "unsure",
-"why": "ઉડા unclear; ઉડાઉ? S ઉદાસ",
+"why": "my best guess (list no. 226)",
 "heard": "Sarvam: ઉદાસ",
 "t": 4097759,
 "src": "asr"
@@ -3689,11 +3689,11 @@
 },
 {
 "id": "24316e15",
-"cur": "રહી જાય. સોપા, વાયુથી",
-"alt": "રહી જાય. , વાયુથી",
-"kind": "check",
-"conf": "unsure",
-"why": "સોપા garbled; S સો = so filler",
+"cur": "રહી જાય. વાયુથી",
+"alt": "રહી જાય. સોપા, વાયુથી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: only English \"so\" (list no. 227)",
 "heard": "Sarvam: સો",
 "t": 4239520,
 "src": "asr"
@@ -4019,11 +4019,11 @@
 },
 {
 "id": "51685ae7",
-"cur": "સ્વરથી ચાલ પ્રાણને",
-"alt": "સ્વરથી પ્રાણને",
-"kind": "check",
-"conf": "unsure",
-"why": "ચાલ odd here; S lacks it",
+"cur": "સ્વરથી પ્રાણને",
+"alt": "સ્વરથી ચાલ પ્રાણને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 228)",
 "heard": "Sarvam: ",
 "t": 4698320,
 "src": "asr"
@@ -4129,11 +4129,11 @@
 },
 {
 "id": "20dbdecf",
-"cur": "બધું લોન્ચ થયેલા",
-"alt": "બધું લોડ થયેલા",
-"kind": "check",
-"conf": "unsure",
-"why": "લોન્ચ odd, S લોસ્ટ; લોડ/લોજ્ડ?",
+"cur": "બધું લોડ થયેલા",
+"alt": "બધું લોન્ચ થયેલા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: loaded sanskars (list no. 229)",
 "heard": "Sarvam: લોસ્ટ",
 "t": 4905840,
 "src": "asr"
@@ -4250,11 +4250,11 @@
 },
 {
 "id": "37841748",
-"cur": "ઉડશે.\n\nસ્થૂળ કચરો ઉડશે. અંદર",
-"alt": "ઉડશે.\n\nસ્થૂળ કચરો ઉડશે. મહીં. અંદર",
-"kind": "check",
-"conf": "unsure",
-"why": "S, Y મય = મહીં before અંદર",
+"cur": "ઉડશે.\n\nસ્થૂળ કચરો ઉડશે. મહીં અંદર",
+"alt": "ઉડશે.\n\nસ્થૂળ કચરો ઉડશે. અંદર",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 230)",
 "heard": "Sarvam: ઉડશે શું મય",
 "t": 5068560,
 "src": "asr"
@@ -4448,11 +4448,11 @@
 },
 {
 "id": "ce1d5a3d",
-"cur": "ના, શું હોય.",
-"alt": "ના, સુવે.",
-"kind": "check",
-"conf": "unsure",
-"why": "S સુમે: ના સુવે = doesn't sleep",
+"cur": "ના સૂએ.",
+"alt": "ના, શું હોય.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: he does not sleep (list no. 231)",
 "heard": "Sarvam: સુમે",
 "t": 5327120,
 "src": "asr"
@@ -5041,5 +5041,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

@@ -204,6 +204,15 @@ space, and that false "…" / "." is removed. Paragraph breaks stay only between
 - Punctuation: he added visarga ":" in Sanskrit terms (24×, see section 5), and removed or moved 38 full stops — the caption
   Docs put a stop where the sentence carries on.
 
+## 14. From Manav's own pass over યોગ વશિષ્ઠ - 1 (0:00–26:43 so far, read 24 Dec)
+- **યોગવશિષ્ઠ is one word** (he joined it every time, with endings too: યોગવશિષ્ઠની).
+- After a verb in -ઈએ / -ઈશું with આપણે the helper is **છીએ**, not છે: દોડધામ કર્યા જ કરીએ **છીએ**, કર્યા જ કરતા જણાઈએ **છીએ**.
+- What he still heard after our pass: a missing **એ** (માટે થઈને **એ** પ્રશ્ન કરે છે, કારણ કે **એ** અજંપામાં છે), a missing verb at the end
+  (પ્રાપ્ત. → પ્રાપ્ત **થાય.**, થઈ જાય. → થઈ જાય **છે.**, ચાલે. → **ય** ચાલે **છે.**), આને for અને (**આને** શ્રવણ કરજો), લઉં for લેવું
+  (આ **લઉં** તો આ ના લેવાય), ખુલે for ખોલે, and full stops moved to the clause he really ends.
+- He also restored his sir's **કે છે** (= "he says"): the Doc's "ઉપર રાજ જાગે છે" was "ઉપર જ **જા કે છે**". When a verb next to કે / છે makes
+  no sense, try "imperative + કે છે" first.
+
 ## Results so far
 - **Video 9, 0–1:34** (after this pass): Manav made 239 more edits — 96 punctuation, 90 changed words, 30 deletions (13 were શું), 23 added words. He undid only 7 of the 259 changes made in that stretch.
 - **Videos 9 (rest), 10, 11, 12, 13**: he undid 19 of 1,159 changes; his own further edits were 330 word changes and 270 punctuation changes over the five videos.

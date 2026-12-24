@@ -1049,11 +1049,11 @@
 },
 {
 "id": "539a4de8",
-"cur": "પહેલા પડગા નિશાન પેલા ડંકા",
-"alt": "પહેલા પડગા નિશાન પલા ડંકા",
-"kind": "check",
-"conf": "unsure",
-"why": "non-word; S પડઘા, maybe પડઘમ + non-word; S heard પેલા",
+"cur": "પહેલા પડઘમ, નિશાન, પેલા ડંકા",
+"alt": "પહેલા પડગા નિશાન પેલા ડંકા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: પડઘમ = drum (list no. 232)",
 "heard": "Sarvam: પડઘા",
 "t": 1528480,
 "src": "asr"
@@ -1302,11 +1302,11 @@
 },
 {
 "id": "3610bfd3",
-"cur": "પહેલા ઘટું બધું",
-"alt": "પહેલા ગડગડ બધું",
-"kind": "check",
-"conf": "unsure",
-"why": "non-word ઘટું; S heard ગડગડ ગટ્ટુ",
+"cur": "પહેલા ગડગડ બધું",
+"alt": "પહેલા ઘટું બધું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: thunder (list no. 233)",
 "heard": "Sarvam: ગડગડ ગટ્ટુ",
 "t": 1776480,
 "src": "asr"
@@ -2336,11 +2336,11 @@
 },
 {
 "id": "2925b22d",
-"cur": "ટાઈમ સુધી દેખાય, પછી",
-"alt": "ટાઈમ સુધી દેખા દે, પછી",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y both heard દેખાદાય",
+"cur": "ટાઈમ સુધી દેખા દે, પછી",
+"alt": "ટાઈમ સુધી દેખાય, પછી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 234)",
 "heard": "Sarvam: દેખાદાય",
 "t": 3079280,
 "src": "asr"
@@ -3601,11 +3601,11 @@
 },
 {
 "id": "82aeddba",
-"cur": "કે આવા યાર,",
-"alt": "કે આ વાર યાર,",
-"kind": "check",
+"cur": "કે આ વાર, યાર,",
+"alt": "કે આવા યાર,",
+"kind": "applied",
 "conf": "unsure",
-"why": "આવા odd; S આ વાર; listen",
+"why": "my best guess: this time (list no. 235)",
 "heard": "Sarvam: આ વાર",
 "t": 4575440,
 "src": "asr"
@@ -3674,17 +3674,6 @@
 "why": "Sanskrit term શમ દમ",
 "heard": null,
 "t": 4642960,
-"src": "yt"
-},
-{
-"id": "deb43958",
-"cur": "યોગ વશિષ્ઠ. અને",
-"alt": "યોગ વસે અને",
-"kind": "applied",
-"conf": "likely",
-"why": "misheard, યોગ વશિષ્ઠ",
-"heard": null,
-"t": 4648560,
 "src": "yt"
 },
 {
@@ -3986,11 +3975,11 @@
 },
 {
 "id": "0a54b639",
-"cur": "નથી કે જ આગળ.",
-"alt": "નથી આગળ.",
-"kind": "check",
-"conf": "unsure",
-"why": "કે જ odd; S lacks; listen",
+"cur": "નથી આગળ.",
+"alt": "નથી કે જ આગળ.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 236)",
 "heard": "Sarvam: ",
 "t": 5084159,
 "src": "asr"
@@ -4602,11 +4591,11 @@
 },
 {
 "id": "cc4146f4",
-"cur": "લઈ હવું લીધો",
-"alt": "લઈ હઉ લીધો",
-"kind": "check",
-"conf": "unsure",
-"why": "હવું odd; S હઉ (also?); listen",
+"cur": "લઈ હઉ લીધો",
+"alt": "લઈ હવું લીધો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Surti હઉ = also (list no. 237)",
 "heard": "Sarvam: હઉ",
 "t": 6144000,
 "src": "asr"
@@ -4723,11 +4712,11 @@
 },
 {
 "id": "cadfe9b7",
-"cur": "કરુણા વંધુ કૃપાળુ જ્ઞાની. જય",
-"alt": "કરુણા વંદો કૃપાળુ જ્ઞાનીની. જય",
-"kind": "check",
-"conf": "unsure",
-"why": "વંધુ nonsense; S વંદો/વંદું?; listen; S જ્ઞાનીની, goes with c561; listen",
+"cur": "કરુણા. વંદું કૃપાળુ જ્ઞાનીને. જય",
+"alt": "કરુણા વંધુ કૃપાળુ જ્ઞાની. જય",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 238)",
 "heard": "Sarvam: વંદો",
 "t": 6304239,
 "src": "asr"
@@ -5622,7 +5611,18 @@
 "heard": null,
 "src": "book",
 "t": 39600
+},
+{
+"id": "a8c4f17a",
+"cur": "યોગવશિષ્ઠ. અને",
+"alt": "યોગ વસે અને",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1; misheard, યોગ વશિષ્ઠ",
+"heard": "",
+"t": 4648560,
+"src": "asr"
 }
 ],
-"made": "2026-12-22-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

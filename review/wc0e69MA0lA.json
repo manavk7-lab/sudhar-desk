@@ -851,11 +851,11 @@
 },
 {
 "id": "c598dcb9",
-"cur": "ભાઈ આવું, હમ્મ. એટલે",
-"alt": "ભાઈ આવું, છે આમ. એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "S: આવું છે આમ; YouTube હમ શું",
+"cur": "ભાઈ, આવું છે. એટલે",
+"alt": "ભાઈ આવું, હમ્મ. એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 249)",
 "heard": "Sarvam: છે આમ શું",
 "t": 969360,
 "src": "asr"
@@ -1148,11 +1148,11 @@
 },
 {
 "id": "dc78af3b",
-"cur": "મતિ સો ગતિ",
-"alt": "મતિ સા ગતિ",
-"kind": "check",
-"conf": "unsure",
-"why": "S/YouTube શું; saying યા મતિ સા ગતિ?",
+"cur": "મતિ સા ગતિ",
+"alt": "મતિ સો ગતિ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: saying: યા મતિઃ સા ગતિઃ (list no. 250)",
 "heard": "Sarvam: શું",
 "t": 1197120,
 "src": "asr"
@@ -2963,11 +2963,11 @@
 },
 {
 "id": "6070d5ff",
-"cur": "કે તાર પે થોડું",
-"alt": "કે તારી પાહે થોડું",
-"kind": "check",
-"conf": "unsure",
-"why": "unclear; S તાપા, likely તારી પાહે",
+"cur": "કે તારી પાહે થોડું",
+"alt": "કે તાર પે થોડું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 251)",
 "heard": "Sarvam: તાપા",
 "t": 2894000,
 "src": "asr"
@@ -3612,11 +3612,11 @@
 },
 {
 "id": "131a22c9",
-"cur": "ખરેખર ચસક્યું લાગે",
-"alt": "ખરેખર ગયું લાગે",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y heard કયું; ચસક્યું is guess",
+"cur": "ખરેખર ગયું લાગે",
+"alt": "ખરેખર ચસક્યું લાગે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 252)",
 "heard": "Sarvam: કયું",
 "t": 3456480,
 "src": "asr"
@@ -4492,11 +4492,11 @@
 },
 {
 "id": "1e6cfe36",
-"cur": "એવું બધા જાત, પણ",
-"alt": "એવું બધા , પણ",
-"kind": "check",
-"conf": "unsure",
-"why": "stray જાત fragment? S lacks it",
+"cur": "એવું બધા, પણ",
+"alt": "એવું બધા જાત, પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 253)",
 "heard": "Sarvam: ",
 "t": 4307199,
 "src": "asr"
@@ -4822,11 +4822,11 @@
 },
 {
 "id": "8063a278",
-"cur": "એ જાય છે",
-"alt": "એ જઈ રહ્યા છે",
-"kind": "check",
-"conf": "unsure",
-"why": "S જલારાય, Y જારાય; જાય is guess",
+"cur": "એ જઈ રહ્યા છે",
+"alt": "એ જાય છે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 254)",
 "heard": "Sarvam: જલારાય",
 "t": 4578480,
 "src": "asr"
@@ -5273,11 +5273,11 @@
 },
 {
 "id": "30c4dec6",
-"cur": "લાગે. બરાબર ને?",
-"alt": "લાગે. છે ને? બરાબર ને?",
-"kind": "check",
-"conf": "unsure",
-"why": "S: લાગે છે ને; remove stop before",
+"cur": "લાગે છે ને? બરાબર ને?",
+"alt": "લાગે. બરાબર ને?",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 255)",
 "heard": "Sarvam: છે ને બરાબરનો",
 "t": 4971600,
 "src": "asr"
@@ -6065,11 +6065,11 @@
 },
 {
 "id": "ca1e27c1",
-"cur": "તો હાસ તો",
-"alt": "તો હાસ્ તો",
-"kind": "check",
-"conf": "unsure",
-"why": "probably હાસ્તો (of course), joined with તો",
+"cur": "તો હાસ્તો",
+"alt": "તો હાસ તો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: હાસ્તો = of course (list no. 256)",
 "heard": "Sarvam: હાચ",
 "t": 5839520,
 "src": "asr"
@@ -6098,11 +6098,11 @@
 },
 {
 "id": "a9d60407",
-"cur": "પછી એને જીવ",
-"alt": "પછી એનો જીવ",
-"kind": "check",
-"conf": "unsure",
-"why": "grammar needs એનો જીવ; S silent, listen",
+"cur": "પછી એનો જીવ",
+"alt": "પછી એને જીવ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 257)",
 "heard": "",
 "t": 5860560,
 "src": "asr"
@@ -6120,11 +6120,11 @@
 },
 {
 "id": "e70e451c",
-"cur": "નદી જેવો હોય. તમારો",
-"alt": "નદી જેવો હોય. એમને આપણે કેવું. તમારો",
-"kind": "check",
+"cur": "નદી જેવો હોય. એમ ને? આપણો કેવો? તમારો",
+"alt": "નદી જેવો હોય. તમારો",
+"kind": "applied",
 "conf": "unsure",
-"why": "S heard extra words here; listen",
+"why": "my best guess (list no. 258)",
 "heard": "Sarvam: હોય એમને આપણે કેવું",
 "t": 5866080,
 "src": "asr"
@@ -6197,11 +6197,11 @@
 },
 {
 "id": "682fe1c5",
-"cur": "કે માં કેમ",
-"alt": "કે એમાં કેમ",
-"kind": "check",
+"cur": "કે એમાં કેમ",
+"alt": "કે માં કેમ",
+"kind": "applied",
 "conf": "unsure",
-"why": "lone માં broken; S ઉપમા unclear",
+"why": "my best guess (list no. 259)",
 "heard": "Sarvam: ઉપમા",
 "t": 5914320,
 "src": "asr"
@@ -7593,5 +7593,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

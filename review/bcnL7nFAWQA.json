@@ -829,11 +829,11 @@
 },
 {
 "id": "22e0ef80",
-"cur": "લક્ષમાં રહે છે.",
-"alt": "લક્ષમાં રહેજો.",
-"kind": "check",
-"conf": "unsure",
-"why": "S heard રહેજો (to audience); listen",
+"cur": "લક્ષમાં રહેજો.",
+"alt": "લક્ષમાં રહે છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: he tells the listeners (list no. 165)",
 "heard": "Sarvam: રહેજો",
 "t": 1063360,
 "src": "asr"
@@ -1434,11 +1434,11 @@
 },
 {
 "id": "5ac785d7",
-"cur": "એને ને આવું",
-"alt": "એને આવું",
-"kind": "check",
-"conf": "unsure",
-"why": "stray ને (or એનેય?); S lacks; listen",
+"cur": "કે એને આવું જ્ઞાન",
+"alt": "કે એને ને આવું જ્ઞાન",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 166)",
 "heard": "Sarvam: ",
 "t": 1910960,
 "src": "asr"
@@ -1665,11 +1665,11 @@
 },
 {
 "id": "23a47422",
-"cur": "ખાવું છે કેરી. હવે",
-"alt": "ખાવું છે . હવે",
-"kind": "check",
-"conf": "unsure",
-"why": "કેરી odd; S lacks it; listen",
+"cur": "ખાવું છે. હવે",
+"alt": "ખાવું છે કેરી. હવે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 167)",
 "heard": "Sarvam: ",
 "t": 2263040,
 "src": "asr"
@@ -1918,11 +1918,11 @@
 },
 {
 "id": "c269e096",
-"cur": "તો એનું તારણ",
-"alt": "તેને તારે",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc phrase odd; S differs; listen",
+"cur": "તો એનું મારણ",
+"alt": "તો એનું તારણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Karkati must not kill a wise man (list no. 168)",
 "heard": "Sarvam: તેને તારે",
 "t": 2529760,
 "src": "asr"
@@ -1947,17 +1947,6 @@
 "why": "contaminated food; S દૂષિત",
 "heard": "Sarvam: દૂષિત",
 "t": 2563520,
-"src": "asr"
-},
-{
-"id": "52b3fd21",
-"cur": "આજકાલ હોટલનું લેવું હોય",
-"alt": "પણ આજકાલ તો હોટલનું ને એવું હોય તેનું",
-"kind": "check",
-"conf": "unsure",
-"why": "S differs widely; listen",
-"heard": "Sarvam: પણ",
-"t": 2573280,
 "src": "asr"
 },
 {
@@ -1995,11 +1984,11 @@
 },
 {
 "id": "080a1af3",
-"cur": "કર્યું, એને દૂષિતતા",
-"alt": "કર્યું, એના દૂષિતતા",
-"kind": "check",
-"conf": "unsure",
-"why": "એને દૂષિતતા odd; S એના; listen",
+"cur": "કર્યું, એની દૂષિતતા",
+"alt": "કર્યું, એને દૂષિતતા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 170)",
 "heard": "Sarvam: એના",
 "t": 2602880,
 "src": "asr"
@@ -2501,11 +2490,11 @@
 },
 {
 "id": "0ad8996a",
-"cur": "કે. પોતપ દેહભાવમાં",
-"alt": "કે. પોતે પણ દેહભાવમાં",
-"kind": "check",
-"conf": "unsure",
-"why": "પોતપ garbled; S પોતાપ too",
+"cur": "કે. પોતે પણ દેહભાવમાં",
+"alt": "કે. પોતપ દેહભાવમાં",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 171)",
 "heard": "Sarvam: પોતાપ",
 "t": 3481920,
 "src": "asr"
@@ -2787,11 +2776,11 @@
 },
 {
 "id": "dc8592e0",
-"cur": "વાત આઈ કે છે",
-"alt": "વાત થાય આ એ કે છે",
-"kind": "check",
-"conf": "unsure",
-"why": "S: વાત થાય, આ એ કહે",
+"cur": "વાત થાય. આ એ કે છે",
+"alt": "વાત આઈ કે છે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 172)",
 "heard": "Sarvam: થાય આ એ કહે",
 "t": 3976720,
 "src": "asr"
@@ -4789,11 +4778,11 @@
 },
 {
 "id": "158c1ef7",
-"cur": "ત્યાં અગાડેથી તમે",
-"alt": "ત્યાં આગળેથી તમે",
-"kind": "check",
-"conf": "unsure",
-"why": "અગાડેથી odd; likely ત્યાં આગળેથી",
+"cur": "ત્યાં આગળેથી તમે",
+"alt": "ત્યાં અગાડેથી તમે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 173)",
 "heard": "Sarvam: આગળથી",
 "t": 6614080,
 "src": "asr"
@@ -5361,11 +5350,11 @@
 },
 {
 "id": "02510e5b",
-"cur": "પાણી ત્યાગ એટલે",
-"alt": "પાણી ત્યાં એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "ત્યાગ makes no sense; S ત્યાં",
+"cur": "પાણી ત્યાં, એટલે",
+"alt": "પાણી ત્યાગ એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 174)",
 "heard": "Sarvam: ત્યાં",
 "t": 7195679,
 "src": "asr"
@@ -5702,11 +5691,11 @@
 },
 {
 "id": "66774795",
-"cur": "એટલે જાપ કરતો",
-"alt": "એટલે આમ કરતો",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y hear આપ; આમ or જાપ?",
+"cur": "એટલે આમ કરતો",
+"alt": "એટલે જાપ કરતો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: showing with the eyes (list no. 175)",
 "heard": "Sarvam: આપ",
 "t": 7666719,
 "src": "asr"
@@ -6032,11 +6021,11 @@
 },
 {
 "id": "f0572f37",
-"cur": "જાણી શકતો નથી. પ્રેત",
-"alt": "જાણી શકતો નથી. એ કેવી રીતે. પ્રેત",
-"kind": "check",
-"conf": "unsure",
-"why": "S hears question એ કેવી રીતે; listen",
+"cur": "જાણી શકતો નથી. એ કેવી રીતે? પ્રેત",
+"alt": "જાણી શકતો નથી. પ્રેત",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 176)",
 "heard": "Sarvam: નથી એ કેવી રીતે",
 "t": 7987440,
 "src": "asr"
@@ -6241,8 +6230,8 @@
 },
 {
 "id": "be83140d",
-"cur": "છે. હવે એ",
-"alt": "છે. હવેપ એ",
+"cur": "છે. હવે એ પ્રશ્ન",
+"alt": "છે. હવેપ એ પ્રશ્ન",
 "kind": "applied",
 "conf": "likely",
 "why": "stutter fragment removed",
@@ -8363,5 +8352,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

@@ -147,11 +147,11 @@
 },
 {
 "id": "ba353c7c",
-"cur": "વધારે મેળવું. બુદ્ધિના દાન કરું તો",
-"alt": "વધારે મેળવું. બુદ્ધિના દાન કરવું તો",
-"kind": "check",
-"conf": "unsure",
-"why": "બુદ્ધિના nonsense; S lacks it + S twice કરું; first person fits",
+"cur": "વધારે મેળવવું. દાન કરું તો",
+"alt": "વધારે મેળવું. બુદ્ધિના દાન કરું તો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 239)",
 "heard": "Sarvam: મેળવવું હા",
 "t": 158640,
 "src": "asr"
@@ -411,11 +411,11 @@
 },
 {
 "id": "7bafa92b",
-"cur": "ધૃત્ય આમ બધું",
-"alt": "દુર્ઘટનાઓ આવવા માંડે બધું",
-"kind": "check",
-"conf": "unsure",
-"why": "ધૃત્ય nonsense; Sarvam hears દુર્ઘટના; listen",
+"cur": "દુર્ઘટનાઓ આવવા માંડે. બધું",
+"alt": "ધૃત્ય આમ બધું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 240)",
 "heard": "Sarvam: દુર્ઘટના ના આવવા માંડે",
 "t": 414960,
 "src": "asr"
@@ -708,25 +708,14 @@
 },
 {
 "id": "ee1cc6e4",
-"cur": "એ તૃપ્ત થયેલો",
-"alt": "એ તપ્ત થયેલો",
-"kind": "check",
-"conf": "unsure",
-"why": "તૃપ્ત contradicts; S ત્રપ્ત, listen",
+"cur": "એ તપ્ત થયેલો",
+"alt": "એ તૃપ્ત થયેલો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: burnt by troubles (list no. 241)",
 "heard": "Sarvam: દલતી એ ત્રપ્ત",
 "t": 694480,
 "src": "asr"
-},
-{
-"id": "34eec0de",
-"cur": "યોગ વશિષ્ઠ માં",
-"alt": "યોગ વસેસ માં",
-"kind": "applied",
-"conf": "likely",
-"why": "name: Yog Vashishth",
-"heard": null,
-"t": 708240,
-"src": "yt"
 },
 {
 "id": "c613f49d",
@@ -2094,11 +2083,11 @@
 },
 {
 "id": "401e8a6b",
-"cur": "બ્રહ્મ વિચારના આ",
-"alt": "બ્રહ્મ વિચારની આ",
-"kind": "check",
-"conf": "unsure",
-"why": "phrase broken; S વિચારને, listen",
+"cur": "બ્રહ્મ વિચારની આ",
+"alt": "બ્રહ્મ વિચારના આ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 242)",
 "heard": "Sarvam: વિચારને",
 "t": 2322160,
 "src": "asr"
@@ -2160,11 +2149,11 @@
 },
 {
 "id": "5ac9560a",
-"cur": "બાજુથી દેવાટે એને તો",
-"alt": "બાજુથી દે વાટે એને તો",
-"kind": "check",
+"cur": "બાજુથી દે વાટે એને તો",
+"alt": "બાજુથી દેવાટે એને તો",
+"kind": "applied",
 "conf": "unsure",
-"why": "દેવાટે unclear; S garbled, listen",
+"why": "my best guess (list no. 243)",
 "heard": "Sarvam: દેવા ટેહને",
 "t": 2344079,
 "src": "asr"
@@ -2237,11 +2226,11 @@
 },
 {
 "id": "460455e3",
-"cur": "શું? એને એવું",
-"alt": "શું? અને એવું",
-"kind": "check",
-"conf": "unsure",
-"why": "એને cannot be subject of જાણતો",
+"cur": "શું? અને એવું",
+"alt": "શું? એને એવું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 244)",
 "heard": "Sarvam: એને",
 "t": 2371760,
 "src": "asr"
@@ -2490,11 +2479,11 @@
 },
 {
 "id": "a6030239",
-"cur": "તમે? ક્યારે એકવાર ચેક",
-"alt": "તમે? ક્યારેક એમ ચેક",
-"kind": "check",
-"conf": "unsure",
-"why": "S ક્યાંક એમ; Doc phrase odd, listen",
+"cur": "તમે? ક્યાંક એમ ચેક",
+"alt": "તમે? ક્યારે એકવાર ચેક",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 245)",
 "heard": "Sarvam: ક્યાંક એમ",
 "t": 2855200,
 "src": "asr"
@@ -2677,11 +2666,11 @@
 },
 {
 "id": "1f1e3738",
-"cur": "એટલે પછી એટલો",
-"alt": "એટલે પછી ચાલશે એટલે નીચે જશે એટલો",
-"kind": "check",
-"conf": "unsure",
-"why": "S heard extra phrase Doc lacks",
+"cur": "એટલે પછી ચાલશે, એટલે નીચે જશે, એટલો",
+"alt": "એટલે પછી એટલો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 246)",
 "heard": "Sarvam: પછી ચાલશે એટલે નીચે જશે",
 "t": 3042480,
 "src": "asr"
@@ -3040,11 +3029,11 @@
 },
 {
 "id": "64e50261",
-"cur": "છઠ્ઠી ભૂમિકા. જુદાપણાને જાગૃત.",
-"alt": "છઠ્ઠી ભૂમિકામાં જુદાપણું અને જાગૃત.",
-"kind": "check",
-"conf": "unsure",
-"why": "phrase broken; Sarvam hears it differently; listen",
+"cur": "છઠ્ઠી ભૂમિકામાં જુદાપણાની જાગૃતિ.",
+"alt": "છઠ્ઠી ભૂમિકા. જુદાપણાને જાગૃત.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 247)",
 "heard": "Sarvam: ભૂમિકામાં જુદાપણું અને",
 "t": 3403440,
 "src": "asr"
@@ -3480,11 +3469,11 @@
 },
 {
 "id": "a000a113",
-"cur": "બધામાંથી એ તારે",
-"alt": "બધામાંથી ય તારે",
-"kind": "check",
-"conf": "unsure",
-"why": "એ unclear; perhaps ય after બધામાંથી",
+"cur": "બધામાંથી ય તારે",
+"alt": "બધામાંથી એ તારે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 248)",
 "heard": "Sarvam: એ",
 "t": 3800880,
 "src": "asr"
@@ -4830,7 +4819,18 @@
 "heard": null,
 "t": 553920,
 "src": "book"
+},
+{
+"id": "c3356412",
+"cur": "યોગવશિષ્ઠ મહારામાયણ",
+"alt": "યોગ વસેસ માં રામાયણ",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1; name: Yog Vashishth",
+"heard": "",
+"t": 708240,
+"src": "asr"
 }
 ],
-"made": "2026-12-22-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

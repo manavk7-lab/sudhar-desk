@@ -554,11 +554,11 @@
 },
 {
 "id": "7499efe9",
-"cur": "કરતાં કરતાં આમ",
-"alt": "કરતાં કરતાં મહીં આમ",
-"kind": "check",
-"conf": "unsure",
-"why": "S એવો મય, Y યો મ; listen",
+"cur": "કરતાં કરતાં મહીં આમ",
+"alt": "કરતાં કરતાં આમ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 288)",
 "heard": "Sarvam: કરતાં એવો મય",
 "t": 515200,
 "src": "asr"
@@ -1192,11 +1192,11 @@
 },
 {
 "id": "8ff1c55b",
-"cur": "કે જેને આ",
-"alt": "કે જેણે આ",
-"kind": "check",
-"conf": "unsure",
-"why": "likely doer of હરણ; sentence breaks, listen",
+"cur": "કે જેણે આ",
+"alt": "કે જેને આ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 289)",
 "heard": "Sarvam: જેને",
 "t": 1224720,
 "src": "asr"
@@ -1599,11 +1599,11 @@
 },
 {
 "id": "cf4c629b",
-"cur": "હસતા મલકાતા હોય",
-"alt": "હસતા હસ્તામલકવત હોય",
-"kind": "check",
-"conf": "unsure",
-"why": "with હસતા before it: one word હસ્તામલકવત",
+"cur": "હસ્તામલકવત્ હોય",
+"alt": "હસતા મલકાતા હોય",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: like an amla on the palm (list no. 290)",
 "heard": "Sarvam: મલકવત",
 "t": 1674320,
 "src": "asr"
@@ -1819,11 +1819,11 @@
 },
 {
 "id": "9a1cd8e4",
-"cur": "ભાઈ સૂતા, નાઈ. બારણું",
-"alt": "ભાઈ સૂતા, હતા ને. બારણું",
-"kind": "check",
-"conf": "unsure",
-"why": "નાઈ garbled; S હતા નાહી તો",
+"cur": "ભાઈ સૂતા હતા ને, બારણું",
+"alt": "ભાઈ સૂતા, નાઈ. બારણું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 291)",
 "heard": "Sarvam: હતા નાહી તો એ",
 "t": 1867279,
 "src": "asr"
@@ -2105,11 +2105,11 @@
 },
 {
 "id": "e62ef3fb",
-"cur": "નેતા દોડ દોદમ",
-"alt": "નહીં તો દોડ દોડ",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; S નહીં તો … દોડ",
+"cur": "નહીં તો દોડ દોડ દોડધામ",
+"alt": "નેતા દોડ દોદમ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 292)",
 "heard": "Sarvam: નહીં તો બળદડોડડોડડોડડોડડોડડોડડોડડોડડોડડોડ નામ",
 "t": 2207200,
 "src": "asr"
@@ -2479,11 +2479,11 @@
 },
 {
 "id": "eafca477",
-"cur": "લઈ આવ.\n\nવખતે",
-"alt": "લઈ આવ. આ.\n\nવખતે",
-"kind": "check",
-"conf": "unsure",
-"why": "next sentence should start આ વખતે; S",
+"cur": "લઈ આવ.\n\nઆ વખતે",
+"alt": "લઈ આવ.\n\nવખતે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 293)",
 "heard": "Sarvam: આવો એ આ",
 "t": 2584640,
 "src": "asr"
@@ -2523,11 +2523,11 @@
 },
 {
 "id": "57deaa55",
-"cur": "બધું. શું થયું",
-"alt": "બધું. જ થયું",
-"kind": "check",
-"conf": "unsure",
-"why": "S બધું જ થયું બોલો; listen",
+"cur": "બધું જ થયું.",
+"alt": "બધું. શું થયું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 294)",
 "heard": "Sarvam: જ",
 "t": 2636720,
 "src": "asr"
@@ -3787,5 +3787,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

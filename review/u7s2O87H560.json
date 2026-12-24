@@ -488,11 +488,11 @@
 },
 {
 "id": "13ea1908",
-"cur": "લોકો? તેને પાછળ",
-"alt": "લોકો? તેની પાછળ",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc ungrammatical; S hears ધેન",
+"cur": "લોકો? તેની પાછળ",
+"alt": "લોકો? તેને પાછળ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 118)",
 "heard": "Sarvam: ધેન",
 "t": 788480,
 "src": "asr"
@@ -542,17 +542,6 @@
 "src": "asr"
 },
 {
-"id": "9b65960c",
-"cur": "મળતી હોતી નથી, કારણ",
-"alt": "મળતી હોતી , કારણ",
-"kind": "check",
-"conf": "unsure",
-"why": "no recogniser heard નથી",
-"heard": "Sarvam: ",
-"t": 908639,
-"src": "asr"
-},
-{
 "id": "580c5028",
 "cur": "કરેલું છે જ. બીજાના માટે કંઈક ત્રીજી",
 "alt": "કરેલું છેજ બીજાના માટે કઈક ત્રીજી",
@@ -598,22 +587,22 @@
 },
 {
 "id": "0bc08808",
-"cur": "સ્થાપેલા નિયમો વગના અંડરમાં",
-"alt": "સ્થાપેલા નિયમો વગેરેના અંડરમાં",
-"kind": "check",
-"conf": "unsure",
-"why": "વગના garbled; S hears નિયમોના",
+"cur": "સ્થાપેલા નિયમોના અંડરમાં",
+"alt": "સ્થાપેલા નિયમો વગના અંડરમાં",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 120)",
 "heard": "Sarvam: નિયમોના",
 "t": 948560,
 "src": "asr"
 },
 {
 "id": "7cd0854d",
-"cur": "પોતે સુલ લિમિટેડને",
-"alt": "પોતે લિમિટેડને",
-"kind": "check",
-"conf": "unsure",
-"why": "સુલ is no word; S hears nothing",
+"cur": "પોતે લિમિટેડને",
+"alt": "પોતે સુલ લિમિટેડને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 121)",
 "heard": "Sarvam: ",
 "t": 971120,
 "src": "asr"
@@ -950,11 +939,11 @@
 },
 {
 "id": "8bc000bd",
-"cur": "ચાલે છે.\n\nમાટે",
-"alt": "ચાલે છે શૂન્ય અને પૂર્ણ.\n\nમાટે",
-"kind": "check",
-"conf": "unsure",
-"why": "S hears extra words; listen",
+"cur": "ચાલે છે. શૂન્ય અને પૂર્ણ.\n\nમાટે",
+"alt": "ચાલે છે.\n\nમાટે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 122)",
 "heard": "Sarvam: છે શૂન્ય અને પૂર્ણ હા",
 "t": 1512799,
 "src": "asr"
@@ -1566,11 +1555,11 @@
 },
 {
 "id": "430fdff0",
-"cur": "જે બ્રહ્મએ જ",
-"alt": "જે બ્રહ્માએ જ",
-"kind": "check",
-"conf": "unsure",
-"why": "S hears બ્રહ્માએ; Doc form odd",
+"cur": "જે બ્રહ્માએ જ",
+"alt": "જે બ્રહ્મએ જ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 123)",
 "heard": "Sarvam: બ્રહ્માએ",
 "t": 2393680,
 "src": "asr"
@@ -2049,23 +2038,12 @@
 "src": "yt"
 },
 {
-"id": "09da1604",
-"cur": "આ જળ છે,",
-"alt": "આ જડ છે,",
-"kind": "check",
-"conf": "unsure",
-"why": "જળ or જડ unclear; listen",
-"heard": "Sarvam: જડ",
-"t": 3198640,
-"src": "asr"
-},
-{
 "id": "35fb4b07",
-"cur": "જ જવાબ મેળ્યો. નકર",
-"alt": "જ જવાબ મેળવ્યો. નકર",
-"kind": "check",
-"conf": "unsure",
-"why": "મેળ્યો doubtful; S heard મેળવો",
+"cur": "જ જવાબ મળ્યો. નકર",
+"alt": "જ જવાબ મેળ્યો. નકર",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 125)",
 "heard": "Sarvam: મેળવો",
 "t": 3226800,
 "src": "asr"
@@ -2215,11 +2193,11 @@
 },
 {
 "id": "4557873f",
-"cur": "વાત છે શો. એટલે",
-"alt": "વાત છે . એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "may be the English word show (મલ્ટી સ્ક્રીન વાળી આખી વાત છે, શો) — listen",
+"cur": "વાત છે. એટલે",
+"alt": "વાત છે શો. એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: only his habit શું? (list no. 126)",
 "heard": "Sarvam: શું",
 "t": 3381680,
 "src": "asr"
@@ -2523,11 +2501,11 @@
 },
 {
 "id": "7c20b31b",
-"cur": "નહીં. ગેમમાં તો",
-"alt": "નહીં. એમાં તો",
-"kind": "check",
-"conf": "unsure",
-"why": "ગેમમાં doubtful; S heard એમાં",
+"cur": "નહીં. એમને તો",
+"alt": "નહીં. ગેમમાં તો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Mirabai's words follow (list no. 127)",
 "heard": "Sarvam: એમાં",
 "t": 3763040,
 "src": "asr"
@@ -3336,25 +3314,14 @@
 "src": "yt"
 },
 {
-"id": "f956929f",
-"cur": "ચૈતન્ય પોતાના સ્વભાવથી જરા પણ ભ્રષ્ટ થયા વિના જાણે દ્રશ્યપણાને પામેલ હોય તેવું પ્રતીત થાય છે. આમ આમ",
-"alt": "ચૈતન્ય પોતાના સ્વભાવથી જરા પણ દ્રષ્ટ ભ્રષ્ટ થયા વિના જાણે દ્રશ્યપણાને પામેલ હોય તેવું પ્રતીત થાય છે. આમ આમ",
+"id": "cfc2a9b8",
+"cur": "ચૈતન્ય પોતાના સ્વભાવથી જરા પણ ભ્રષ્ટ થયા વિના જાણે દ્રશ્યપણાને પામેલ હોય તેવું પ્રતીત થાય છે. આમ સામે",
+"alt": "ચૈતન્ય પોતાના સ્વભાવથી જરા પણ દ્રષ્ટ ભ્રષ્ટ થયા વિના જાણે દ્રશ્યપણાને પામેલ હોય તેવું પ્રતીત થાય છે. આમ આમ ધર સામે",
 "kind": "applied",
 "conf": "likely",
-"why": "false start before ભ્રષ્ટ",
-"heard": null,
-"t": 5073760,
-"src": "yt"
-},
-{
-"id": "cfc2a9b8",
-"cur": "આમ ધર સામે",
-"alt": "આમ સામે",
-"kind": "check",
-"conf": "unsure",
-"why": "ધર makes no sense; S nothing",
+"why": "the word that fits (list no. 128); false start before ભ્રષ્ટ",
 "heard": "Sarvam: ",
-"t": 5081760,
+"t": 5073760,
 "src": "asr"
 },
 {
@@ -4711,5 +4678,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-17-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

@@ -444,11 +444,11 @@
 },
 {
 "id": "47ef54f0",
-"cur": "કેમ મારી જોડે",
-"alt": "કે મારી જોડે",
-"kind": "check",
-"conf": "unsure",
-"why": "કેમ odd; S unclear, listen",
+"cur": "જા કે મારી જોડે થોડી",
+"alt": "જા કેમ મારી જોડે થોડી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 156)",
 "heard": "Sarvam: કિંમત જો",
 "t": 788160,
 "src": "asr"
@@ -1742,11 +1742,11 @@
 },
 {
 "id": "f58658e9",
-"cur": "નીકળાય. નીઆઠ કલાકની",
-"alt": "નીકળાય. ની આઠ કલાકની",
-"kind": "check",
-"conf": "unsure",
-"why": "S: નીકળાય નઈ. 8 કલાક; stop misplaced",
+"cur": "નીકળાય નહીં. આઠ કલાકની",
+"alt": "નીકળાય. નીઆઠ કલાકની",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 157)",
 "heard": "Sarvam: નઈ 8",
 "t": 2649440,
 "src": "asr"
@@ -1764,11 +1764,11 @@
 },
 {
 "id": "8b1d44d8",
-"cur": "કેતું. આઈ નિયતિ. અકસ્માત",
-"alt": "કેતું. આઈ ની હતી. અકસ્માત",
-"kind": "check",
+"cur": "કે તું. આ નિયતિ. અકસ્માત",
+"alt": "કેતું. આઈ નિયતિ. અકસ્માત",
+"kind": "applied",
 "conf": "unsure",
-"why": "S and Y ની હતી; cleaner changed",
+"why": "my best guess (list no. 158)",
 "heard": "Sarvam: ની હતી",
 "t": 2658240,
 "src": "asr"
@@ -2028,11 +2028,11 @@
 },
 {
 "id": "5a004951",
-"cur": "તેના ઉજા. બાળક નથી",
-"alt": "રીતે ના ઉછાળે. બાળકને ઠેકાણે",
-"kind": "check",
+"cur": "રીતના ઉછાળે. બાળકને ઠેકાણે",
+"alt": "તેના ઉજા. બાળક નથી.",
+"kind": "applied",
 "conf": "unsure",
-"why": "Doc garbled; S guess, listen",
+"why": "my best guess (list no. 159)",
 "heard": "Sarvam: રીતે ના ઉછાળે બાળકને ઠેકાણે",
 "t": 3038160,
 "src": "asr"
@@ -2644,11 +2644,11 @@
 },
 {
 "id": "6c17b5f7",
-"cur": "કે અને માથું",
-"alt": "કે છે એટલે માથું",
-"kind": "check",
-"conf": "unsure",
-"why": "S: લગાવ્યું કે છે. એટલે",
+"cur": "કે છે, એટલે માથું",
+"alt": "કે અને માથું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 160)",
 "heard": "Sarvam: છે એટલે",
 "t": 3928400,
 "src": "asr"
@@ -4205,17 +4205,6 @@
 "src": "yt"
 },
 {
-"id": "9c7c6645",
-"cur": "માયાથી કરેલા સર્ગને રોકી શકતો",
-"alt": "માયાથી કરેલા સ્વર્ગને રોકી શકતો",
-"kind": "check",
-"conf": "unsure",
-"why": "book+S સ્વર્ગને, meaning સર્ગ; listen",
-"heard": "Sarvam: સ્વર્ગને",
-"t": 5972560,
-"src": "asr"
-},
-{
 "id": "cb4c19cd",
 "cur": "આકાશ કંઈ એને",
 "alt": "આકાશ કઈ એને",
@@ -4246,17 +4235,6 @@
 "why": "S નહીં તો; sentence needs તો",
 "heard": "Sarvam: નહીં તો",
 "t": 5998080,
-"src": "asr"
-},
-{
-"id": "bab29a68",
-"cur": "માયાથી કરેલા સર્ગને રોકી શકતી",
-"alt": "માયાથી કરેલા સ્વર્ગને રોકી શકતી",
-"kind": "check",
-"conf": "unsure",
-"why": "book+S સ્વર્ગને, meaning સર્ગ; listen",
-"heard": "Sarvam: સ્વર્ગને",
-"t": 6004880,
 "src": "asr"
 },
 {
@@ -4577,28 +4555,6 @@
 "heard": null,
 "t": 6485760,
 "src": "yt"
-},
-{
-"id": "5818cdb0",
-"cur": "કે આવવા તૈયાર",
-"alt": "કે આવા આવા તૈયાર",
-"kind": "check",
-"conf": "unsure",
-"why": "S hears આવા આવા (such); listen",
-"heard": "Sarvam: આવા આવા",
-"t": 6499520,
-"src": "asr"
-},
-{
-"id": "c2d0a58e",
-"cur": "છે? આવવા તૈયાર",
-"alt": "છે? આવા તૈયાર",
-"kind": "check",
-"conf": "unsure",
-"why": "same as c563: આવા or આવવા",
-"heard": "Sarvam: આવા",
-"t": 6501040,
-"src": "asr"
 },
 {
 "id": "b03b67e9",
@@ -6229,5 +6185,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

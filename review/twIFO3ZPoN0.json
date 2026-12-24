@@ -103,11 +103,11 @@
 },
 {
 "id": "d1e7b960",
-"cur": "તમે હ તામબી કરી",
-"alt": "તમે હં તો બી કરી",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; maybe 'even just hmm'",
+"cur": "તમે હાથ આમ બી કરી",
+"alt": "તમે હ તામબી કરી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: a gesture with the hand (list no. 129)",
 "heard": "Sarvam: તામ બી",
 "t": 161120,
 "src": "asr"
@@ -422,11 +422,11 @@
 },
 {
 "id": "d47819c7",
-"cur": "મિનિટ, જ્યાં જઈ જ્યારે",
-"alt": "મિનિટ, જ્યારે જ્યારે",
-"kind": "check",
-"conf": "unsure",
-"why": "S heard જ્યારે જ્યારે; listen",
+"cur": "મિનિટ, જ્યારે જ્યારે",
+"alt": "મિનિટ, જ્યાં જઈ જ્યારે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 131)",
 "heard": "Sarvam: જ્યારે",
 "t": 714880,
 "src": "asr"
@@ -763,11 +763,11 @@
 },
 {
 "id": "1f7d8625",
-"cur": "છે જો, ળ",
-"alt": "છે, જળ",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled ળ; S heard જળ",
+"cur": "છે, જળ",
+"alt": "છે જો, ળ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 132)",
 "heard": "Sarvam: છે જળ",
 "t": 1261679,
 "src": "asr"
@@ -796,11 +796,11 @@
 },
 {
 "id": "4e2957ed",
-"cur": "જ હોવે છે,",
-"alt": "જ જુએ છે,",
-"kind": "check",
-"conf": "unsure",
-"why": "હોવે odd; S heard જુએ",
+"cur": "જ જુએ છે,",
+"alt": "જ હોવે છે,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 133)",
 "heard": "Sarvam: જુએ",
 "t": 1277600,
 "src": "asr"
@@ -1049,11 +1049,11 @@
 },
 {
 "id": "06824b59",
-"cur": "આમ અંતરના જોવાને.",
-"alt": "આમ અંતરમાં જુઓ ને.",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; S suggests અંતરમાં જુઓ ને",
+"cur": "આમ અંતરમાં જુઓ ને.",
+"alt": "આમ અંતરના જોવાને.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 134)",
 "heard": "Sarvam: અંતર હમણાં જુઓ ને",
 "t": 1597600,
 "src": "asr"
@@ -1214,11 +1214,11 @@
 },
 {
 "id": "a420430a",
-"cur": "ન થઈ ગયા છે",
-"alt": "નથી કે",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc garbled; S heard નથી કે",
+"cur": "વાસ્તવમાં નથી કે. જ્યારે",
+"alt": "વાસ્તવમાં ન થઈ ગયા છે. જ્યારે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 135)",
 "heard": "Sarvam: નથી કે",
 "t": 2102400,
 "src": "asr"
@@ -1302,11 +1302,11 @@
 },
 {
 "id": "c92e987f",
-"cur": "એવું કંઈથી કે છે",
-"alt": "એવું ક્યાંથી કે છે",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled કંઈથી; likely ક્યાંથી",
+"cur": "એવું કંઈ નથી કે છે.",
+"alt": "એવું કંઈથી કે છે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: \"there is no such thing, it never was\" (list no. 136)",
 "heard": "Sarvam: કઈ જગ્યાએ",
 "t": 2250000,
 "src": "asr"
@@ -1698,11 +1698,11 @@
 },
 {
 "id": "f6a562b3",
-"cur": "એનો કેટલો ભાવ ભ્રમ",
-"alt": "એનો મતલબ ભ્રમ",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc phrase odd; Sarvam heard મતલબ",
+"cur": "એનો મતલબ, બ્રહ્મ",
+"alt": "એનો કેટલો ભાવ ભ્રમ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Brahman is already clean (list no. 137)",
 "heard": "Sarvam: મતલબ",
 "t": 2744240,
 "src": "asr"
@@ -2842,11 +2842,11 @@
 },
 {
 "id": "96aa37db",
-"cur": "હવે. કંઈ મલા મોલમાં",
-"alt": "હવે. કંઈ મોલમાં",
-"kind": "check",
+"cur": "હવે. કંઈ મતલબ વગર મોલમાં",
+"alt": "હવે. કંઈ મલા મોલમાં",
+"kind": "applied",
 "conf": "unsure",
-"why": "મલા looks like fragment; listen",
+"why": "my best guess (list no. 138)",
 "heard": "Sarvam: એના કાંઈ મતલબ",
 "t": 4305600,
 "src": "asr"
@@ -2963,11 +2963,11 @@
 },
 {
 "id": "5d65a2ca",
-"cur": "પંડિતો, તો જ્ઞાનીઓ.",
-"alt": "પંડિતો, જ્ઞાનીઓ.",
-"kind": "check",
-"conf": "unsure",
-"why": "stray તો in list; listen",
+"cur": "પંડિતો, જ્ઞાનીઓ.",
+"alt": "પંડિતો, તો જ્ઞાનીઓ.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 139)",
 "heard": "Sarvam: ",
 "t": 4551840,
 "src": "asr"
@@ -3499,7 +3499,18 @@
 "heard": null,
 "t": 281040,
 "src": "book"
+},
+{
+"id": "6f5e8e1a",
+"cur": "યોગવશિષ્ઠની",
+"alt": "યોગ વશિષ્ઠની",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1",
+"heard": "",
+"t": 55840,
+"src": "asr"
 }
 ],
-"made": "2026-12-18-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

@@ -334,11 +334,11 @@
 },
 {
 "id": "fb5712d7",
-"cur": "એમ. એલે તોય",
-"alt": "એમ. લે તોય",
-"kind": "check",
-"conf": "unsure",
-"why": "એલે not a word; S: લે",
+"cur": "એમ. લે, તોય",
+"alt": "એમ. એલે તોય",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 261)",
 "heard": "Sarvam: લે",
 "t": 389280,
 "src": "asr"
@@ -928,11 +928,11 @@
 },
 {
 "id": "08112aba",
-"cur": "કંઈ રહી શકશે? અને",
-"alt": "કંઈ રહી શકશે નહીં? અને",
-"kind": "check",
-"conf": "unsure",
-"why": "S heard નહીં; statement, not question",
+"cur": "કંઈ રહી શકશે નહીં. અને",
+"alt": "કંઈ રહી શકશે? અને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 262)",
 "heard": "Sarvam: શકશે નહીં",
 "t": 868399,
 "src": "asr"
@@ -1566,11 +1566,11 @@
 },
 {
 "id": "0b6bbe6d",
-"cur": "શું કરો? જો, સીજાવા દો છો.",
-"alt": "શું કરો? છો, સીજાવા દો.",
-"kind": "check",
-"conf": "unsure",
-"why": "S: શું કરો છો? (? after છો); S: સીજાવા દો છો, dropped છો",
+"cur": "શું કરો છો? સીજાવા દો છો.",
+"alt": "શું કરો? જો, સીજાવા દો છો.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 263)",
 "heard": "Sarvam: છો",
 "t": 1386320,
 "src": "asr"
@@ -1698,11 +1698,11 @@
 },
 {
 "id": "5bfd232b",
-"cur": "દોડાઈ દોડાઈને એ કરી",
-"alt": "દોડાઈ દોડાઈને એ જ કરી",
-"kind": "check",
-"conf": "unsure",
-"why": "unclear phrase; S એક જ, Y એકર",
+"cur": "દોડાવી દોડાવીને એક કરી",
+"alt": "દોડાઈ દોડાઈને એ કરી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 264)",
 "heard": "Sarvam: દોડાય દોડાયને એક જ",
 "t": 1498640,
 "src": "asr"
@@ -2182,11 +2182,11 @@
 },
 {
 "id": "fecc1272",
-"cur": "બોલો. આખા ખાનદાની",
-"alt": "બોલો. આવા ખાનદાની",
-"kind": "check",
-"conf": "unsure",
-"why": "આખા makes no sense; S આ",
+"cur": "બોલો. આ ખાનદાની",
+"alt": "બોલો. આખા ખાનદાની",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 265)",
 "heard": "Sarvam: આ",
 "t": 1896399,
 "src": "asr"
@@ -2281,11 +2281,11 @@
 },
 {
 "id": "0b218b1e",
-"cur": "હવે સ્વચ્છંદે તારા",
-"alt": "હવે સ્વચ્છંદે ચડ તારા",
-"kind": "check",
-"conf": "unsure",
-"why": "S ચડ, Y ચ; dropped word",
+"cur": "હવે સ્વચ્છંદે ચડ. તારા",
+"alt": "હવે સ્વચ્છંદે તારા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 266)",
 "heard": "Sarvam: સ્વછંદે ચડ",
 "t": 1961760,
 "src": "asr"
@@ -2501,11 +2501,11 @@
 },
 {
 "id": "a1bcec6c",
-"cur": "તો ભગવાન એને",
-"alt": "તો ભગવાનની એને",
-"kind": "check",
-"conf": "unsure",
-"why": "S ભગવાનને; case ending missing, listen",
+"cur": "તો ભગવાનની એને",
+"alt": "તો ભગવાન એને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 267)",
 "heard": "Sarvam: ભગવાનને",
 "t": 2131040,
 "src": "asr"
@@ -4316,11 +4316,11 @@
 },
 {
 "id": "0c6cd702",
-"cur": "પહેલા સોર શું",
-"alt": "પહેલા શું",
-"kind": "check",
-"conf": "unsure",
-"why": "સોર makes no sense; S heard nothing",
+"cur": "પહેલા શું",
+"alt": "પહેલા સોર શું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 268)",
 "heard": "Sarvam: ",
 "t": 3926559,
 "src": "asr"
@@ -4422,17 +4422,6 @@
 "why": "stutter before ફાઇનલ",
 "heard": null,
 "t": 4016720,
-"src": "yt"
-},
-{
-"id": "1e8b94db",
-"cur": "યોગ વશિષ્ઠ. તો",
-"alt": "યોગ વશિષ્ઠો તો",
-"kind": "applied",
-"conf": "likely",
-"why": "name of the book",
-"heard": null,
-"t": 4021359,
 "src": "yt"
 },
 {
@@ -4723,11 +4712,11 @@
 },
 {
 "id": "548b1474",
-"cur": "કે મમ તરંગ",
-"alt": "કે મહીં તરંગ",
-"kind": "check",
-"conf": "unsure",
-"why": "મમ is noise; S heard મૈયા",
+"cur": "કે મહીં તરંગ",
+"alt": "કે મમ તરંગ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 269)",
 "heard": "Sarvam: મૈયા",
 "t": 4305920,
 "src": "asr"
@@ -5503,17 +5492,6 @@
 "src": "yt"
 },
 {
-"id": "8fbaabe4",
-"cur": "સ્થિતિ નથી, તે નથી",
-"alt": "સ્થિતિના, તેના",
-"kind": "check",
-"conf": "unsure",
-"why": "unclear phrase; S સ્થિતિના તેના; listen",
-"heard": "Sarvam: સ્થિતિના તેના",
-"t": 5192080,
-"src": "asr"
-},
-{
 "id": "fdbc4592",
 "cur": "નથી. એટલે કે છે",
 "alt": "નથી. એટલે એટલે કે છે",
@@ -5867,11 +5845,11 @@
 },
 {
 "id": "3ef90f47",
-"cur": "છે કે તું અને",
-"alt": "છે કેતા તા અને",
-"kind": "check",
+"cur": "છે કેતા તા ને.",
+"alt": "છે કે તું અને",
+"kind": "applied",
 "conf": "unsure",
-"why": "કે તું makes no sense; S કેતાનો",
+"why": "my best guess (list no. 271)",
 "heard": "Sarvam: કેતાનો",
 "t": 5416560,
 "src": "asr"
@@ -6238,7 +6216,18 @@
 "heard": null,
 "t": 5289600,
 "src": "book"
+},
+{
+"id": "d17f2338",
+"cur": "યોગવશિષ્ઠ. તો",
+"alt": "યોગ વશિષ્ઠો તો",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1; name of the book",
+"heard": "",
+"t": 4021359,
+"src": "asr"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

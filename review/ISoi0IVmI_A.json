@@ -257,11 +257,11 @@
 },
 {
 "id": "9094eaed",
-"cur": "નથી. હવે હવે",
-"alt": "નથી. હવે",
-"kind": "check",
-"conf": "unsure",
-"why": "Sarvam hears filler હં, not હવે",
+"cur": "જણાતો નથી. હવે એ",
+"alt": "જણાતો નથી. હવે હવે એ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 36)",
 "heard": "Sarvam: હં",
 "t": 420880,
 "src": "asr"
@@ -1522,11 +1522,11 @@
 },
 {
 "id": "fc542aa0",
-"cur": "બધું જોવ જો,",
-"alt": "બધું જોવો જોવો,",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc જોવ જો odd; S repeats જોવો",
+"cur": "બધું જોવો જોવો,",
+"alt": "બધું જોવ જો,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 37)",
 "heard": "Sarvam: જોવો જોવો જોવો",
 "t": 1619279,
 "src": "asr"
@@ -1709,11 +1709,11 @@
 },
 {
 "id": "bc9aa93e",
-"cur": "રહ્યું ને. ગંભીરતા. અરે",
-"alt": "રહ્યું ને. આ તો ગંભીરતા છે. અરે",
-"kind": "check",
-"conf": "unsure",
-"why": "lone ગંભીરતા odd; S hears more",
+"cur": "રહ્યું ને. આ તો ગંભીરતા છે. અરે",
+"alt": "રહ્યું ને. ગંભીરતા. અરે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 38)",
 "heard": "Sarvam: ગંભીરતા છે નજર આવી",
 "t": 1780720,
 "src": "asr"
@@ -1918,11 +1918,11 @@
 },
 {
 "id": "445f7e7f",
-"cur": "કોઈ કોઈ કોઈ કોઈ કોઈ કોઈ કોઈ",
-"alt": "",
-"kind": "check",
-"conf": "unsure",
-"why": "seven કોઈ; S heard none, listen",
+"cur": "બી આવતો નથી,",
+"alt": "બી કોઈ કોઈ કોઈ કોઈ કોઈ કોઈ કોઈ આવતો નથી,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Sarvam heard none (list no. 39)",
 "heard": "Sarvam: ",
 "t": 1962320,
 "src": "asr"
@@ -2039,11 +2039,11 @@
 },
 {
 "id": "051cff79",
-"cur": "કર્યો. આત્મા આવ્યો",
-"alt": "કર્યો. આત્માએ",
-"kind": "check",
-"conf": "unsure",
-"why": "આત્મા આવ્યો odd; S આત્માએ શું",
+"cur": "કર્યો. આત્માએ",
+"alt": "કર્યો. આત્મા આવ્યો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: did the atma do it? (list no. 40)",
 "heard": "Sarvam: કરે છે આત્માએ",
 "t": 2108480,
 "src": "asr"
@@ -2410,17 +2410,6 @@
 "heard": null,
 "t": 2387440,
 "src": "yt"
-},
-{
-"id": "92dd2af4",
-"cur": "આત્માથી જુદી સત્તાવાળું છે",
-"alt": "આત્માથી જીવાત્માવાળું છે",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y both hear જીવાત્માવાળું; listen",
-"heard": "Sarvam: જીવાત્માવાળું",
-"t": 2412640,
-"src": "asr"
 },
 {
 "id": "232c2281",
@@ -3018,11 +3007,11 @@
 },
 {
 "id": "a76bf7a2",
-"cur": "આ મુ દાગીનો",
-"alt": "આ દાગીનો",
-"kind": "check",
-"conf": "unsure",
-"why": "fragment મુ unclear, S heard મો",
+"cur": "આમ તો દાગીનો",
+"alt": "આ મુ દાગીનો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 42)",
 "heard": "Sarvam: મો",
 "t": 3332400,
 "src": "asr"
@@ -3194,11 +3183,11 @@
 },
 {
 "id": "719a99ce",
-"cur": "તો ફોટો હવું પડે. પેલો",
-"alt": "તો ફોટો સારો પડે. પેલો",
-"kind": "check",
-"conf": "unsure",
-"why": "હવું unclear; Surti હારો?",
+"cur": "તો ફોટો હઉ પડે. પેલો",
+"alt": "તો ફોટો હવું પડે. પેલો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Surti હઉ = also (list no. 43)",
 "heard": "Sarvam: હવ",
 "t": 3433760,
 "src": "asr"
@@ -3216,11 +3205,11 @@
 },
 {
 "id": "476c1398",
-"cur": "એનોય ફોટો હવું પડે. પણ",
-"alt": "એનોય ફોટો સારો પડે. પણ",
-"kind": "check",
-"conf": "unsure",
-"why": "હવું unclear; Surti હારો?",
+"cur": "એનોય ફોટો હઉ પડે. પણ",
+"alt": "એનોય ફોટો હવું પડે. પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Surti હઉ = also (list no. 44)",
 "heard": "Sarvam: હવ",
 "t": 3438240,
 "src": "asr"
@@ -3524,11 +3513,11 @@
 },
 {
 "id": "60d642c6",
-"cur": "ત્યાં, જ્યાં તમારું",
-"alt": "ત્યાં, જ આ તમારું",
-"kind": "check",
-"conf": "unsure",
-"why": "S: ત્યાં જ આ; comma",
+"cur": "ત્યાં, જ્યાં આ તમારું",
+"alt": "ત્યાં, જ્યાં તમારું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 45)",
 "heard": "Sarvam: જ આ",
 "t": 3783200,
 "src": "asr"
@@ -3546,11 +3535,11 @@
 },
 {
 "id": "6b2e8e37",
-"cur": "નથી. આકાશવદની ઉત્પત્તિ",
-"alt": "નથી. આકાશવત્ એની ઉત્પત્તિ",
-"kind": "check",
-"conf": "unsure",
-"why": "આકાશવદની not a word",
+"cur": "નથી. આકાશવત્ એની ઉત્પત્તિ",
+"alt": "નથી. આકાશવદની ઉત્પત્તિ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 46)",
 "heard": "Sarvam: આકાશની",
 "t": 3806079,
 "src": "asr"
@@ -3964,11 +3953,11 @@
 },
 {
 "id": "0c30c755",
-"cur": "50 સાત પાંચ",
-"alt": "50 75",
-"kind": "check",
-"conf": "unsure",
-"why": "S 5075; Doc garbled number",
+"cur": "50-75,",
+"alt": "50 સાત પાંચ,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 47)",
 "heard": "Sarvam: 5075",
 "t": 4486640,
 "src": "asr"
@@ -4360,11 +4349,11 @@
 },
 {
 "id": "715010b1",
-"cur": "સમજવી જોઈશે છે. પણ",
-"alt": "સમજવી જોઈશે . પણ",
-"kind": "check",
-"conf": "unsure",
-"why": "જોઈશે છે ungrammatical; S lacks છે",
+"cur": "સમજવી જોઈશે. પણ",
+"alt": "સમજવી જોઈશે છે. પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 48)",
 "heard": "Sarvam: ",
 "t": 4957920,
 "src": "asr"
@@ -4657,11 +4646,11 @@
 },
 {
 "id": "c091f32a",
-"cur": "રોંગ બલીફ રાઈટલી જતું",
-"alt": "રોંગ બિલીફ ને રાઈટ બિલીફ જતું",
-"kind": "check",
+"cur": "રોંગ બિલીફ ને રાઈટ બિલીફ જતું",
+"alt": "રોંગ બલીફ રાઈટલી જતું",
+"kind": "applied",
 "conf": "unsure",
-"why": "રાઈટલી doubtful; S differs; listen",
+"why": "my best guess (list no. 49)",
 "heard": "Sarvam: બિલીફ ને રાઈટ બિલીફ",
 "t": 5445120,
 "src": "asr"
@@ -4855,11 +4844,11 @@
 },
 {
 "id": "92f5c574",
-"cur": "ગયો કે જતો",
-"alt": "ગયો ઘેર જતો",
-"kind": "check",
-"conf": "unsure",
-"why": "retired, went home? S ગેટ",
+"cur": "ગયો. ઘેર જતો",
+"alt": "ગયો કે જતો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: retired and went home (list no. 50)",
 "heard": "Sarvam: ગેટ",
 "t": 5748800,
 "src": "asr"
@@ -5537,11 +5526,11 @@
 },
 {
 "id": "493a7045",
-"cur": "એ પેલા ભાઈને પાણી",
-"alt": "એ પહેલા એને પાણી",
-"kind": "check",
-"conf": "unsure",
-"why": "before samadhi he wished; S differs",
+"cur": "એ પહેલા એને પાણી",
+"alt": "એ પેલા ભાઈને પાણી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: he was thirsty before samadhi (list no. 51)",
 "heard": "Sarvam: પહેલા એને",
 "t": 6551440,
 "src": "asr"
@@ -5999,11 +5988,11 @@
 },
 {
 "id": "99860aed",
-"cur": "બોલાવતા કે ન એ",
-"alt": "બોલાવતા ઘણી વખત એ",
-"kind": "check",
-"conf": "unsure",
-"why": "stray કે ન; S heard different",
+"cur": "બોલાવતા, ઘણી વખત એ",
+"alt": "બોલાવતા કે ન એ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 52)",
 "heard": "Sarvam: ઘણી વખત",
 "t": 7006400,
 "src": "asr"
@@ -6438,5 +6427,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-17-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

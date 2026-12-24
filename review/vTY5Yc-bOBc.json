@@ -270,9 +270,9 @@
 "id": "52263606",
 "cur": "એ ગ્રહણ એ ત્યાગ નથી",
 "alt": "એ ગ્રહ એ ત્યાગ નથી",
-"kind": "check",
+"kind": "applied",
 "conf": "unsure",
-"why": "ગ્રહ makes no sense; ગ્રહણ (taking / renouncing) fits, or આગ્રહે ત્યાગ: listen",
+"why": "ગ્રહ makes no sense; ગ્રહણ (taking / renouncing) fits, or આગ્રહે ત્યાગ: listen; kept: it fits",
 "heard": "Sarvam: ગ્રહ",
 "t": 209360,
 "src": "asr"
@@ -4282,5 +4282,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

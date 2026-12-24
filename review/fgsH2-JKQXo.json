@@ -6942,7 +6942,18 @@
 "heard": null,
 "t": 6978000,
 "src": "book"
+},
+{
+"id": "5618c95a",
+"cur": "યોગવશિષ્ઠ",
+"alt": "યોગ વશિષ્ઠ",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1",
+"heard": "",
+"t": 1668799,
+"src": "asr"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

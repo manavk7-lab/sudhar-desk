@@ -301,11 +301,11 @@
 },
 {
 "id": "8ee1bc0d",
-"cur": "નહીં પછી તમારે",
-"alt": "નહીં પત્યું તમારે",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y heard પત; listen",
+"cur": "નહીં. પત્યું. તમારે",
+"alt": "નહીં પછી તમારે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 272)",
 "heard": "Sarvam: પત",
 "t": 319280,
 "src": "asr"
@@ -741,11 +741,11 @@
 },
 {
 "id": "e38bea02",
-"cur": "ટકા કેટલા થયા? કરોડ,",
-"alt": "ટકા કેટલા થયા? 8? કરોડ,",
-"kind": "check",
-"conf": "unsure",
-"why": "S: 8 કરોડ; 8 belongs before કરોડ",
+"cur": "ટકા કેટલા થયા? 8 કરોડ,",
+"alt": "ટકા કેટલા થયા? કરોડ,",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 273)",
 "heard": "Sarvam: થયા 8",
 "t": 755920,
 "src": "asr"
@@ -1214,11 +1214,11 @@
 },
 {
 "id": "b8fc9849",
-"cur": "હવે એને આકાશમાં",
-"alt": "હવે એ આકાશમાં",
-"kind": "check",
-"conf": "unsure",
-"why": "એને cannot be subject of ઉઠ્યો; listen",
+"cur": "હવે એ આકાશમાં",
+"alt": "હવે એને આકાશમાં",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 274)",
 "heard": "Sarvam: એને",
 "t": 1205679,
 "src": "asr"
@@ -1874,11 +1874,11 @@
 },
 {
 "id": "146be871",
-"cur": "કેટકમ ભડકમ ભ્યા",
-"alt": "કે ધડકમ ભડકમ ભ્યા",
-"kind": "check",
+"cur": "કે ધડકમ ભડકમ ભ્યા.",
+"alt": "કેટકમ ભડકમ ભ્યા.",
+"kind": "applied",
 "conf": "unsure",
-"why": "garbled; S and Y heard કે first",
+"why": "my best guess: a sound of falling (list no. 275)",
 "heard": "Sarvam: કે ભરખમ પ્યા હા",
 "t": 2023039,
 "src": "asr"
@@ -2765,11 +2765,11 @@
 },
 {
 "id": "b5cf4fa3",
-"cur": "બુદ્ધિ એ પાછી",
-"alt": "બુદ્ધિ ય પાછી",
-"kind": "check",
-"conf": "unsure",
-"why": "perhaps બુદ્ધિ ય (also); listen",
+"cur": "બુદ્ધિ ય પાછી",
+"alt": "બુદ્ધિ એ પાછી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 276)",
 "heard": "Sarvam: એ",
 "t": 2808880,
 "src": "asr"
@@ -3160,5 +3160,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

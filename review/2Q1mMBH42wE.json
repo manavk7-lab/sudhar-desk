@@ -246,11 +246,11 @@
 },
 {
 "id": "8b3e2488",
-"cur": "અંદર એવા જ જતો",
-"alt": "અંદર એ એવો જ જતો",
-"kind": "check",
-"conf": "unsure",
-"why": "એવા જ odd; S: એ અવાજ",
+"cur": "અંદર એવો જ જતો",
+"alt": "અંદર એવા જ જતો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 206)",
 "heard": "Sarvam: એ અવાજ",
 "t": 452960,
 "src": "asr"
@@ -763,11 +763,11 @@
 },
 {
 "id": "dbf1c77c",
-"cur": "છે, સત્યસ 49.",
-"alt": "છે, સાત સાતા 49.",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; 7x7=49 table phrase?",
+"cur": "છે, સાત સત્તા 49.",
+"alt": "છે, સત્યસ 49.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: the 7 times table (list no. 207)",
 "heard": "Sarvam: સત્યુ સત્યુ",
 "t": 963199,
 "src": "asr"
@@ -1214,11 +1214,11 @@
 },
 {
 "id": "3191c124",
-"cur": "હોઈ ગયા છે",
-"alt": "હોઈએ છીએ",
-"kind": "check",
-"conf": "unsure",
-"why": "હોઈ ગયા છે odd; S differs",
+"cur": "હોઈએ છીએ.",
+"alt": "હોઈ ગયા છે.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 208)",
 "heard": "Sarvam: હોઈએ છીએ",
 "t": 1498799,
 "src": "asr"
@@ -1951,11 +1951,11 @@
 },
 {
 "id": "dc198736",
-"cur": "અબે અબી હિલનામ બંધે",
-"alt": "અબ અભી હિલના બંધ",
-"kind": "check",
+"cur": "અબ અભી હિલના બંધ.",
+"alt": "અબે અબી હિલનામ બંધે.",
+"kind": "applied",
 "conf": "unsure",
-"why": "Hindi phrase garbled; S હવે હવે",
+"why": "my best guess: Hindi (list no. 209)",
 "heard": "Sarvam: હવે હવે હિલ નામ બંધ",
 "t": 2570480,
 "src": "asr"
@@ -2171,11 +2171,11 @@
 },
 {
 "id": "ce7ec838",
-"cur": "કહેવાય? બધા બિલકુલ",
-"alt": "કહેવાય? બિલકુલ",
-"kind": "check",
-"conf": "unsure",
-"why": "બધા does not fit; S lacks",
+"cur": "કહેવાય? બિલકુલ",
+"alt": "કહેવાય? બધા બિલકુલ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 210)",
 "heard": "Sarvam: ",
 "t": 2808160,
 "src": "asr"
@@ -2468,11 +2468,11 @@
 },
 {
 "id": "76b43b48",
-"cur": "એને ને ખ્યાલ",
-"alt": "એને ખ્યાલ",
-"kind": "check",
-"conf": "unsure",
-"why": "ને after એને odd; S lacks",
+"cur": "એવું એને ખ્યાલ હોતો",
+"alt": "એવું એને ને ખ્યાલ હોતો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 211)",
 "heard": "Sarvam: ",
 "t": 3067440,
 "src": "asr"
@@ -2545,11 +2545,11 @@
 },
 {
 "id": "ef9330bf",
-"cur": "દર્શન અને એટલું",
-"alt": "દર્શન એટલું",
-"kind": "check",
-"conf": "unsure",
-"why": "અને does not fit; S lacks",
+"cur": "દર્શન એટલું",
+"alt": "દર્શન અને એટલું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 212)",
 "heard": "Sarvam: ",
 "t": 3155599,
 "src": "asr"
@@ -2677,11 +2677,11 @@
 },
 {
 "id": "3c8a44d0",
-"cur": "આખે આખો બ્રહ્મન",
-"alt": "આખે આખો બ્રહ્મ",
-"kind": "check",
-"conf": "unsure",
-"why": "બ્રહ્મન odd; S બ્રહ્મનો",
+"cur": "આખે આખો બ્રહ્મ.",
+"alt": "આખે આખો બ્રહ્મન.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 213)",
 "heard": "Sarvam: આખેઆખો બ્રહ્મનો",
 "t": 3295359,
 "src": "asr"
@@ -3282,11 +3282,11 @@
 },
 {
 "id": "4d7a08d8",
-"cur": "લાખ વાત આખી",
-"alt": "લાખ હોવા છતાં આખી",
-"kind": "check",
-"conf": "unsure",
-"why": "unclear; S લાખ હોવા છતાં, listen",
+"cur": "લાખ વાર આખી",
+"alt": "લાખ વાત આખી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 214)",
 "heard": "Sarvam: હોવા છતાં",
 "t": 3841280,
 "src": "asr"
@@ -4569,11 +4569,11 @@
 },
 {
 "id": "11fb7968",
-"cur": "લય પામે.\n\nહા.",
-"alt": "લય પામે.\n\n.",
-"kind": "check",
-"conf": "unsure",
-"why": "હા is misheard છે after પામે",
+"cur": "લય પામે છે.",
+"alt": "લય પામે.\n\nહા.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 215)",
 "heard": "Sarvam: છે",
 "t": 5556320,
 "src": "asr"
@@ -5437,5 +5437,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

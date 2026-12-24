@@ -433,11 +433,11 @@
 },
 {
 "id": "0184b71d",
-"cur": "હોય નામ લોકો",
-"alt": "હોય ને આમ લોકો",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc નામ makes no sense",
+"cur": "હોય ને આમ લોકો",
+"alt": "હોય નામ લોકો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 187)",
 "heard": "Sarvam: એના આમ",
 "t": 785120,
 "src": "asr"
@@ -2335,17 +2335,6 @@
 "src": "asr"
 },
 {
-"id": "cf9afd01",
-"cur": "તે મૃતપ્રાય એટલે",
-"alt": "તે મુકપ્રાય એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "S,Y heard મુકપ્રાય; book મુકપાર્ય",
-"heard": "Sarvam: મુકપ્રાય",
-"t": 3068400,
-"src": "asr"
-},
-{
 "id": "5436f692",
 "cur": "છે, અશક્ત થાય",
 "alt": "છે, અસક્ત થાય",
@@ -2545,11 +2534,11 @@
 },
 {
 "id": "183af850",
-"cur": "ના સારો ગ. એટલે",
-"alt": "ના સારો ગયો. એટલે",
-"kind": "check",
+"cur": "ના સારો ગયો. એટલે",
+"alt": "ના સારો ગ. એટલે",
+"kind": "applied",
 "conf": "unsure",
-"why": "fragment ગ; unclear word after સારો",
+"why": "my best guess (list no. 189)",
 "heard": "Sarvam: ગીત",
 "t": 3300720,
 "src": "asr"
@@ -3359,11 +3348,11 @@
 },
 {
 "id": "c56c3a57",
-"cur": "ટોપ, ઝાળ છે",
-"alt": "ટોપ, જાળી છે",
-"kind": "check",
-"conf": "unsure",
-"why": "top's string; ઝાળ/ઝાડ don't fit",
+"cur": "ટોપ, જાળ છે",
+"alt": "ટોપ, ઝાળ છે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: જાળ = the string of a ભમરડો (list no. 190)",
 "heard": "Sarvam: ઝાડ",
 "t": 4353040,
 "src": "asr"
@@ -3601,11 +3590,11 @@
 },
 {
 "id": "a8bfbbf7",
-"cur": "પોપ્યુલર છે કુંજાને, વાયરલ",
-"alt": "પોપ્યુલર છે ચિકનગુનિયા, વાયરલ",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; likely ચિકનગુનિયા viral fever",
+"cur": "પોપ્યુલર છે ચિકનગુનિયા, વાયરલ",
+"alt": "પોપ્યુલર છે કુંજાને, વાયરલ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 191)",
 "heard": "Sarvam: કુંજાણા",
 "t": 4562239,
 "src": "asr"
@@ -4887,5 +4876,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

@@ -92,11 +92,11 @@
 },
 {
 "id": "25247688",
-"cur": "હાથી કે એટલો",
-"alt": "હાથી ક્યાં એટલો",
-"kind": "check",
-"conf": "unsure",
-"why": "હાથી કે odd; S ક્યાં; listen",
+"cur": "હાથી કેટલો",
+"alt": "હાથી કે એટલો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: કે + એટલો = કેટલો (list no. 177)",
 "heard": "Sarvam: ક્યાં",
 "t": 194720,
 "src": "asr"
@@ -257,11 +257,11 @@
 },
 {
 "id": "123a6d10",
-"cur": "એમ, બસ જયું, જોઈ",
-"alt": "એમ, બસ જોયું, જોઈ",
-"kind": "check",
-"conf": "unsure",
-"why": "જયું not a word; listen",
+"cur": "એમ, બસ જોયું, જોઈ",
+"alt": "એમ, બસ જયું, જોઈ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 178)",
 "heard": "Sarvam: ",
 "t": 525040,
 "src": "asr"
@@ -312,22 +312,22 @@
 },
 {
 "id": "5cee87f1",
-"cur": "જીવું છું પા. એટલે",
-"alt": "જીવું છું પાછો. એટલે",
-"kind": "check",
-"conf": "unsure",
-"why": "પા unclear; પાછો? listen",
+"cur": "જીવું છું પાછો. એટલે",
+"alt": "જીવું છું પા. એટલે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 179)",
 "heard": "Sarvam: 5",
 "t": 570080,
 "src": "asr"
 },
 {
 "id": "bb09c44a",
-"cur": "જાગૃત ટુ આત્માદ. પૂરું",
-"alt": "જાગૃત ટુ આત્મા. ડન. પૂરું",
-"kind": "check",
-"conf": "unsure",
-"why": "આત્માદ garbled; S આત્મા + extra",
+"cur": "જાગૃત ટુ આત્મા. ડન. પૂરું",
+"alt": "જાગૃત ટુ આત્માદ. પૂરું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: English \"done\" (list no. 180)",
 "heard": "Sarvam: આત્મા 10",
 "t": 581680,
 "src": "asr"
@@ -543,11 +543,11 @@
 },
 {
 "id": "0924d312",
-"cur": "રહ આકાશમાં, આકાશજ",
-"alt": "રહે આકાશમાં, આકાશ જ",
-"kind": "check",
-"conf": "unsure",
-"why": "રહ fragment, આકાશજ split; listen",
+"cur": "રહે આકાશમાં, આકાશજ",
+"alt": "રહ આકાશમાં, આકાશજ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: આકાશજ is the brahmin's name in the book (list no. 181)",
 "heard": "Sarvam: આકાશ જ",
 "t": 893199,
 "src": "asr"
@@ -642,11 +642,11 @@
 },
 {
 "id": "7902d021",
-"cur": "કંઈ ની કહું.",
-"alt": "કંઈ ની કરવું.",
-"kind": "check",
-"conf": "unsure",
-"why": "ની કહું odd; S નહીં કરવું",
+"cur": "કંઈ ની કરવું.",
+"alt": "કંઈ ની કહું.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 182)",
 "heard": "Sarvam: નહીં કરવું",
 "t": 1037679,
 "src": "asr"
@@ -862,11 +862,11 @@
 },
 {
 "id": "85228ef0",
-"cur": "વખત ન કહી",
-"alt": "વખત કહી",
-"kind": "check",
-"conf": "unsure",
-"why": "stray ન flips meaning; S lacks",
+"cur": "વખત કહી",
+"alt": "વખત ન કહી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 183)",
 "heard": "Sarvam: ",
 "t": 1433600,
 "src": "asr"
@@ -991,17 +991,6 @@
 "heard": null,
 "t": 1710159,
 "src": "yt"
-},
-{
-"id": "1e3456e6",
-"cur": "જગતને ઉદ્ભૂત અવસ્થાઓમાં",
-"alt": "જગતને અદભુત અવસ્થાઓમાં",
-"kind": "check",
-"conf": "unsure",
-"why": "book and S અદભુત; Y hints ઉદ્ભૂત",
-"heard": "Sarvam: અદ્ભુત",
-"t": 1739200,
-"src": "asr"
 },
 {
 "id": "bc7838da",
@@ -1533,11 +1522,11 @@
 },
 {
 "id": "a434ac8c",
-"cur": "જળ થયું, નાથ, બધું",
-"alt": "જળ થયું, ને આ, બધું",
-"kind": "check",
-"conf": "unsure",
-"why": "નાથ doubtful; S ને આ",
+"cur": "જળ થયું, ને આ બધું",
+"alt": "જળ થયું, નાથ, બધું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 185)",
 "heard": "Sarvam: ને આ",
 "t": 2871359,
 "src": "asr"
@@ -1665,11 +1654,11 @@
 },
 {
 "id": "03b6f756",
-"cur": "જગતનું નિરાશ સરણ થઈ",
-"alt": "જગતનું નિરાકરણ થઈ",
-"kind": "check",
-"conf": "unsure",
-"why": "નિરાશ સરણ garbled; listen",
+"cur": "જગતનું નિરાકરણ થઈ",
+"alt": "જગતનું નિરાશ સરણ થઈ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 186)",
 "heard": "Sarvam: નિરાશરણ",
 "t": 3147680,
 "src": "asr"
@@ -2764,5 +2753,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

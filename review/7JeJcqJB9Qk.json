@@ -906,11 +906,11 @@
 },
 {
 "id": "eee58f9f",
-"cur": "ત્યાં આગાડી આવર્તન",
-"alt": "ત્યાં આગળે આવર્તન",
-"kind": "check",
-"conf": "unsure",
-"why": "YouTube આગાડી, likely ત્યાં આગળે",
+"cur": "ત્યાં આગળે આવર્તન",
+"alt": "ત્યાં આગાડી આવર્તન",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 23)",
 "heard": "Sarvam: આગળ",
 "t": 3067125,
 "src": "asr"
@@ -1269,11 +1269,11 @@
 },
 {
 "id": "16a0c6e1",
-"cur": "રૂમે ફર. ઘેર, આ",
-"alt": "રૂમે ફર. ઘર, આ",
-"kind": "check",
+"cur": "રૂમે ફર. ઘર, આ",
+"alt": "રૂમે ફર. ઘેર, આ",
+"kind": "applied",
 "conf": "unsure",
-"why": "unclear word, S hears ગીત",
+"why": "my best guess (list no. 24)",
 "heard": "Sarvam: ગીત",
 "t": 3997935,
 "src": "asr"
@@ -1302,11 +1302,11 @@
 },
 {
 "id": "39440d2b",
-"cur": "શ્રુતિ પ્રમાણેન પ્રવીણ",
-"alt": "શ્રુતિ પ્રમાણે પ્રવીણ",
-"kind": "check",
-"conf": "unsure",
-"why": "પ્રમાણેન odd, S પ્રમાણે, listen",
+"cur": "શ્રુતિ પ્રમાણે પ્રવીણ",
+"alt": "શ્રુતિ પ્રમાણેન પ્રવીણ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 25)",
 "heard": "Sarvam: પ્રમાણે",
 "t": 4218137,
 "src": "asr"
@@ -1346,11 +1346,11 @@
 },
 {
 "id": "1a59217b",
-"cur": "દ્રષ્ટિ માત્રની શુદ્ધિ",
-"alt": "દ્રષ્ટિ માત્રેણ શુદ્ધિ",
-"kind": "check",
-"conf": "unsure",
-"why": "Sanskrit phrase garbled, listen",
+"cur": "દ્રષ્ટિ માત્રેણ શુદ્ધિ",
+"alt": "દ્રષ્ટિ માત્રની શુદ્ધિ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Sanskrit: દૃષ્ટિમાત્રેણ શુદ્ધિઃ ભવેત્ (list no. 26)",
 "heard": "Sarvam: માત્ર અને",
 "t": 4276617,
 "src": "asr"
@@ -1610,11 +1610,11 @@
 },
 {
 "id": "6f94bcfe",
-"cur": "નથી.\n\n\nબસ હો રાય. તેથી",
-"alt": "નથી.\n\n\nબસ હો રહા. તેથી",
-"kind": "check",
-"conf": "unsure",
-"why": "રાય unclear; maybe Hindi હો રહા",
+"cur": "નથી.\n\nબસ હો રહા. તેથી",
+"alt": "નથી.\n\nબસ હો રાય. તેથી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Hindi: it is just happening (list no. 27)",
 "heard": "Sarvam: રાહે",
 "t": 5131007,
 "src": "asr"
@@ -1959,7 +1959,18 @@
 "heard": null,
 "t": 568877,
 "src": "book"
+},
+{
+"id": "a3ff6ae2",
+"cur": "યોગવશિષ્ઠ.",
+"alt": "યોગ વશિષ્ઠ.",
+"kind": "applied",
+"conf": "likely",
+"why": "one word, as you write it in part 1",
+"heard": "",
+"t": 4187757,
+"src": "asr"
 }
 ],
-"made": "2026-12-17-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

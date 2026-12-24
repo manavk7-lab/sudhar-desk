@@ -202,7 +202,7 @@
 },
 {
 "id": "305dbaff",
-"cur": "ગઈ.\n\n\nબ્રહ્મ વિચાર માટે",
+"cur": "ગઈ.\n\nબ્રહ્મ વિચાર માટે",
 "alt": "ગઈ.\n\n\nબ્રહ્મ વિચારમાં માટે",
 "kind": "applied",
 "conf": "sure",
@@ -388,17 +388,6 @@
 "src": "yt"
 },
 {
-"id": "93ba639b",
-"cur": "આમ પડી જાય. દરિયામાં",
-"alt": "આમ પડી જાય એવું મહીં. દરિયામાં",
-"kind": "check",
-"conf": "unsure",
-"why": "S એવું મય, Y જાયમ; listen",
-"heard": "Sarvam: જાય એવું મય",
-"t": 547839,
-"src": "asr"
-},
-{
 "id": "fbaf2271",
 "cur": "પડે ચત્તોપાટ, આકાશ",
 "alt": "પડે છતો પાટ આકાશ",
@@ -411,7 +400,7 @@
 },
 {
 "id": "8484ff54",
-"cur": "તાણી હઉ જાય.\n\n\nએની",
+"cur": "તાણી હઉ જાય.\n\nએની",
 "alt": "તાણી હવું જાય.\n\n\nએની",
 "kind": "applied",
 "conf": "likely",
@@ -774,11 +763,11 @@
 },
 {
 "id": "38e521ac",
-"cur": "જેટલું કેટલું બીએમ,",
-"alt": "જેટલું બી એમ,",
-"kind": "check",
+"cur": "જેટલું જીવીએ એમ,",
+"alt": "જેટલું કેટલું બીએમ,",
+"kind": "applied",
 "conf": "unsure",
-"why": "બીએમ garbled; S બી એમ, listen",
+"why": "my best guess: he speaks of a long life (list no. 29)",
 "heard": "Sarvam: બી એમ",
 "t": 942399,
 "src": "asr"
@@ -1335,7 +1324,7 @@
 },
 {
 "id": "94db1d2f",
-"cur": "છે ઇરેઝ.\n\n\nછઠ્ઠું",
+"cur": "છે ઇરેઝ.\n\nછઠ્ઠું",
 "alt": "છે ઈવેજ.\n\n\nછઠ્ઠું",
 "kind": "applied",
 "conf": "likely",
@@ -1599,11 +1588,11 @@
 },
 {
 "id": "cf6a1795",
-"cur": "શ્લોક સ્ફૂરી પૂર્યા. તે",
-"alt": "શ્લોક સ્ફૂરી પડ્યો. તે",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled verb; listen (સ્ફુર્યો?)",
+"cur": "શ્લોક સ્ફૂરી પડ્યો. તે",
+"alt": "શ્લોક સ્ફૂરી પૂર્યા. તે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 30)",
 "heard": "Sarvam: પોર્યા",
 "t": 2323280,
 "src": "asr"
@@ -1687,11 +1676,11 @@
 },
 {
 "id": "d91b321f",
-"cur": "જાણી શકે છે. એબલ",
-"alt": "જાણી શકે છે ઇઝ. એબલ",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y heard ઇઝ; stop before it",
+"cur": "જાણી શકે છે. ઇઝ એબલ",
+"alt": "જાણી શકે છે. એબલ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: \"is able to connect the dots\" (list no. 31)",
 "heard": "Sarvam: છે ઇઝ",
 "t": 2394000,
 "src": "asr"
@@ -2039,11 +2028,11 @@
 },
 {
 "id": "791ec2b8",
-"cur": "પેલો ચકબમ થયો",
-"alt": "પેલો ચકભમ થયો",
-"kind": "check",
-"conf": "unsure",
-"why": "unknown word; listen",
+"cur": "પેલો ચકભમ થયો",
+"alt": "પેલો ચકબમ થયો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: ચકભમ = baffled (list no. 32)",
 "heard": "Sarvam: ચકભમ",
 "t": 2886640,
 "src": "asr"
@@ -2523,7 +2512,7 @@
 },
 {
 "id": "f70d2917",
-"cur": "કેમ ઇન ટુ એક્ઝિસ્ટન્સ.\n\n\nપાછા",
+"cur": "કેમ ઇન ટુ એક્ઝિસ્ટન્સ.\n\nપાછા",
 "alt": "કેમ ઇટુ એક્ઝિસ્ટન્સ.\n\n\nપાછા",
 "kind": "applied",
 "conf": "sure",
@@ -3810,11 +3799,11 @@
 },
 {
 "id": "095b3a2c",
-"cur": "અજ્ઞાનીની સંજ્ઞાએ જો ચાલશો",
-"alt": "અજ્ઞાનીની સંગતે જો ચાલશો",
-"kind": "check",
-"conf": "unsure",
-"why": "S and Y heard સંગતો; listen",
+"cur": "અજ્ઞાનીની સંગતે જો ચાલશો",
+"alt": "અજ્ઞાનીની સંજ્ઞાએ જો ચાલશો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 33)",
 "heard": "Sarvam: સંગતો જે",
 "t": 5512000,
 "src": "asr"
@@ -3854,11 +3843,11 @@
 },
 {
 "id": "4ee69cfc",
-"cur": "અલગ કેક જમાનાથી",
-"alt": "અલગ કેટલાય જમાનાથી",
-"kind": "check",
+"cur": "કેટલાય જમાનાથી",
+"alt": "અલગ કેક જમાનાથી",
+"kind": "applied",
 "conf": "unsure",
-"why": "કેક unclear; perhaps કેટલાય જમાનાથી",
+"why": "my best guess (list no. 34)",
 "heard": "Sarvam: કે",
 "t": 5525280,
 "src": "asr"
@@ -4283,11 +4272,11 @@
 },
 {
 "id": "18a599e4",
-"cur": "દાળી માન તેને",
-"alt": "દાઢીમાં તે ને",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; S hears દાઢી (beard)",
+"cur": "દાઢીવાળા ને",
+"alt": "દાળી માન તેને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: with a beard and a crown (list no. 35)",
 "heard": "Sarvam: દાઢીમાં તે ને",
 "t": 5953840,
 "src": "asr"
@@ -4722,5 +4711,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-17-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

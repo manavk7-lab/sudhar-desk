@@ -884,11 +884,11 @@
 },
 {
 "id": "108059e0",
-"cur": "એટલે ટમટમ હોય",
-"alt": "એટલે ટમટમતા હોય",
-"kind": "check",
-"conf": "unsure",
-"why": "ટમટમ હોય છે odd; listen",
+"cur": "એટલે ટમટમતા હોય",
+"alt": "એટલે ટમટમ હોય",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 140)",
 "heard": "Sarvam: ટમટમટ આ",
 "t": 1517840,
 "src": "asr"
@@ -2138,11 +2138,11 @@
 },
 {
 "id": "39406d47",
-"cur": "છે. સાગર સાંભળવું",
-"alt": "છે. સાંભળવું",
-"kind": "check",
-"conf": "unsure",
-"why": "સાગર makes no sense; S nothing",
+"cur": "છે. સાંભળવું",
+"alt": "છે. સાગર સાંભળવું",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 141)",
 "heard": "Sarvam: ",
 "t": 3684720,
 "src": "asr"
@@ -3051,11 +3051,11 @@
 },
 {
 "id": "5a5a3cb8",
-"cur": "નાખી શકતો તો. એ",
-"alt": "નાખી શકતો નથી. એ",
-"kind": "check",
-"conf": "unsure",
-"why": "meaning needs a negative; listen",
+"cur": "નાખી શકતો નથી. એ",
+"alt": "નાખી શકતો તો. એ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: the meaning needs નથી (list no. 142)",
 "heard": "Sarvam: ",
 "t": 5212960,
 "src": "asr"
@@ -3172,11 +3172,11 @@
 },
 {
 "id": "037b4c54",
-"cur": "કહેવા માંગે છે. વ્યવસ્થિત",
-"alt": "કહેવા માંગે છે બધું. વ્યવસ્થિત",
-"kind": "check",
-"conf": "unsure",
-"why": "Sarvam hears બધું before વ્યવસ્થિત",
+"cur": "કહેવા માંગે છે. બધું વ્યવસ્થિત",
+"alt": "કહેવા માંગે છે. વ્યવસ્થિત",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 143)",
 "heard": "Sarvam: છે બધું",
 "t": 5382000,
 "src": "asr"
@@ -4447,5 +4447,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-19-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

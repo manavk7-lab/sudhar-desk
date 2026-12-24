@@ -1467,11 +1467,11 @@
 },
 {
 "id": "2846b0be",
-"cur": "એટલે પોતાનો ની અસ્તિત્વને",
-"alt": "એટલે પોતાની અસ્તિત્વને",
-"kind": "check",
-"conf": "unsure",
-"why": "પોતાનો ની garbled; S પોતાની",
+"cur": "એટલે પોતાના અસ્તિત્વને",
+"alt": "એટલે પોતાનો ની અસ્તિત્વને",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 199)",
 "heard": "Sarvam: પોતાની",
 "t": 2323920,
 "src": "asr"
@@ -1643,11 +1643,11 @@
 },
 {
 "id": "001a712b",
-"cur": "ઇમેજીન. તમેટથની પેલી",
-"alt": "ઇમેજીન. તમે ટેન્થની પેલી",
-"kind": "check",
-"conf": "unsure",
-"why": "garbled; Y ટથ, S 10મીની",
+"cur": "ઇમેજીન. તમે ટેન્થની પેલી",
+"alt": "ઇમેજીન. તમેટથની પેલી",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: 10th standard exam (list no. 200)",
 "heard": "Sarvam: તમે 10મીની",
 "t": 2491359,
 "src": "asr"
@@ -1775,11 +1775,11 @@
 },
 {
 "id": "faa01052",
-"cur": "ચિત્તને વૃત્તિઓના અંતિન",
-"alt": "ચિત્ત ને વૃત્તિઓ ને આત્મા એ",
-"kind": "check",
-"conf": "unsure",
-"why": "અંતિન is nonsense; S unsure fit",
+"cur": "ચિત્ત ને વૃત્તિઓ ને એ",
+"alt": "ચિત્તને વૃત્તિઓના અંતિન",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 201)",
 "heard": "Sarvam: ચિત્ત ને વૃત્તિઓ ને આત્મા એ",
 "t": 2571440,
 "src": "asr"
@@ -2985,11 +2985,11 @@
 },
 {
 "id": "32a40f53",
-"cur": "બાપા પાવે છે",
-"alt": "બાપા સુવે છે",
-"kind": "check",
-"conf": "unsure",
-"why": "પાવે unclear; S જોવે; sleeping context",
+"cur": "બાપા આવે છે",
+"alt": "બાપા પાવે છે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 202)",
 "heard": "Sarvam: જોવે",
 "t": 3830319,
 "src": "asr"
@@ -3293,22 +3293,22 @@
 },
 {
 "id": "a03610d3",
-"cur": "વાસ્તવમાં પ્રપીપતા છે.",
-"alt": "વાસ્તવમાં પ્રપિતા છે.",
-"kind": "check",
+"cur": "વાસ્તવમાં પ્રપિતા છે.",
+"alt": "વાસ્તવમાં પ્રપીપતા છે.",
+"kind": "applied",
 "conf": "unsure",
-"why": "garbled; guess પ્રપિતા/પ્રપિતામહ, listen",
+"why": "my best guess: forefather (list no. 203)",
 "heard": "Sarvam: પ્રપિતતા",
 "t": 4164159,
 "src": "asr"
 },
 {
 "id": "297d5542",
-"cur": "પહેલાના વખતમાં હતાઓ. કારણ",
-"alt": "પહેલાના વખતમાં હતા. કારણ",
-"kind": "check",
+"cur": "પહેલાના વખતમાં. કારણ",
+"alt": "પહેલાના વખતમાં હતાઓ. કારણ",
+"kind": "applied",
 "conf": "unsure",
-"why": "હતાઓ garbled; S તો; listen",
+"why": "my best guess (list no. 204)",
 "heard": "Sarvam: તો",
 "t": 4185199,
 "src": "asr"
@@ -3590,11 +3590,11 @@
 },
 {
 "id": "b7083890",
-"cur": "એટલે એનું પરણ. કારણ",
-"alt": "એટલે એનું પરિણામ. કારણ",
-"kind": "check",
+"cur": "એટલે એનું પરિણામ. કારણ",
+"alt": "એટલે એનું પરણ. કારણ",
+"kind": "applied",
 "conf": "unsure",
-"why": "પરણ odd; S પરિણ (પરિણામ?)",
+"why": "my best guess: or પરણવાનું (list no. 205)",
 "heard": "Sarvam: પરિણ",
 "t": 4542400,
 "src": "asr"
@@ -4216,5 +4216,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-21-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

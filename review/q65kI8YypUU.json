@@ -312,11 +312,11 @@
 },
 {
 "id": "f762fa6a",
-"cur": "વિદેહમુક્ત ન, જીવન્મુક્ત",
-"alt": "વિદેહમુક્ત નો, જીવન્મુક્ત",
-"kind": "check",
-"conf": "unsure",
-"why": "lone ન odd; S નો (no / નહીં), listen",
+"cur": "વિદેહમુક્ત નહીં, જીવન્મુક્ત",
+"alt": "વિદેહમુક્ત ન, જીવન્મુક્ત",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 295)",
 "heard": "Sarvam: વિદેહ મુક્તનો જીવન મુક્ત",
 "t": 392080,
 "src": "asr"
@@ -708,11 +708,11 @@
 },
 {
 "id": "687552fc",
-"cur": "નથી. માટે બોલતા",
-"alt": "નથી. આ માટે બોલતા",
-"kind": "check",
-"conf": "unsure",
-"why": "S, Y heard હા before માટે; listen",
+"cur": "નથી. એ માટે બોલતા",
+"alt": "નથી. માટે બોલતા",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 296)",
 "heard": "Sarvam: હા માટી",
 "t": 903279,
 "src": "asr"
@@ -1951,11 +1951,11 @@
 },
 {
 "id": "055bcb86",
-"cur": "થઈ જાવ. શુદ્ધાત્માભરો.",
-"alt": "થઈ જાવ. શુદ્ધાત્મામાં રહો.",
-"kind": "check",
-"conf": "unsure",
-"why": "શુદ્ધાત્માભરો garbled; S શુદ્ધાત્મા સાંભળો; listen",
+"cur": "થઈ જાવ. શુદ્ધાત્મા સંભાળો.",
+"alt": "થઈ જાવ. શુદ્ધાત્માભરો.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 297)",
 "heard": "Sarvam: જાઓ શુદ્ધાત્મા સાંભળો",
 "t": 2242880,
 "src": "asr"
@@ -2160,11 +2160,11 @@
 },
 {
 "id": "afc6dde8",
-"cur": "જે કલ થઈ",
-"alt": "જે ક્લિક થઈ",
-"kind": "check",
-"conf": "unsure",
-"why": "કલ garbled; S કલ્ક; maybe English click",
+"cur": "જે ક્લિક થઈ",
+"alt": "જે કલ થઈ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: English \"click\" (list no. 298)",
 "heard": "Sarvam: કલ્ક",
 "t": 2419280,
 "src": "asr"
@@ -4326,5 +4326,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

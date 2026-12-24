@@ -553,17 +553,6 @@
 "src": "yt"
 },
 {
-"id": "12a89b9d",
-"cur": "વિશ્રાંતિ ન પામે",
-"alt": "વિશ્રાંતિ પામે",
-"kind": "check",
-"conf": "unsure",
-"why": "no ન in S, Y or book; meaning needs it",
-"heard": "Sarvam: ",
-"t": 1143360,
-"src": "asr"
-},
-{
 "id": "0ddd964f",
 "cur": "પુરુષ સંસારમાં તણાતો",
 "alt": "પુરુષ સંસાર માં તણાતો",
@@ -2344,17 +2333,6 @@
 "heard": null,
 "t": 4423199,
 "src": "yt"
-},
-{
-"id": "51221eae",
-"cur": "ક્ષીણ ન થઈ",
-"alt": "ક્ષીણ થઈ",
-"kind": "check",
-"conf": "unsure",
-"why": "no ન in S, Y or book; meaning needs it",
-"heard": "Sarvam: ",
-"t": 4426800,
-"src": "asr"
 },
 {
 "id": "30de402a",
@@ -4656,5 +4634,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }

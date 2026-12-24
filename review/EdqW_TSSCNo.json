@@ -15,11 +15,11 @@
 },
 {
 "id": "d6cf0374",
-"cur": "તમે વિનલ બની",
-"alt": "તમે બિનલ બની",
-"kind": "check",
+"cur": "તમે બિનલ બની",
+"alt": "તમે વિનલ બની",
+"kind": "applied",
 "conf": "unsure",
-"why": "name unclear: Sarvam heard Binal",
+"why": "my best guess: a name (list no. 13)",
 "heard": "Sarvam: બીનલ",
 "t": 101920,
 "src": "asr"
@@ -323,7 +323,7 @@
 },
 {
 "id": "1eac9a4c",
-"cur": "કરી લે કે.\n\n\nએટલે",
+"cur": "કરી લે કે.\n\nએટલે",
 "alt": "કરી લે.\n\n\nએટલે",
 "kind": "applied",
 "conf": "sure",
@@ -356,18 +356,18 @@
 },
 {
 "id": "9796d833",
-"cur": "એક એનર્સીન લઈ",
-"alt": "એક એનાસીન લઈ",
-"kind": "check",
-"conf": "unsure",
-"why": "tablet name garbled (Anacin?)",
+"cur": "એક એનાસીન લઈ",
+"alt": "એક એનર્સીન લઈ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: Anacin tablet (list no. 14)",
 "heard": "Sarvam: એનઆરસી",
 "t": 1143643,
 "src": "asr"
 },
 {
 "id": "b1ae1aa0",
-"cur": "થઈ જઈશ કે.\n\n\nતું",
+"cur": "થઈ જઈશ કે.\n\nતું",
 "alt": "થઈ જઈશ.\n\n\nતું",
 "kind": "applied",
 "conf": "sure",
@@ -411,11 +411,11 @@
 },
 {
 "id": "ab1dde7d",
-"cur": "નથી કેટલા લાગતું.",
-"alt": "નથી કેટલાક તો.",
-"kind": "check",
-"conf": "unsure",
-"why": "Doc garbled, listen",
+"cur": "બરાબર નથી લાગતું. આ",
+"alt": "બરાબર નથી કેટલા લાગતું. આ",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: this one doesn't look right, that one does (list no. 15)",
 "heard": "Sarvam: કેટલાક તો",
 "t": 1305585,
 "src": "asr"
@@ -499,11 +499,11 @@
 },
 {
 "id": "7db31107",
-"cur": "અમથું. છેવડે કાચે",
-"alt": "અમથું. છેવટે કાચે",
-"kind": "check",
+"cur": "અમથું છે. કાચે",
+"alt": "અમથું. છેવડે કાચે",
+"kind": "applied",
 "conf": "unsure",
-"why": "છેવડે unclear word, listen",
+"why": "my best guess (list no. 16)",
 "heard": "Sarvam: જોડે",
 "t": 1468307,
 "src": "asr"
@@ -521,11 +521,11 @@
 },
 {
 "id": "aa87c0f7",
-"cur": "નિર્વાસન, નિકખ એવો",
-"alt": "નિર્વાસન, નિક એવો",
-"kind": "check",
-"conf": "unsure",
-"why": "unknown term નિકખ, listen",
+"cur": "નિર્વાસનિક એવો",
+"alt": "નિર્વાસન, નિકખ એવો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits: one word: free of vasana (list no. 17)",
 "heard": "Sarvam: નિક",
 "t": 1516648,
 "src": "asr"
@@ -587,7 +587,7 @@
 },
 {
 "id": "de508104",
-"cur": "ઉત્પન્ન થયું કે.\n\n\nઆવું",
+"cur": "ઉત્પન્ન થયું કે.\n\nઆવું",
 "alt": "ઉત્પન્ન થયું.\n\n\nઆવું",
 "kind": "applied",
 "conf": "likely",
@@ -686,11 +686,11 @@
 },
 {
 "id": "1bccde11",
-"cur": "કે છે. નહીંતર કે",
-"alt": "કે અને એ તો કે",
-"kind": "check",
-"conf": "unsure",
-"why": "Sarvam heard different words, listen",
+"cur": "કે. અને એ તો કે",
+"alt": "કે છે. નહીંતર કે",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 18)",
 "heard": "Sarvam: અને એ તો",
 "t": 1902372,
 "src": "asr"
@@ -719,11 +719,11 @@
 },
 {
 "id": "21102bc1",
-"cur": "કે છે.\n\n\nજન્મની",
-"alt": "કે છે.\n\n જન્મને",
-"kind": "check",
-"conf": "unsure",
-"why": "જન્મને fits grammar; spans paragraph break",
+"cur": "કે છે.\n\nજન્મને",
+"alt": "કે છે.\n\nજન્મની",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 19)",
 "heard": "Sarvam: એને જન્મને",
 "t": 1926792,
 "src": "asr"
@@ -873,11 +873,11 @@
 },
 {
 "id": "2bd664f5",
-"cur": "બુદ્ધિ ક્યારે ઉત્પન્ન? દુર્વૃત્તિનો",
-"alt": "બુદ્ધિ ક્યારે ઉત્પન્ન થાય? દુર્વૃત્તિનો",
-"kind": "check",
-"conf": "unsure",
-"why": "verb missing; S heard ઉત્પન્ન ન થાય",
+"cur": "બુદ્ધિ ક્યારે ઉત્પન્ન થાય? દુર્વૃત્તિનો",
+"alt": "બુદ્ધિ ક્યારે ઉત્પન્ન? દુર્વૃત્તિનો",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 20)",
 "heard": "Sarvam: ઉત્પન્ન ન થાય",
 "t": 2447457,
 "src": "asr"
@@ -994,7 +994,7 @@
 },
 {
 "id": "a88021a8",
-"cur": "દાણો ઠીંગરાઈ ગયો.\n\n\nતો",
+"cur": "દાણો ઠીંગરાઈ ગયો.\n\nતો",
 "alt": "દાણો ઠેંગરાઈ ગયો.\n\n\nતો",
 "kind": "applied",
 "conf": "sure",
@@ -1214,7 +1214,7 @@
 },
 {
 "id": "2fa887a9",
-"cur": "જ જાય છે.\n\n\nસર્વભક્ષી",
+"cur": "જ જાય છે.\n\nસર્વભક્ષી",
 "alt": "જ જાય.\n\n\nસર્વભક્ષી",
 "kind": "applied",
 "conf": "likely",
@@ -1346,11 +1346,11 @@
 },
 {
 "id": "2eda96ea",
-"cur": "આમ ફરજ હોય.",
-"alt": "આમ ફરતું જ હોય.",
-"kind": "check",
-"conf": "unsure",
-"why": "ફરજ meaningless; S heard ફરો જ",
+"cur": "આમ ફરતું જ હોય.",
+"alt": "આમ ફરજ હોય.",
+"kind": "applied",
+"conf": "likely",
+"why": "the word that fits (list no. 21)",
 "heard": "Sarvam: ફરો જ",
 "t": 3370408,
 "src": "asr"
@@ -2094,11 +2094,11 @@
 },
 {
 "id": "ec28a1ec",
-"cur": "ભૂતડીઓ એમ. હં ભૂતડીઓ એમ કે ને",
-"alt": "હમ્મ",
-"kind": "check",
+"cur": "ભૂતડીઓ એમ કે ને,",
+"alt": "ભૂતડીઓ એમ. હં ભૂતડીઓ એમ કે ને,",
+"kind": "applied",
 "conf": "unsure",
-"why": "S hears only હમ્મ; audience remark?",
+"why": "my best guess: once is enough (list no. 22)",
 "heard": "Sarvam: ",
 "t": 5396351,
 "src": "asr"
@@ -2819,5 +2819,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-17-claude-bookcheck"
+"made": "2026-12-24-claude-wordlist"
 }
