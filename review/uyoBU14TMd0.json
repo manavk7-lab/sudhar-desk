@@ -4709,7 +4709,18 @@
 "heard": null,
 "t": 2277760,
 "src": "book"
+},
+{
+"id": "0c43c2ef",
+"cur": "અને વસ્તુઓ ખરીદી લાઈએ છીએ, જે સરવાળે",
+"alt": "અને વસ્તુઓ ખરીદી લાઈએ છે, જે સરવાળે",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 357440,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

@@ -5688,7 +5688,18 @@
 "heard": null,
 "t": 680160,
 "src": "book"
+},
+{
+"id": "4e493f31",
+"cur": "માટે. આપણે ગુરુ કહીએ છીએ ને એ. એટલે બાકીના",
+"alt": "માટે. આપણે ગુરુ કહીએ છે ને એ. એટલે બાકીના",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 5627840,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

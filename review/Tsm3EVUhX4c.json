@@ -6546,7 +6546,29 @@
 "heard": "",
 "t": 406479,
 "src": "asr"
+},
+{
+"id": "4066be5b",
+"cur": "છેવટે કેમ બે હાથ જોડીએ છીએ?\n",
+"alt": "છેવટે કેમ બે હાથ જોડીએ છે?\n",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 3028720,
+"src": "asr"
+},
+{
+"id": "c86c1f49",
+"cur": "છીએ ને સ્વાદ કરીએ છીએ ને આમ તેમ.",
+"alt": "છીએ ને સ્વાદ કરીએ છે ને આમ તેમ.",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 5433520,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

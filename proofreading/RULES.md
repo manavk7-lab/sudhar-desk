@@ -207,6 +207,7 @@ space, and that false "…" / "." is removed. Paragraph breaks stay only between
 ## 14. From Manav's own pass over યોગ વશિષ્ઠ - 1 (0:00–26:43 so far, read 24 Dec)
 - **યોગવશિષ્ઠ is one word** (he joined it every time, with endings too: યોગવશિષ્ઠની).
 - After a verb in -ઈએ / -ઈશું with આપણે the helper is **છીએ**, not છે: દોડધામ કર્યા જ કરીએ **છીએ**, કર્યા જ કરતા જણાઈએ **છીએ**.
+  Manav agreed (24 Dec) to change it everywhere: the other 18 places are done. Not after જોઈએ (જોઈએ છે = is needed) and not after a noun (ભાઈએ).
 - What he still heard after our pass: a missing **એ** (માટે થઈને **એ** પ્રશ્ન કરે છે, કારણ કે **એ** અજંપામાં છે), a missing verb at the end
   (પ્રાપ્ત. → પ્રાપ્ત **થાય.**, થઈ જાય. → થઈ જાય **છે.**, ચાલે. → **ય** ચાલે **છે.**), આને for અને (**આને** શ્રવણ કરજો), લઉં for લેવું
   (આ **લઉં** તો આ ના લેવાય), ખુલે for ખોલે, and full stops moved to the clause he really ends.

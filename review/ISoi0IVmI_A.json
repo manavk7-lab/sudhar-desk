@@ -6425,7 +6425,29 @@
 "heard": null,
 "t": 2498240,
 "src": "book"
+},
+{
+"id": "6f95bc78",
+"cur": "આપણે સત્તાની જે વાત કરીએ છીએ ને તે, જેવો તમે",
+"alt": "આપણે સત્તાની જે વાત કરીએ છે ને તે, જેવો તમે",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 2159760,
+"src": "asr"
+},
+{
+"id": "f67da73b",
+"cur": "એમ કહીએ છીએ ને આપણે, ચૈતન્ય ચિત્ત. તે",
+"alt": "એમ કહીએ છે ને આપણે, ચૈતન્ય ચિત્ત. તે",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 5019840,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

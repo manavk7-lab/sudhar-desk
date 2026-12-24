@@ -3510,7 +3510,29 @@
 "heard": "",
 "t": 55840,
 "src": "asr"
+},
+{
+"id": "88f36298",
+"cur": "આપીને આપણે સુર પેદા કરીએ છીએ, અને દુઃખો",
+"alt": "આપીને આપણે સુર પેદા કરીએ છે, અને દુઃખો",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 871920,
+"src": "asr"
+},
+{
+"id": "9346b838",
+"cur": "પછી પાછા વેદીએ છીએ. પણ દુઃખ",
+"alt": "પછી પાછા વેદીએ છે. પણ દુઃખ",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 876480,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

@@ -8350,7 +8350,18 @@
 "heard": null,
 "t": 654000,
 "src": "book"
+},
+{
+"id": "05a286c4",
+"cur": "પ્રત્યક્ષ છે. બોલીએ છીએ ને પ્રત્યક્ષ દાદા ભગવાનની",
+"alt": "પ્રત્યક્ષ છે. બોલીએ છે ને પ્રત્યક્ષ દાદા ભગવાનની",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 2907520,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

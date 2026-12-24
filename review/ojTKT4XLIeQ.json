@@ -1610,11 +1610,11 @@
 },
 {
 "id": "317c0e52",
-"cur": "રહેનાર છે. એટલે",
-"alt": "રહેનાર એટલે",
+"cur": "રહેનાર છે. એટલે કે કર્મે કરી કર્તા",
+"alt": "રહેનાર એટલે કે કર્મ કરે તે કર્તા",
 "kind": "applied",
 "conf": "likely",
-"why": "dropped છે, sentence broken without it",
+"why": "dropped છે, sentence broken without it; sir's book, sounds alike: કર્મે કરી કર્તા થાય છે (the doer comes from karma)",
 "heard": null,
 "t": 2034000,
 "src": "yt"
@@ -3139,11 +3139,11 @@
 },
 {
 "id": "d37d058b",
-"cur": "છે. બહાર ડાઘો પડ્યો છે.\n\nએવું",
-"alt": "છે. બહાર ડાઘો પડ્યો. એવું",
+"cur": "છે. બહાર ડાઘો પડ્યો છે.\n\nએવું ચૈતન્યનું જે ઉપાધિકૃત",
+"alt": "છે. બહાર ડાઘો પડ્યો. એવું ચિત્તનું જે ઉપાધિકૃત",
 "kind": "applied",
 "conf": "sure",
-"why": "S ડાઘો, ડાઘા used just after; S heard closing છે",
+"why": "S ડાઘો, ડાઘા used just after; S heard closing છે; sir's book, sounds alike: ચૈતન્યનું જે ઉપાધિકૃત ચલન છે, that is called મન",
 "heard": "Sarvam: ડાઘો",
 "t": 3873839,
 "src": "asr"
@@ -6293,7 +6293,18 @@
 "heard": null,
 "t": 2690319,
 "src": "book"
+},
+{
+"id": "fa8a6a4e",
+"cur": "ગયા? એટલે આ ઇન્ટરિમ વ્યવસ્થા છે તમને",
+"alt": "ગયા? એટલે આ ઇન્ટરમ વ્યવસ્થા છે તમને",
+"kind": "applied",
+"conf": "likely",
+"why": "English \"interim\"",
+"heard": "",
+"t": 5888800,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-bookcheck"
+"made": "2026-12-24-claude-fit"
 }

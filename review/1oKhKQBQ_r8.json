@@ -2611,11 +2611,11 @@
 },
 {
 "id": "57c87abb",
-"cur": "કહીએ છે વંદું કૃપાળુ",
-"alt": "કહીએ છે બંધુ કૃપાળુ",
+"cur": "માટે કહીએ છીએ વંદું કૃપાળુ",
+"alt": "માટે કહીએ છે બંધુ કૃપાળુ",
 "kind": "applied",
 "conf": "sure",
-"why": "બંધુ misheard; વંદું કૃપાળુ જ્ઞાનીને",
+"why": "બંધુ misheard; વંદું કૃપાળુ જ્ઞાનીને; આપણે … -ઈએ takes છીએ, as you wrote in part 1",
 "heard": "Sarvam: છીએ વંદુ",
 "t": 4582880,
 "src": "asr"
@@ -3369,5 +3369,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-23-claude-bookcheck"
+"made": "2026-12-24-claude-fit"
 }

@@ -862,11 +862,11 @@
 },
 {
 "id": "608beba8",
-"cur": "તદ, તદ કોને",
-"alt": "તદ, તદત કોને",
+"cur": "તદ, તદ કોને કહીએ છીએ?",
+"alt": "તદ, તદત કોને કહીએ છે?",
 "kind": "applied",
 "conf": "likely",
-"why": "misheard, he explains તદ",
+"why": "misheard, he explains તદ; આપણે … -ઈએ takes છીએ, as you wrote in part 1",
 "heard": null,
 "t": 1522880,
 "src": "yt"
@@ -4634,5 +4634,5 @@
 "src": "book"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

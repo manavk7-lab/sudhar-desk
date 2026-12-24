@@ -6227,7 +6227,18 @@
 "heard": "",
 "t": 4021359,
 "src": "asr"
+},
+{
+"id": "96d0300b",
+"cur": "પારાવાર મુસીબતો મોલી લઈએ છીએ. આ પણ",
+"alt": "પારાવાર મુસીબતો મોલી લઈએ છે. આ પણ",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 1685200,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

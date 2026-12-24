@@ -4393,11 +4393,11 @@
 },
 {
 "id": "74e4fdca",
-"cur": "થોડી લેવાનો હોતો હશે? આ",
-"alt": "થોડી લેવા વાનો હોતો છે? આ",
+"cur": "થોડી લેવાનો હોતો હશે? આ કેવું કરીએ છીએ?",
+"alt": "થોડી લેવા વાનો હોતો છે? આ કેવું કરીએ છે?",
 "kind": "applied",
 "conf": "sure",
-"why": "લેવા વાનો garbled; S લેવાનો + idiom થોડી…હોતો હશે; S",
+"why": "લેવા વાનો garbled; S લેવાનો + idiom થોડી…હોતો હશે; S; આપણે … -ઈએ takes છીએ, as you wrote in part 1",
 "heard": "Sarvam: લેવાનો",
 "t": 5376239,
 "src": "asr"
@@ -5435,7 +5435,18 @@
 "heard": null,
 "t": 1083520,
 "src": "book"
+},
+{
+"id": "3868ac62",
+"cur": "અમે તો સેટરડે જઈએ જ છીએ, કે ત્યાં",
+"alt": "અમે તો સેટરડે જઈએ જ છે, કે ત્યાં",
+"kind": "applied",
+"conf": "likely",
+"why": "આપણે … -ઈએ takes છીએ, as you wrote in part 1",
+"heard": "",
+"t": 1496559,
+"src": "asr"
 }
 ],
-"made": "2026-12-24-claude-wordlist"
+"made": "2026-12-24-claude-fit"
 }

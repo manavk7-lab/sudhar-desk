@@ -224,11 +224,11 @@
 },
 {
 "id": "49075131",
-"cur": "જ જીવન્મુક્તોની સમાધિ.",
-"alt": "જ જીવન મુક્તોની સમાધિ.",
+"cur": "એ જ જીવન્મુક્તોની સમાધિ છે.",
+"alt": "એ જ જીવન મુક્તોની સમાધિ.",
 "kind": "applied",
 "conf": "likely",
-"why": "Sanskrit term spelling, જીવન્મુક્ત",
+"why": "Sanskrit term spelling, જીવન્મુક્ત; છે was dropped; book: એજ જીવન્મુક્તોની સમાધિ છે",
 "heard": null,
 "t": 351600,
 "src": "yt"
@@ -6458,7 +6458,18 @@
 "heard": null,
 "t": 851920,
 "src": "book"
+},
+{
+"id": "a6974d77",
+"cur": "વિનાના સર્વ લોકોને પોતારૂપ નહીં એવા દેહમાં",
+"alt": "વિનાના સર્વ લોકોને પોતાના રૂપ નહીં એવા દેહમાં",
+"kind": "applied",
+"conf": "likely",
+"why": "sir's book, sounds alike: પોતારૂપ નહીં એવા દેહમાં (the body that is not oneself)",
+"heard": "",
+"t": 5155199,
+"src": "book"
 }
 ],
-"made": "2026-12-24-claude-bookcheck"
+"made": "2026-12-24-claude-fit"
 }
