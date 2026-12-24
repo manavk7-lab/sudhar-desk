@@ -48,4 +48,16 @@ return 'started '+KEY+' '+R.err;
 };
 window.__st=()=>JSON.stringify([window,...(window.__kids||[])].map(w=>{try{const r=w.__R;const v=w.document.querySelector('video');return r?[r.key,'t',r.t,'parts',r.part,'done',r.done,'err',r.err,'failed',r.failed.length,r.ctxState,'g',!!(v&&v.__g)]:'idle'}catch(e){return String(e)}}));
 window.__hascap=async id=>{const h=await fetch('/watch?v='+id).then(r=>r.text());const m=h.match(/"captionTracks":(\[.*?\])/);return m?JSON.parse(m[1]).map(x=>x.languageCode+'/'+(x.kind||'manual')):'none yet'};
+// captions of the video open in window w (same as captions.js, for any tab driven from the main one)
+window.__capIn=async(w,KEY)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));const d=w.document,mp=d.querySelector('#movie_player');
+const pr=(mp&&mp.getPlayerResponse&&mp.getPlayerResponse())||w.ytInitialPlayerResponse;const vid=pr&&pr.videoDetails&&pr.videoDetails.videoId;
+const fromPerf=()=>w.performance.getEntriesByType('resource').map(e=>e.name).filter(n=>n.includes('/api/timedtext')&&n.includes('v='+vid)).pop();
+let url=fromPerf();if(!url){const b=d.querySelector('.ytp-subtitles-button');if(b&&b.getAttribute('aria-pressed')!=='true'){b.click();await sleep(4000);url=fromPerf();b.click()}}
+if(!url){const T=(((pr||{}).captions||{}).playerCaptionsTracklistRenderer||{}).captionTracks||[];const t=T.find(x=>x.languageCode==='gu'&&x.kind==='asr')||T.find(x=>x.languageCode==='gu')||T[0];url=t&&t.baseUrl}
+if(!url)return 'no caption track';const u=new URL(url,location.href);u.searchParams.set('fmt','json3');u.searchParams.delete('tlang');const j=await fetch(u.toString()).then(r=>r.json());
+const L=['# Sudhar Desk sync — YouTube auto-caption word times for '+vid+' (ms<TAB>word)'];
+for(const ev of (j.events||[])){if(!ev.segs)continue;for(const s of ev.segs){const x0=(s.utf8||'').trim();if(!x0)continue;const ms=(ev.tStartMs||0)+(s.tOffsetMs||0);for(const x of x0.split(/\s+/))L.push(ms+'\t'+x)}}
+const text=L.join('\n')+'\n',P=[];for(let i=0;i<text.length;i+=90000)P.push(text.slice(i,i+90000));
+for(let i=0;i<P.length;i++)if(!await window.__sdput(KEY,i,P[i]))return 'put failed at part '+i;await window.__sdput(KEY,'n',String(P.length));
+return JSON.stringify({video:vid,words:L.length-1,parts:P.length,first:L[1],last:L[L.length-1]})};
 'defined'
