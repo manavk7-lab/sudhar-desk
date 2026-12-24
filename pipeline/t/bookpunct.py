@@ -114,6 +114,7 @@ for r in runs:
             if not QW.search(t[sst+1:D[a][4]]): continue
         new={',':', ', '.':'. ', '?':'? ', '!':'! ', ';':'; ', ':':': ', '–':' – '}[bm]
         if para: new=bm+'\n\n'
+        if '(' in gap or ')' in gap: new=(')' if ')' in gap else '')+new+('(' if '(' in gap else '')   # keep the Doc's brackets (C0111 lost one, 24 Dec)
         changes.append((D[a][4],D[b][3],new,f'book: {bm or "no mark"} (Doc: {dm or "no mark"})'))
     # visarga: the book writes ઃ inside a word the Doc writes without it (અંતઃમાં)
     for i in r:
