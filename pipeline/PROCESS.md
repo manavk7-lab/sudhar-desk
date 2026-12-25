@@ -755,10 +755,16 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 
 ### પ્રણવ યોગ સિદ્ધ ગીતા (talks 3–7, recorded 25 Nov 2026)
 
+A talk with no book text goes like this after the judges (25 Dec): `judged.sh NN VID`; a judge's open question is heard again with
+`python3 t/rehear.py KEY A B` (short clips to Sarvam, OFF=start for a part recording) and settled with `t/settle.py`; then one agent (two for a talk over
+an hour and a half) reads the whole text with `pipeline/reading_pass.md`, rows to `bcNN/bookcheck_out_a.json` / `_b.json`; `t/applybookcheck.py`,
+`t/mergeitems.py`, `t/foldstale.py bcNN`; Doc write from files; `t/finishtalk.py NN "how" DOCJSON` (set SD_REPO first: without it the video times are
+missing); commit and push.
+
 | Talk | Video | What | Status |
 |---|---|---|---|
 | પ્રણવ યોગ સિદ્ધ ગીતા - 3 | aaOIGTWvISc | Rode 00616 (old name 20260814 015224), 0 h 54 m | captions first, 25 Dec, 159 ✎, 5,075 words; 25 Dec: Sarvam pass (silent recording), judges (72 fix, 39 maybe) and one reading of the whole text (46 rows); no book text, one Doc write from files, read back equal, 272 ✎, 5,134 words |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 4 | oegsfNuOxgA | Rode 00618 + 00619 (old name 20261125 112335), 1 h 52 m | captions first, 25 Dec, 503 ✎, 11,042 words; 25 Dec: Sarvam pass (3 silent parts), judges (98 fix, 96 maybe) and a reading of the whole text (129 rows); no book text, one Doc write from files, read back equal, 658 ✎, 11,144 words |
-| પ્રણવ યોગ સિદ્ધ ગીતા - 5 | aMh_l17Ve64 | Rode 00729 + 00730 (old name 20260814 060145), 1 h 37 m | captions first, 25 Dec, 450 ✎, 9,842 words; Sarvam pass to follow |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 5 | aMh_l17Ve64 | Rode 00729 + 00730 (old name 20260814 060145), 1 h 37 m | captions first, 25 Dec, 450 ✎, 9,842 words; 25 Dec: Sarvam pass (2 silent parts), judges (65 fix, 79 maybe) and a reading of the whole text (113 rows); no book text, one Doc write from files, read back equal, 574 ✎, 9,911 words |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 6 | tZcRRLk_YBQ | Rode 00623 (old name 20260814 080831), 0 h 52 m | captions first, 25 Dec, 164 ✎, 4,673 words; 25 Dec: Sarvam pass (silent recording), judges (35 fix, 36 maybe) and one reading of the whole text (27 rows); no book text, one Doc write from files, read back equal, 238 ✎, 4,772 words |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 7 | RY0A2eRfam4 | Rode 00625 (old name 20260814 090338), 0 h 53 m; the text leaves out one stretch on purpose, do not add it back without asking Manav | captions first, 25 Dec, 222 ✎, 5,334 words; 25 Dec: Sarvam pass (silent recording), judges (33 fix, 42 maybe) and one reading of the whole text (60 rows); no book text, one Doc write from files, read back equal, 315 ✎, 5,374 words |
