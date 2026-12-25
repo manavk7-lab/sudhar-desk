@@ -384,7 +384,7 @@ let devName=sget('desk-devname')||guessName;
 let autoRew=+(sget('desk-autorew')||0);
 
 /* ================= library ================= */
-const APP_VERSION='2026-12-24c';
+const APP_VERSION='2026-12-25a';
 /* ===== BUILT-IN LIBRARY =====
    Pre-loaded video+doc pairs baked into the app itself.
    Format: {yt:'11charVideoId', doc:'GoogleDocId', title:'…'}
@@ -582,7 +582,7 @@ const BUILTIN_PAIRS=[
   {yt:'7JeJcqJB9Qk',doc:'1kZ9Oe3JnvYMCONq9f_WDsPtI1PNHoC0YaM15OsCbkgo',title:'યોગ વશિષ્ઠ - 3'},
   {yt:'uyoBU14TMd0',doc:'1Jdbc-Z5vN_v6o1mYlZrIw1zzKAmbI4Teio9TXN1WYVw',title:'યોગ વશિષ્ઠ - 4'},
   {yt:'ISoi0IVmI_A',doc:'1CY-f85VKseXzKsWXh_CE0CuZZZ0N4R3mr4Y4VgIPrWM',title:'યોગ વશિષ્ઠ - 5'},
-  {yt:'LSMq5NIKfGI',doc:'1ZzLgjOF3GQ5-dFtSIqb2L1rwXLyRVwH1OOnC_1LbFsQ',title:'યોગ વશિષ્ઠ - 6'},
+  {yt:'LSMq5NIKfGI',doc:'1ZzLgjOF3GQ5-dFtSIqb2L1rwXLyRVwH1OOnC_1LbFsQ',title:'યોગ વશિષ્ઠ - 6',video:'YAvzGRyyl7w'},
   {yt:'Tsm3EVUhX4c',doc:'15SsECKeJOQxsbjx_FDs4gSuur4hhgwAGfn34Cn1K4zo',title:'યોગ વશિષ્ઠ - 7'},
   {yt:'u7s2O87H560',doc:'1FtTV-e9GPecmFxejVUQ-epgduUN1sv-W4MsylD3GAW0',title:'યોગ વશિષ્ઠ - 8'},
   {yt:'twIFO3ZPoN0',doc:'1nHFq0njOc9T4JL_k7a5htQ_NY2GExOAWjx6BDxcPleU',title:'યોગ વશિષ્ઠ - 9'},
@@ -602,6 +602,7 @@ const BUILTIN_PAIRS=[
   {yt:'35gi8FTP_oU',doc:'1UqfuQuDMQW3Y0ByWm1qIVwbFNoZYdPtRxbjVcXdBmYU',title:'યોગ વશિષ્ઠ - 23'},
   {yt:'wc0e69MA0lA',doc:'1p_y2qsZyJq-VByVNv6f6-9rM_Zeg_sITOU6HBxhaw7I',title:'યોગ વશિષ્ઠ - 24'},
   {yt:'U6uFxi2uo1k',doc:'1HUKGWlTygi7EnRYGG5x_SGqod7XJt9LxTQuWVRCWE4U',title:'યોગ વશિષ્ઠ - 25'},
+  {yt:'I2OCn03h4Q4',doc:'1Xqmk_1_xhx1G7dnTxfCTpPfLaBRwOfPrwOOlID32VDY',title:'યોગ વશિષ્ઠ - 26'},
   {yt:'NSfwUwcWB3g',doc:'1zhuo4oJgG1qSzfgf7Imhq7EXaaZpRiPACDJb0MKz9pY',title:'યોગ વશિષ્ઠ - 27'},
   {yt:'Oar9nH1RjsU',doc:'1BAoKMBRRQ0Rw-fhP1aUJPd0QVwDVaWhe7yRF5KKPkr4',title:'યોગ વશિષ્ઠ - 28'},
   {yt:'0VoZLV6RT28',doc:'1sxD2-xrBfXArJVgf3LsKu4Ta55hdcJizXdQbuDhEBj0',title:'યોગ વશિષ્ઠ - 29'},
@@ -629,6 +630,9 @@ BUILTIN_PAIRS.forEach((b,i)=>{if(!lib[b.yt])lib[b.yt]={yt:b.yt,doc:b.doc,title:b
 /* a built-in video always shows its built-in title (Manav 4 Dec: the ઉપનિષદ number must show on every Upanishad video) */
 const BUILTIN_TITLE=Object.fromEntries(BUILTIN_PAIRS.map(b=>[b.yt,b.title]));
 const titleOf=p=>BUILTIN_TITLE[p.yt]||p.title;
+/* a talk uploaded again with better sound (same length, same times): the new video plays, everything else (✎, place, times) stays under the first ID */
+const BUILTIN_VIDEO=Object.fromEntries(BUILTIN_PAIRS.filter(b=>b.video).map(b=>[b.yt,b.video]));
+const videoOf=p=>BUILTIN_VIDEO[p.yt]||p.yt;
 const saveLib=()=>sset('desk-lib',JSON.stringify(lib));
 saveLib();
 let pairs=[];
@@ -867,7 +871,7 @@ async function applyRemote(p){
 function seekPaused(t){
   if(!player||!player.getPlayerState){pendingSeek=t;return}
   if(ytStarted())player.seekTo(t,true);              /* paused video stays paused */
-  else{try{player.cueVideoById({videoId:cur.yt,startSeconds:Math.floor(t)})}catch(e){}}
+  else{try{player.cueVideoById({videoId:videoOf(cur),startSeconds:Math.floor(t)})}catch(e){}}
   updateSeekUi(t);
 }
 let pendingSeek=null;
@@ -889,7 +893,7 @@ async function openDesk(p){
     if(player){player.destroy();player=null}
     if(!$('player')){const d=document.createElement('div');d.id='player';$('videoBox').prepend(d)}
     player=new YT.Player('player',{
-      videoId:p.yt,
+      videoId:videoOf(p),
       playerVars:{playsinline:1,rel:0,controls:0,fs:0,disablekb:1,iv_load_policy:3,vq:'hd1080',start:Math.floor(start)},
       events:{
         onReady:e=>{

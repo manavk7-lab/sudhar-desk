@@ -4,7 +4,7 @@ item: {id,a,b,pos,end,old,read:{S:..,G:..,Y:..},t,ctx,kind}"""
 import re,sys,json,difflib,collections
 sys.path.insert(0,__import__('os').path.dirname(__file__))
 from fuse import TOKR,FILL,key,load_engine
-INFO={'Y'}
+INFO={'Y','O'}   # O = the older Sarvam hearing, when a talk is heard again from a better sound (25 Dec)
 def bmap(D,E):
     """boundary map doc index->engine index, plus list of nonequal blocks"""
     sm=difflib.SequenceMatcher(None,[key(x) for x in D],[key(x) for x in E],autojunk=False)
