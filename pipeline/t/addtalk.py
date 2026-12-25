@@ -12,8 +12,11 @@ a=re.search(r"APP_VERSION='([^']+)'",s).group(1); b=f'{day}'+(chr(ord(a[-1])+1) 
 p=open(R+'/pipeline/PROCESS.md').read(); row=f"| {C['desk']} | {v} | {C['row']} | captions first, {dd}, {len(it)} ✎, {w:,} words; Sarvam pass to follow |\n"
 H="### પ્રણવ યોગ સિદ્ધ ગીતા (talks 3–7, recorded 25 Nov 2026)\n\n| Talk | Video | What | Status |\n|---|---|---|---|\n"
 if 'પ્રણવ' in C['desk']:
-    if H not in p: p=p.rstrip('\n')+'\n\n'+H
-    p=p.rstrip('\n')+'\n'+row
+    # rows of this series stand in the order of their numbers
+    rows=re.findall(r'\| પ્રણવ યોગ સિદ્ધ ગીતા - (\d+) \|[^\n]*\n',p); num=int(re.search(r'- (\d+)$',C['desk']).group(1)); nxt=[x for x in map(int,rows) if x>num]
+    if nxt: q=re.search(r'\| પ્રણવ યોગ સિદ્ધ ગીતા - %d \|'%min(nxt),p).start(); p=p[:q]+row+p[q:]
+    elif rows: p=p.rstrip('\n')+'\n'+row
+    else: p=p.rstrip('\n')+'\n\n'+H+row
 else:
     q=re.findall(r"\| [^\n|]*\| %s \|[^\n]*\n"%re.escape(C['after']),p); assert len(q)==1; p=p.replace(q[0],q[0]+row)
 open(R+'/pipeline/PROCESS.md','w').write(p)

@@ -753,7 +753,7 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 | યોગ વશિષ્ઠ - 37 | QEBXR-O6_DU | camera file C0110, 1 h 31 m; book paras ~1384–1451 | captions first, 24 Dec, 422 ✎, 9,424 words; 24 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (60 fix, 30 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 162 rows + 8 listen-only, + book punctuation) in one Doc write from files, checked equal, 587 ✎; 24 Dec (Manav: your suggestion is mostly correct, change it): 2 more (the book's word where it fits), 588 ✎ |
 | યોગ વશિષ્ઠ - 38 | dCApnQ8tWLU | camera file C0111, 1 h 56 m; book paras ~1451–1525 | captions first, 24 Dec, 418 ✎, 11,692 words; 24 Dec: Sarvam pass (4 silent pieces, desktop Chrome), judges (40 fix, 33 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 288 rows + 10 listen-only, + book punctuation) in one Doc write from files, checked equal, 663 ✎; 24 Dec (Manav: your suggestion is mostly correct, change it): 4 more (the book's word where it fits), 664 ✎ |
 
-### પ્રણવ યોગ સિદ્ધ ગીતા (talks 3–7, recorded 25 Nov 2026)
+### પ્રણવ યોગ સિદ્ધ ગીતા (talks 1–2 older; 3–7 recorded 25 Nov 2026)
 
 A talk with no book text goes like this after the judges (25 Dec): `judged.sh NN VID`; a judge's open question is heard again with
 `python3 t/rehear.py KEY A B` (short clips to Sarvam, OFF=start for a part recording) and settled with `t/settle.py`; then one agent (two for a talk over
@@ -766,8 +766,14 @@ reads, have those pages typed exactly from the page images, `yvNN_gu.txt` in the
 per talk with `pipeline/book_on_posted_talk.md`, `t/applybookcheck.py`, `t/mergeitems.py`, `t/foldstale.py`, `t/foldpartial.py bcNN VID`, Doc write,
 `t/finishbook.py`. The book of this series: scan pages 17–43 = talk 1, 43–56 = 2, 51–57 = 3, 57–63 = 4, 63–72 = 5, 72–80 = 6, 79–90 = 7.
 
+A talk that has nothing yet and whose book text is ready needs only one pass (talks 1 and 2): record, Sarvam with times, `sarbase.sh NN CAPS.tsv KEY:START …`
+(base text = Sarvam's words with their times, `t/ydiff.py` lists every caption difference under its paragraph), agents with `pipeline/sg_task.md`, `assemble.py`
+(SD_ACCEPT for paragraphs over the limit after looking at them), `splitlong.py`, verses on their own lines, new Doc, `t/addtalk.py NN`.
+
 | Talk | Video | What | Status |
 |---|---|---|---|
+| પ્રણવ યોગ સિદ્ધ ગીતા - 1 | 40XRZztSBF0 | older recording, on YouTube since 7 May 2026, 2 h 18 m; book scan pages 17–43 | 25 Dec, 617 ✎, 12,897 words: base = Sarvam (silent recording in 4 parts), every place where YouTube's captions differ decided and every read passage checked against the book in one pass (5 agents, SG_TASK), verses laid out; Doc read back equal |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 2 | yChzWxdnJCM | older recording, on YouTube since 30 April 2026, 1 h 59 m; book scan pages 43–56 | 25 Dec, 584 ✎, 12,155 words: base = Sarvam (silent recording in 4 parts), every place where YouTube's captions differ decided and every read passage checked against the book in one pass (4 agents, SG_TASK), verses laid out; Doc read back equal |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 3 | aaOIGTWvISc | Rode 00616 (old name 20260814 015224), 0 h 54 m | captions first, 25 Dec, 159 ✎, 5,075 words; 25 Dec: Sarvam pass (silent recording), judges (72 fix, 39 maybe) and one reading of the whole text (46 rows); no book text, one Doc write from files, read back equal, 272 ✎, 5,134 words; then 25 Dec: the printed book turned up (Manav's scan, pages 51–57): book check, 98 rows, Doc written from files and read back equal, 316 ✎, 5,010 words |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 4 | oegsfNuOxgA | Rode 00618 + 00619 (old name 20261125 112335), 1 h 52 m | captions first, 25 Dec, 503 ✎, 11,042 words; 25 Dec: Sarvam pass (3 silent parts), judges (98 fix, 96 maybe) and a reading of the whole text (129 rows); no book text, one Doc write from files, read back equal, 658 ✎, 11,144 words; then 25 Dec: the printed book turned up (Manav's scan, pages 57–63): book check, 136 rows, Doc written from files and read back equal, 729 ✎, 10,981 words |
 | પ્રણવ યોગ સિદ્ધ ગીતા - 5 | aMh_l17Ve64 | Rode 00729 + 00730 (old name 20260814 060145), 1 h 37 m | captions first, 25 Dec, 450 ✎, 9,842 words; 25 Dec: Sarvam pass (2 silent parts), judges (65 fix, 79 maybe) and a reading of the whole text (113 rows); no book text, one Doc write from files, read back equal, 574 ✎, 9,911 words; then 25 Dec: the printed book turned up (Manav's scan, pages 63–72): book check, 130 rows, Doc written from files and read back equal, 621 ✎, 9,781 words |
