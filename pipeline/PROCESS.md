@@ -751,3 +751,13 @@ of them only Sarvam heard (20 undone) — the captions-only route misses those (
 | યોગ વશિષ્ઠ - 36 | FGsMj2TUTlk | camera file C0108, 0 h 42 m; book paras ~1352–1384 | captions first, 23 Dec, 169 ✎, 4,202 words; 23 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (25 fix, 9 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 133 rows + 15 listen-only, + book punctuation) in one Doc write from files, checked equal, 277 ✎ |
 | યોગ વશિષ્ઠ - 37 | QEBXR-O6_DU | camera file C0110, 1 h 31 m; book paras ~1384–1451 | captions first, 24 Dec, 422 ✎, 9,424 words; 24 Dec: Sarvam pass (2 silent halves, desktop Chrome), judges (60 fix, 30 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 162 rows + 8 listen-only, + book punctuation) in one Doc write from files, checked equal, 587 ✎; 24 Dec (Manav: your suggestion is mostly correct, change it): 2 more (the book's word where it fits), 588 ✎ |
 | યોગ વશિષ્ઠ - 38 | dCApnQ8tWLU | camera file C0111, 1 h 56 m; book paras ~1451–1525 | captions first, 24 Dec, 418 ✎, 11,692 words; 24 Dec: Sarvam pass (4 silent pieces, desktop Chrome), judges (40 fix, 33 maybe, 0 ask left for Manav) and the speaker's book (BOOKCHECK agent 288 rows + 10 listen-only, + book punctuation) in one Doc write from files, checked equal, 663 ✎; 24 Dec (Manav: your suggestion is mostly correct, change it): 4 more (the book's word where it fits), 664 ✎ |
+
+### પ્રણવ યોગ સિદ્ધ ગીતા (talks 3–7, recorded 25 Nov 2026)
+
+| Talk | Video | What | Status |
+|---|---|---|---|
+| પ્રણવ યોગ સિદ્ધ ગીતા - 3 | aaOIGTWvISc | Rode 00616 (old name 20260814 015224), 0 h 54 m | captions first, 25 Dec, 159 ✎, 5,075 words; Sarvam pass to follow |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 4 | oegsfNuOxgA | Rode 00618 + 00619 (old name 20261125 112335), 1 h 52 m | captions first, 25 Dec, 503 ✎, 11,042 words; Sarvam pass to follow |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 5 | aMh_l17Ve64 | Rode 00729 + 00730 (old name 20260814 060145), 1 h 37 m | captions first, 25 Dec, 450 ✎, 9,842 words; Sarvam pass to follow |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 6 | tZcRRLk_YBQ | Rode 00623 (old name 20260814 080831), 0 h 52 m | captions first, 25 Dec, 164 ✎, 4,673 words; Sarvam pass to follow |
+| પ્રણવ યોગ સિદ્ધ ગીતા - 7 | RY0A2eRfam4 | Rode 00625 (old name 20260814 090338), 0 h 53 m; the text leaves out one stretch on purpose, do not add it back without asking Manav | captions first, 25 Dec, 222 ✎, 5,334 words; Sarvam pass to follow |

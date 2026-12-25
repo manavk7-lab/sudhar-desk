@@ -2,7 +2,7 @@
 Cuts WAV (16 kHz mono) into ~10-minute pieces at silences, exactly as stream2.py names them (audio/mKEY/KEY_pNN.wav/.ogg/.sar.txt,
 KEY_cuts.json, collect.log with ALLDONE), and runs Sarvam (with times) on every piece. Safe to run again: done pieces are kept."""
 import os,sys,re,json,subprocess,time,concurrent.futures as cf
-K,W=sys.argv[1:3]; B=f'audio/m{K}'; os.makedirs(B,exist_ok=True); TG=600
+K,W=sys.argv[1:3]; B=f'audio/m{K}'; os.makedirs(B,exist_ok=True); TG=int(sys.argv[3]) if len(sys.argv)>3 else 600
 dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',W],capture_output=True,text=True).stdout)
 cfile=f'{B}/{K}_cuts.json'
 if os.path.exists(cfile): cuts=json.load(open(cfile))['cuts']
